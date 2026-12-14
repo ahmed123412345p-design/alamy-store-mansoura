@@ -44,7 +44,7 @@ header{display:flex;justify-content:space-between;align-items:center;padding:12p
 .cartbox h3{margin:0 0 8px}.cartbox p{color:#94a3b8;font-size:13px;line-height:1.6}
 .steps{background:#111a3a;border:1px solid #2a3a63;border-radius:16px;padding:16px;margin-top:12px}
 .steps div{margin-bottom:10px;font-size:13px;line-height:1.6;color:#cbd5e1}
-.bigcard{margin:16px;background:#0d1533;border:1px solid #f59e0b;border-radius:20px;padding:16px;text-align:center}
+.bigcard{margin:16px;background:#0d1533;border:1px solid #f59e0b;border-radius:20px;padding:16px;text-align:center;overflow:hidden}
 .bigcard button{width:100%;padding:13px;border:0;border-radius:12px;font-weight:bold;font-size:15px;margin-top:12px}
 .green{background:#10b981;color:#000}.yellow{background:#facc15;color:#000}
 .item{background:#111a3a;border:1px solid #2a3a63;border-radius:12px;padding:12px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:8px}
@@ -70,6 +70,13 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 .fb-box small{display:inline-block;background:#0f2a1a;color:#2fe07a;padding:5px 10px;border-radius:10px;font-size:12px;margin:10px 0}
 .fb-box button{background:#0ea5e9;color:#fff;border:0;padding:10px;width:100%;border-radius:10px;font-weight:bold}
 .google-intro{background:#111a3a;border:1px solid #facc15;border-radius:16px;padding:14px;font-size:13px;line-height:1.8;color:#cbd5e1;margin:12px 0}
+.cover{height:170px;border-radius:14px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:14px;margin-bottom:12px;overflow:hidden}
+.cover:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85),rgba(0,0,0,.15))}
+.cover .cover-text{position:relative;z-index:2;text-align:right;width:100%}
+.cover .cover-text b{font-size:19px;display:block;line-height:1.4}
+.cover .cover-text span{font-size:12px;background:#0ea5e9;padding:4px 10px;border-radius:10px;display:inline-block;margin-top:6px}
+.cover-fb{box-shadow:0 0 25px rgba(59,130,246,.5);border:1px solid #3b82f6}
+.cover-google{box-shadow:0 0 25px rgba(250,204,21,.4);border:1px solid #facc15}
 </style>
 </head>
 <body>
@@ -92,8 +99,16 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <div class="card" onclick="openGame('social')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=600')"><span>لايكات ومشاهدات</span></div><h3>ترويج السوشيال ميديا</h3><p>ترويج وزيادة لايكات ومشاهدات</p><div class="price"><small>تبدأ من</small><b>60 جنيه</b></div><button>← اختر الباقة</button></div>
 </div>
 <div class="bigcard"><span class="badge">🛡️ وساطة جميع الألعاب</span><h3>بتشتري أو بتبيع حساب لعبة؟ خلّي Alamy Store وسيطك الآمن</h3><p>نضمن حق البائع والمشتري في جميع عمليات بيع وشراء وتبديل حسابات الألعاب.</p><button class="green" onclick="goWasata()">💬 اطلب وساطة عبر واتساب</button></div>
-<div class="bigcard" style="border-color:#3b82f6"><h3>حل جميع اعطال ومشاكل حسابات فيس بوك</h3><button class="green" onclick="openGame('fb')">💬 فك جميع اعطال الفيسبوك عبر الواتساب</button></div>
-<div class="bigcard" style="border-color:#facc15"><h3>حل اعطال واسترجاع حسابات جوجل و Google Play</h3><button class="yellow" onclick="openGame('google')">💬 فك جميع اعطال جوجل عبر الواتساب</button></div>
+<div class="bigcard" style="border-color:#3b82f6">
+<div class="cover cover-fb" style="background-image:url('https://images.unsplash.com/photo-1611162617213-7d7a1e2a1f1a?w=800')"><div class="cover-text"><b>حل جميع اعطال ومشاكل<br>حسابات فيس بوك</b><span>🛡️ فك جميع الاعطال عبر الواتساب</span></div></div>
+<p style="color:#94a3b8;font-size:13px;line-height:1.6">نسيان كلمة مرور • قفل الحساب • اختراق • مشاكل التطبيق • الصفحات والإعلانات</p>
+<button class="green" onclick="openGame('fb')">💬 فك جميع اعطال الفيسبوك عبر الواتساب</button>
+</div>
+<div class="bigcard" style="border-color:#facc15">
+<div class="cover cover-google" style="background-image:url('https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=800')"><div class="cover-text"><b>حل اعطال واسترجاع<br>حسابات جوجل و Google Play</b><span>🔑 فك أعطال جوجل - حل سريع</span></div></div>
+<p style="color:#94a3b8;font-size:13px;line-height:1.6">Gmail • Drive • Photos • Chrome • Google Play • استرجاع الحساب</p>
+<button class="yellow" onclick="openGame('google')">💬 فك جميع اعطال جوجل عبر الواتساب</button>
+</div>
 <div class="bigcard" style="border-color:#10b981"><span class="badge">🏆 القناة الرسمية لإثباتات الشحن</span><h3>قناة Alamy Store على الواتساب</h3><p>انضم الآن لقناتنا الرسمية لمشاهدة إثباتات الشحن اليومية.</p><button class="green" onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">✦ قناه إثباتات الشحن تنورنا ✦</button></div>
 </div>
 <div id="gamePage" class="page">
@@ -126,7 +141,7 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 </div>
 
 <script>
-let cart={}, currentGame='', method='بالأكونت', fbTab='الحساب والأمان', googleTab='أعطال الحساب';
+let cart={}, currentGame='', method='بالأكونت', fbTab='الحساب والأمان';
 function goWasata(){let msg='السلام عليكم، أحتاج خدمة وساطة لشراء أو بيع حساب لعبة عبر Alamy Store.\n\n*تفاصيل الطلب و هيتم الرد فوراً:*\n*اسم اللعبة:*\n*نوع المعاملة (شراء / بيع)*\n\n*شكراً لكم🤍🫶*';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
 function goGoogle(){let msg='السلام عليكم، أحتاج خدمة فك أعطال حساب جوجل عبر Alamy Store.\n\nتفاصيل المشكلة:\n- نوع العطل (استعادة دخول / تحقق / ارتباط بلعبة): \n\nشكراً لكم ❤️';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
 function goFb(){let msg='السلام عليكم، أحتاج خدمة فك أعطال حساب فيس بوك عبر Alamy Store.\n\nتفاصيل المشكلة:\n- نوع العطل (تأكيد هوية / تعطيل / ارتباط بلعبة): \n\nشكراً لكم ❤️';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
@@ -163,11 +178,10 @@ function fbBox(p){return `<div class="fb-box" onclick="goFbProblem('${p.replace(
 function googleBox(p){return `<div class="fb-box" onclick="goGoogleProblem('${p.replace(/'/g,'')}')"><b>${p}</b><small>✅ متاح الحل</small><button>اطلب حل المشكلة 💬</button></div>`;}
 function renderGame(){let g=games[currentGame];let html=`<div class="game-banner" style="background-image:url('${g.img}')"><span>${g.badge}</span></div><h2 style="font-size:24px;margin:14px 0 6px">${g.title}</h2><p style="color:#94a3b8;font-size:13px;line-height:1.6">${g.sub}</p>`;
 if(g.isGoogle){
-html+=`<div class="google-intro">متاح حل ومعالجة أعطال ومشاكل خدمات جوجل بدقة وسرعة ✅<br>لو عندك أي مشكلة في حسابك أو خدمات جوجل اليومية، دي أبرز المشاكل اللي بنشتغل عليها:</div><h3 style="margin:18px 0 0">1. اختر نوع المشكلة</h3><div class="tabs"><button class="tab ${googleTab=='أعطال الحساب'?'on':''}" onclick="setGoogle('أعطال الحساب')">🔑 أعطال الحساب</button><button class="tab ${googleTab=='خدمات جوجل اليومية'?'on':''}" onclick="setGoogle('خدمات جوجل اليومية')">🛠️ خدمات جوجل اليومية</button></div>`;
-let glist=[];
-if(googleTab=='أعطال الحساب'){glist=['نسيان كلمة المرور أو فقدان الوصول إلى الحساب','فقدان رقم الهاتف أو البريد المرتبط بالحساب','تعطل المصادقة الثنائية (2FA) أو عدم وصول كود التحقق','قفل الحساب أو تعطيله أو طلب تأكيد الهوية','اختراق الحساب أو تغيير بياناته دون إذنك','ظهور رسالة "حدث خطأ ما" أو تعذر تسجيل الدخول'];}
-if(googleTab=='خدمات جوجل اليومية'){glist=['مشاكل تسجيل الدخول ونسيان كلمة المرور','استرجاع الحسابات المقفولة أو فقدان وسيلة التحقق','تعطل التحقق بخطوتين (2FA) أو عدم وصول رموز الأمان','تأمين الحساب، فحص الأجهزة المتصلة، وإيقاف النشاط المشبوه','مشاكل Gmail: عدم إرسال أو استقبال الرسائل، رسائل الخطأ، وتنظيم البريد','امتلاء مساحة التخزين (15 جيجا / Google One) وتفريغ المساحة بأمان','مشاكل Google Drive: المزامنة، رفع الملفات، وضبط صلاحيات العرض والمشاركة','مشاكل Google Photos: النسخ الاحتياطي، المزامنة، واستعادة الصور المحذوفة (حسب المهلة المتاحة)','مشاكل Google Chrome: البطء، التهنيج، الإعلانات المزعجة، الإضافات، ومزامنة البيانات','إنشاء وتظبيط Google Sites وربط النماذج والصفحات البسيطة','ضبط إعدادات الخصوصية والأمان وحل الأعطال اليومية لخدمات جوجل'];}
-html+=`<div class="cat"><b>${googleTab}</b><span>${glist.length} مشاكل متاحة</span></div><div class="pkg-grid">`+glist.map(p=>googleBox(p)).join('')+`</div><div class="google-intro">كيف نبدأ؟ ابعت سكرين شوت للرسالة اللي بتظهرلك أو اشرحلي المشكلة بالتفصيل، وهقولك فوراً الخطوات المناسبة للحل 💬</div><button class="btn-blue" style="background:#facc15;color:#000" onclick="goGoogle()">فك اعطال جوجل عبر واتساب 💬</button>`;document.getElementById('stepsText').innerHTML='1. اختر نوع المشكلة من التبويبات فوق<br>2. دوس على المربع بتاع مشكلتك<br>3. هنرد عليك بالحل والسعر - حول وابعتلنا صورة التحويل';}
+html+=`<div class="google-intro">متاح حل ومعالجة أعطال ومشاكل خدمات جوجل بدقة وسرعة ✅<br>لو عندك أي مشكلة في حسابك أو خدمات جوجل اليومية، دي أبرز المشاكل اللي بنشتغل عليها:</div>`;
+html+=`<div class="cat"><b>🔑 أعطال الحساب</b><span>6 مشاكل</span></div><div class="pkg-grid">`+['نسيان كلمة المرور أو فقدان الوصول إلى الحساب','فقدان رقم الهاتف أو البريد المرتبط بالحساب','تعطل المصادقة الثنائية (2FA) أو عدم وصول كود التحقق','قفل الحساب أو تعطيله أو طلب تأكيد الهوية','اختراق الحساب أو تغيير بياناته دون إذنك','ظهور رسالة "حدث خطأ ما" أو تعذر تسجيل الدخول'].map(p=>googleBox(p)).join('')+`</div>`;
+html+=`<div class="cat"><b>🛠️ خدمات جوجل اليومية</b><span>11 مشكلة</span></div><div class="pkg-grid">`+['مشاكل تسجيل الدخول ونسيان كلمة المرور','استرجاع الحسابات المقفولة أو فقدان وسيلة التحقق','تعطل التحقق بخطوتين (2FA) أو عدم وصول رموز الأمان','تأمين الحساب، فحص الأجهزة المتصلة، وإيقاف النشاط المشبوه','مشاكل Gmail: عدم إرسال أو استقبال الرسائل، رسائل الخطأ، وتنظيم البريد','امتلاء مساحة التخزين (15 جيجا / Google One) وتفريغ المساحة بأمان','مشاكل Google Drive: المزامنة، رفع الملفات، وضبط صلاحيات العرض والمشاركة','مشاكل Google Photos: النسخ الاحتياطي، المزامنة، واستعادة الصور المحذوفة (حسب المهلة المتاحة)','مشاكل Google Chrome: البطء، التهنيج، الإعلانات المزعجة، الإضافات، ومزامنة البيانات','إنشاء وتظبيط Google Sites وربط النماذج والصفحات البسيطة','ضبط إعدادات الخصوصية والأمان وحل الأعطال اليومية لخدمات جوجل'].map(p=>googleBox(p)).join('')+`</div>`;
+html+=`<div class="google-intro">كيف نبدأ؟ ابعت سكرين شوت للرسالة اللي بتظهرلك أو اشرحلي المشكلة بالتفصيل، وهقولك فوراً الخطوات المناسبة للحل 💬</div><button class="btn-blue" style="background:#facc15;color:#000" onclick="goGoogle()">فك اعطال جوجل عبر واتساب 💬</button>`;document.getElementById('stepsText').innerHTML='1. دوس على المربع بتاع مشكلتك<br>2. ابعت مشكلتك على واتساب<br>3. هنرد عليك بالحل والسعر - حول وابعتلنا صورة التحويل';}
 else if(g.isFb){
 html+=`<div class="fb-badge"><span>🛡️ فك جميع اعطال الفيسبوك عبر الواتساب</span><span>حل مضمون وسريع تامة</span></div><h2 style="text-align:center;font-size:22px">حل جميع اعطال ومشاكل حسابات فيس بوك</h2><h3 style="margin:18px 0 0">1. اختر نوع المشكلة</h3><div class="tabs"><button class="tab ${fbTab=='الحساب والأمان'?'on':''}" onclick="setFb('الحساب والأمان')">🛡️ الحساب والأمان</button><button class="tab ${fbTab=='التطبيق والأداء'?'on':''}" onclick="setFb('التطبيق والأداء')">📱 التطبيق والأداء</button><button class="tab ${fbTab=='الصفحات والنشر'?'on':''}" onclick="setFb('الصفحات والنشر')">📄 الصفحات والنشر</button></div>`;
 let list=[];
@@ -184,7 +198,6 @@ document.getElementById('stepsText').innerHTML='1. اختر أولا طريقة 
 document.getElementById('gameContent').innerHTML=html;}
 function setMethod(m){method=m;cart={};updateCart();renderGame();}
 function setFb(t){fbTab=t;renderGame();}
-function setGoogle(t){googleTab=t;renderGame();}
 function showHome(){document.getElementById('home').style.display='block';document.getElementById('gamePage').classList.remove('active');window.scrollTo(0,0);}
 function changeQty(key,label,pr,delta){let cur=cart[key]?cart[key].qty:0;let n=cur+delta;if(n<0)n=0;if(n>20){alert('أقصى عدد 20 مرة لنفس الباقة');return;}if(n==0){delete cart[key];}else{cart[key]={key,label,pr,qty:n,game:currentGame,method};}updateCart();let q=document.getElementById('qty'+key);if(q)q.innerText=n+' x';let el=document.getElementById('pkg'+key);if(el){if(n>0)el.classList.add('sel');else el.classList.remove('sel');}}
 function updateCart(){let list=document.getElementById('cartList');let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let count=items.reduce((s,c)=>s+c.qty,0);if(items.length==0){list.innerHTML='<p>لم تقم باختيار أي باقة بعد - اضغط على + في أي باقة لإضافتها هنا — يمكنك اختيار أكثر من صنف وتكرار نفس الباقة حتى 20 مرة.</p>';document.getElementById('total').innerHTML='';document.getElementById('bottomText').innerText='اختر باقة أو أكثر للمتابعة';}else{list.innerHTML=items.map(c=>`<div class="item">${games[c.game].title} (${c.method}) - ${c.label} × ${c.qty} <b>${c.pr*c.qty} جنيه</b></div>`).join('');document.getElementById('total').innerHTML='الإجمالي: '+total+' جنيه';document.getElementById('bottomText').innerText=count+' باقة - '+total+' جنيه';}}
