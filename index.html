@@ -75,7 +75,7 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <h2><span>Alamy Store</span> ✦ تشغيل الصوت</h2>
 <p>اختر لعبتك، حدد الباقة أو أكتر، حول المبلغ، وأكد طلبك مباشرة عبر واتساب في أقل من دقيقة.</p>
 <button class="btn-blue" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">تصفح الألعاب والباقات ←</button>
-<button class="btn-dark" onclick="openGame('fb')">🛡️ خدمة وساطة الألعاب</button>
+<button class="btn-dark" onclick="goWasata()">🛡️ خدمة وساطة الألعاب</button>
 </div>
 <div id="games" class="grid">
 <div class="card" onclick="openGame('pubg')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&q=80')"><span>شحن بالاكونت او بالـ ID</span></div><h3>PUBG Mobile</h3><p>شحن شدات ببجي UC بالأكونت أو بالـ ID</p><div class="price"><small>تبدأ من</small><b>55 جنيه</b></div><button>← اختر الباقة</button></div>
@@ -86,7 +86,7 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <div class="card" onclick="openGame('social')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=600')"><span>لايكات ومشاهدات</span></div><h3>ترويج السوشيال ميديا</h3><p>ترويج وزيادة لايكات ومشاهدات</p><div class="price"><small>تبدأ من</small><b>60 جنيه</b></div><button>← اختر الباقة</button></div>
 </div>
 <div class="bigcard"><span class="badge">🛡️ وساطة جميع الألعاب</span><h3>بتشتري أو بتبيع حساب لعبة؟ خلّي Alamy Store وسيطك الآمن</h3><p>نضمن حق البائع والمشتري في جميع عمليات بيع وشراء وتبديل حسابات الألعاب.</p><button class="green" onclick="goWasata()">💬 اطلب وساطة عبر واتساب</button></div>
-<div class="bigcard" style="border-color:#3b82f6"><h3>حل جميع اعطال ومشاكل حسابات فيس بوك</h3><button class="green" onclick="openGame('fb')">💬 فك جميع اعطال الفيسبوك عبر الواتساب</button></div>
+<div class="bigcard" style="border-color:#3b82f6"><h3>حل جميع اعطال ومشاكل حسابات فيس بوك</h3><button class="green" onclick="goFb()">💬 فك جميع اعطال الفيسبوك عبر الواتساب</button></div>
 <div class="bigcard" style="border-color:#facc15"><h3>حل اعطال واسترجاع حسابات جوجل و Google Play</h3><button class="yellow" onclick="goGoogle()">💬 فك جميع اعطال جوجل عبر الواتساب</button></div>
 <div class="bigcard" style="border-color:#10b981"><span class="badge">🏆 القناة الرسمية لإثباتات الشحن</span><h3>قناة Alamy Store على الواتساب</h3><p>انضم الآن لقناتنا الرسمية لمشاهدة إثباتات الشحن اليومية.</p><button class="green" onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">✦ قناه إثباتات الشحن تنورنا ✦</button></div>
 </div>
@@ -123,6 +123,7 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 let cart={}, currentGame='', method='بالأكونت', fbTab='الحساب والأمان';
 function goWasata(){let msg='السلام عليكم، أحتاج خدمة وساطة لشراء أو بيع حساب لعبة عبر Alamy Store.\n\n*تفاصيل الطلب و هيتم الرد فوراً:*\n*اسم اللعبة:*\n*نوع المعاملة (شراء / بيع)*\n\n*شكراً لكم🤍🫶*';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
 function goGoogle(){let msg='السلام عليكم، أحتاج خدمة فك أعطال حساب جوجل عبر Alamy Store.\n\nتفاصيل المشكلة:\n- نوع العطل (استعادة دخول / تحقق / ارتباط بلعبة): \n\nشكراً لكم ❤️';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
+function goFb(){let msg='السلام عليكم، أحتاج خدمة فك أعطال حساب فيس بوك عبر Alamy Store.\n\nتفاصيل المشكلة:\n- نوع العطل (تأكيد هوية / تعطيل / ارتباط بلعبة): \n\nشكراً لكم ❤️';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
 const games={
 roblox:{title:'Roblox',sub:'شحن عملات روبلوكس (Robux) رسمي ومضمون بداية من 80 عملة حتى 32,500 عملة.',img:'https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800',badge:'روبوكس مضمون',cats:[{name:'1. اختر الباقات',count:'12 باقات متاحة',list:[[80,70,''],[400,245,''],[600,670,''],[800,470,'الأكثر طلبا'],[1200,690,''],[1600,890,'أفضل قيمة'],[3150,1650,''],[4000,2300,''],[4500,2600,''],[10000,5200,''],[22500,10300,''],[32500,15500,'']]}]},
 pes:{title:'eFootball PES Mobile',sub:'شحن كوينز eFootball PES Mobile من 100 حتى 30,000 كوينز بأفضل أسعار في مصر.',img:'https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800',badge:'شحن آمن 100%',cats:[{name:'1. اختر الباقات',count:'12 باقات متاحة',list:[[100,70,''],[300,170,''],[500,250,'الأكثر طلبا'],[800,410,''],[1000,445,'أفضل قيمة'],[2000,880,''],[3000,1350,''],[5000,2100,''],[10000,3950,''],[15000,5950,''],[20000,8000,''],[30000,11900,'']]}]},
@@ -155,7 +156,7 @@ html+=`<div class="fb-badge"><span>🛡️ فك جميع اعطال الفيسب
 if(fbTab=='الحساب والأمان'){html+=`<div class="item">نسيان كلمة المرور أو فقدان رقم الهاتف أو البريد المرتبط بالحساب <span>متاح حلها</span></div><div class="item">تعطل المصادقة الثنائية (2FA) أو عدم وصول كود التحقق <span>متاح حلها</span></div><div class="item">قفل الحساب أو إيقافه مؤقتا أو طلب تأكيد الهوية <span>متاح حلها</span></div><div class="item">اختراق الحساب أو تغير بياناته دون إذنك <span>متاح حلها</span></div><div class="item">ظهور رسالة "حدث خطأ ما" أو تعذر تسجيل الدخول <span>متاح حلها</span></div>`;}
 if(fbTab=='الصفحات والإعلانات'){html+=`<div class="item">تعطل الصفحة أو فقدان صلاحيات الأدمن <span>متاح حلها</span></div><div class="item">تقييد الحساب الإعلاني أو رفض الإعلانات <span>متاح حلها</span></div><div class="item">مشاكل الربح وتحقيق الدخل في الصفحة <span>متاح حلها</span></div><div class="item">استرجاع صفحة مسروقة أو محذوفة <span>متاح حلها</span></div>`;}
 if(fbTab=='التطبيقات والمسنجر'){html+=`<div class="item">مشكلة تسجيل الدخول في المسنجر <span>متاح حلها</span></div><div class="item">عدم وصول رسائل أو تعطل الإشعارات <span>متاح حلها</span></div><div class="item">حظر أو تقييد الحساب في المسنجر <span>متاح حلها</span></div><div class="item">ربط فيس بوك مع انستجرام وواتساب <span>متاح حلها</span></div>`;}
-html+=`<button class="btn-blue" onclick="goWA('عايز فك جميع اعطال الفيسبوك عبر الواتساب - '+fbTab)">فك جميع اعطال الفيسبوك عبر الواتساب 💬</button>`;document.getElementById('stepsText').innerHTML='1. ابعت مشكلتك على واتساب<br>2. هنرد عليك بالحل والسعر<br>3. حول وابعتلنا صورة التحويل';}
+html+=`<button class="btn-blue" onclick="goFb()">فك جميع اعطال الفيسبوك عبر الواتساب 💬</button>`;document.getElementById('stepsText').innerHTML='1. ابعت مشكلتك على واتساب<br>2. هنرد عليك بالحل والسعر<br>3. حول وابعتلنا صورة التحويل';}
 else{
 if(g.showTabs){html+=`<h3 style="margin:18px 0 0">1. اختر طريقة الشحن</h3><div class="tabs"><button class="tab ${method=='بالأكونت'?'on':''}" onclick="setMethod('بالأكونت')">👤 الشحن بالأكونت</button><button class="tab ${method=='بالـ ID'?'on':''}" onclick="setMethod('بالـ ID')"># الشحن بالـ ID</button></div><div style="background:#0ea5e9;padding:12px;border-radius:12px;font-size:13px">🛒 يمكنك اختيار أكثر من صنف معا وتكرار نفس الباقة حتى 20 مرة</div>`;}
 let cats=getCats(g);
