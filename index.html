@@ -5,7 +5,7 @@
 <title>Alamy Store - متجر العالمي</title>
 <style>
 *{box-sizing:border-box}body{margin:0;font-family:Arial;background:#050a1e;color:#fff;padding-bottom:90px}
-header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#07122e;position:sticky;top:0;z-index:20}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#07122e;position:sticky;top:0;z-index:50}
 .logo{font-weight:900;font-size:20px;line-height:1}.logo span{display:block;font-size:11px;color:#38bdf8}
 .wa{background:#0f2a1a;color:#2fe07a;border:1px solid #2fe07a;padding:8px 16px;border-radius:20px;font-weight:bold}
 .hero{padding:16px;text-align:center}.hero-img{width:100%;max-width:390px;border-radius:22px;border:2px solid #38bdf8;box-shadow:0 0 25px #0ea5e9,0 0 50px #0ea5e9;animation:g 2s infinite alternate;display:block;margin:auto}
@@ -20,9 +20,11 @@ header{display:flex;justify-content:space-between;align-items:center;padding:12p
 .card h3{margin:10px 12px 4px;font-size:16px}.card p{margin:0 12px;color:#94a3b8;font-size:12px;line-height:1.5;height:36px;overflow:hidden}
 .price{display:flex;justify-content:space-between;padding:10px 12px}.price b{color:#38bdf8}
 .card button{background:#0e5a7a;color:#fff;border:0;width:calc(100% - 24px);margin:0 12px;padding:11px;border-radius:10px;font-weight:bold}
-.page{display:none;padding:16px}.page.active{display:block}
-.back{background:#1e293b;color:#fff;border:0;padding:10px 16px;border-radius:12px;margin-bottom:12px}
-.game-banner{height:220px;border-radius:16px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:12px}
+.page{display:none;padding:16px;padding-top:0}.page.active{display:block}
+.sticky-nav{position:sticky;top:60px;z-index:40;background:#050a1e;padding:10px 0;display:flex;gap:10px}
+.sticky-nav button{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;font-size:15px}
+.back-btn{background:#1e293b;color:#fff}.home-btn{background:#0ea5e9;color:#fff}.exit-btn{background:#dc2626;color:#fff;flex:0 0 50px}
+.game-banner{height:220px;border-radius:16px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:12px;margin-top:10px}
 .game-banner span{position:absolute;top:12px;left:12px;background:#0ea5e9;padding:5px 10px;border-radius:10px;font-size:12px}
 .tabs{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}.tab{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;background:#1e293b;color:#fff;min-width:120px}.tab.on{background:#0ea5e9}
 .cat{margin:18px 0 10px;display:flex;justify-content:space-between;align-items:center}.cat b{font-size:17px}.cat span{color:#38bdf8;font-size:12px}
@@ -83,11 +85,16 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 </div>
 
 <div id="gamePage" class="page">
-<button class="back" onclick="showHome()">→ العودة لجميع الألعاب</button>
+<div class="sticky-nav">
+<button class="back-btn" onclick="showHome()">→ العودة</button>
+<button class="home-btn" onclick="showHome()">🏠 الرئيسية</button>
+<button class="exit-btn" onclick="showHome()">✕</button>
+</div>
 <div id="gameContent"></div>
 <div class="cartbox"><h3>🛒 الأصناف المختارة</h3><div id="cartList"><p>لم تقم باختيار أي باقة بعد - اضغط على + في أي باقة لإضافتها هنا — يمكنك اختيار أكثر من صنف وتكرار نفس الباقة حتى 20 مرة.</p></div><p id="total" style="color:#fff;font-weight:bold;font-size:16px"></p>
 <input id="playerId" placeholder="اكتب ID اللاعب / رقم الهاتف (11 رقم) / اسم الأكونت">
 <button class="btn-blue" onclick="checkout()">تأكيد الطلب عبر واتساب 💬</button>
+<button class="btn-dark" onclick="showHome()">→ العودة لجميع الألعاب</button>
 </div>
 <div class="steps"><h3>✅ خطوات إتمام الشحن</h3><div id="stepsText"></div></div>
 </div>
