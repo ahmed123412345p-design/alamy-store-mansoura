@@ -1,149 +1,98 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Alamy Store - متجر العالمي</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#050a1e;color:#fff;padding-bottom:90px}
-header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:#07122e;position:sticky;top:0;z-index:50}
-.logo{font-weight:900;font-size:20px;line-height:1}.logo span{display:block;font-size:11px;color:#38bdf8}
-.wa{background:#0f2a1a;color:#2fe07a;border:1px solid #2fe07a;padding:8px 16px;border-radius:20px;font-weight:bold}
-.hero{padding:16px;text-align:center}.hero-img{width:100%;max-width:390px;border-radius:22px;border:2px solid #38bdf8;box-shadow:0 0 25px #0ea5e9,0 0 50px #0ea5e9;animation:g 2s infinite alternate;display:block;margin:auto}
-@keyframes g{from{box-shadow:0 0 20px #0ea5e9}to{box-shadow:0 0 35px #38bdf8,0 0 70px #0ea5e9}}
-.badge{display:inline-block;background:#1e3a8a;color:#bfdbfe;padding:6px 14px;border-radius:20px;font-size:13px;margin-top:14px}
-.btn-blue{background:#0ea5e9;color:#fff;border:0;width:100%;padding:14px;border-radius:14px;font-weight:bold;font-size:16px;margin-top:14px}
-.btn-dark{background:#0f172a;color:#fff;border:1px solid #334155;width:100%;padding:13px;border-radius:14px;font-weight:bold;margin-top:10px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px}
-.card{background:#16203f;border:1px solid #2a3a63;border-radius:18px;overflow:hidden;padding-bottom:12px;cursor:pointer}
-.card .img{height:170px;background-size:cover;background-position:center;padding:8px;display:flex;align-items:flex-start}
-.card .img span{background:rgba(0,0,0,.75);font-size:11px;padding:4px 8px;border-radius:10px}
-.card h3{margin:10px 12px 4px;font-size:16px}.card p{margin:0 12px;color:#94a3b8;font-size:12px;line-height:1.5;height:36px;overflow:hidden}
-.price{display:flex;justify-content:space-between;padding:10px 12px}.price b{color:#38bdf8}
-.card button{background:#0e5a7a;color:#fff;border:0;width:calc(100% - 24px);margin:0 12px;padding:11px;border-radius:10px;font-weight:bold}
-.page{display:none;padding:16px;padding-top:0}.page.active{display:block}
-.sticky-nav{position:sticky;top:60px;z-index:40;background:#050a1e;padding:10px 0;display:flex;gap:10px}
-.sticky-nav button{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;font-size:15px}
-.back-btn{background:#1e293b;color:#fff}.home-btn{background:#0ea5e9;color:#fff}.exit-btn{background:#dc2626;color:#fff;flex:0 0 50px}
-.game-banner{height:220px;border-radius:16px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:12px;margin-top:10px}
-.game-banner span{position:absolute;top:12px;left:12px;background:#0ea5e9;padding:5px 10px;border-radius:10px;font-size:12px}
-.tabs{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}.tab{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;background:#1e293b;color:#fff;min-width:120px}.tab.on{background:#0ea5e9}
-.cat{margin:18px 0 10px;display:flex;justify-content:space-between;align-items:center}.cat b{font-size:17px}.cat span{color:#38bdf8;font-size:12px}
-.pkg-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.pkg{background:#16203f;border:1px solid #2a3a63;border-radius:16px;padding:14px;text-align:center;position:relative}
-.pkg.sel{border-color:#0ea5e9;background:#0c2a4a}
-.pkg .tag{font-size:11px;background:#facc15;color:#000;padding:3px 8px;border-radius:10px;display:inline-block;margin-bottom:8px}
-.pkg .dot{position:absolute;top:10px;left:10px;width:20px;height:20px;border:2px solid #475569;border-radius:50%}
-.pkg.sel .dot{background:#0ea5e9;border-color:#0ea5e9}
-.pkg b{font-size:15px;display:block}.pkg small{color:#38bdf8;font-size:15px;font-weight:bold;display:block;margin:6px 0 10px}
-.qty{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px}
-.qty button{width:36px;height:36px;border-radius:50%;border:0;font-size:20px;font-weight:bold;background:#1e293b;color:#fff;padding:0}
-.qty button.plus{background:#0ea5e9}
-.qty b{font-size:16px;min-width:30px}
-.pkg .addbtn{background:#1e293b;color:#fff;border:0;padding:10px;width:100%;border-radius:10px;font-weight:bold;margin-top:8px}
-.cartbox{background:#111a3a;border:1px solid #2a3a63;border-radius:16px;padding:16px;margin-top:16px}
-.cartbox h3{margin:0 0 8px}.cartbox p{color:#94a3b8;font-size:13px;line-height:1.6}
-.steps{background:#111a3a;border:1px solid #2a3a63;border-radius:16px;padding:16px;margin-top:12px}
-.steps div{margin-bottom:10px;font-size:13px;line-height:1.6;color:#cbd5e1}
-.bigcard{margin:16px;background:#0d1533;border:1px solid #f59e0b;border-radius:20px;padding:16px;text-align:center}
-.bigcard button{width:100%;padding:13px;border:0;border-radius:12px;font-weight:bold;font-size:15px;margin-top:12px}
-.green{background:#10b981;color:#000}.yellow{background:#facc15;color:#000}
-.item{background:#111a3a;border:1px solid #2a3a63;border-radius:12px;padding:12px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:8px}
-.item span{font-size:11px;background:#0f2a1a;color:#2fe07a;padding:4px 8px;border-radius:10px;white-space:nowrap}
-.bottom{position:fixed;bottom:0;left:0;right:0;background:#07122e;border-top:1px solid #2a3a63;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:30}
-.bottom button{background:#0ea5e9;color:#fff;border:0;padding:12px 18px;border-radius:12px;font-weight:bold}
-input{width:100%;padding:13px;border-radius:12px;border:1px solid #334155;background:#0f172a;color:#fff;margin-top:10px}
-footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1.7}
-.fb-badge{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}.fb-badge span{background:#1e3a8a;color:#bfdbfe;padding:6px 12px;border-radius:20px;font-size:12px}
+*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#0f2a1a;color:#fff}
+header{display:flex;justify-content:space-between;align-items:center;padding:14px 16px;background:#0a1e12}
+.logo{font-weight:900;font-size:20px;line-height:1.2}.logo small{display:block;font-size:11px;color:#2fe07a}
+.wa{background:#0f2a1a;color:#2fe07a;border:1px solid #2fe07a;padding:8px 14px;border-radius:20px;text-decoration:none;font-weight:700}
+.hero{padding:16px;text-align:center}
+.hero-img{width:100%;border-radius:20px;display:block}
+.badge{display:inline-block;background:#1e3a8a;color:#fff;padding:6px 12px;border-radius:20px;font-size:13px;margin:12px 0}
+.btn-blue{background:#0ea5e9;color:#fff;border:0;padding:12px 22px;border-radius:12px;font-weight:800;font-size:16px}
+.btn-dark{background:#0f172a;color:#fff;border:0;padding:10px 16px;border-radius:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}
+.card{background:#16203f;border:1px solid #2a3a6e;border-radius:16px;padding:12px;text-align:center}
+.card img{height:90px;object-fit:contain}
+.card h3{margin:8px 0 4px}.card p{font-size:13px;color:#cbd5e1}
+.section{padding:16px}.section h2{text-align:center}
+.fb-tab{background:#16203f;border:1px solid #2a3a6e;border-radius:16px;padding:14px;margin-bottom:12px}
+.fb-tab h3{color:#2fe07a;margin:0 0 8px}.fb-tab ul{margin:0;padding-right:18px;line-height:1.9;font-size:14px}
+.price{background:#16203f;border:1px solid #2a3a6e;border-radius:16px;padding:14px;margin-bottom:12px}
+footer{text-align:center;padding:20px;color:#94a3b8;font-size:13px}
 </style>
 </head>
 <body>
-<header><div class="logo">Alamy<br>Store<span>متجر العالمي</span></div><button class="wa" onclick="goWA('')">واتساب 🟢</button></header>
-<div id="home">
+
+<header>
+<div class="logo">متجر العالمي<small>ALAMY STORE</small></div>
+<a class="wa" href="https://whatsapp.com/channel/0029VbB6vCjHbFV3Y6YCKq0o">واتساب</a>
+</header>
+
 <div class="hero">
-<img class="hero-img" src="b8a7eed5-8b01-45c3-97c4-313d35c5aace.jpeg">
-<span class="badge">✦ نورت متجر عالمي اسرع اختار شحنتك</span>
-<h2><span>Alamy Store</span> ✦ تشغيل الصوت</h2>
-<p>اختر لعبتك، حدد الباقة أو أكتر، حول المبلغ، وأكد طلبك مباشرة عبر واتساب في أقل من دقيقة.</p>
-<button class="btn-blue" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">تصفح الألعاب والباقات ←</button>
-<button class="btn-dark" onclick="openGame('fb')">🛡️ خدمة وساطة الألعاب</button>
+<a href="https://whatsapp.com/channel/0029VbB6vCjHbFV3Y6YCKq0o">
+<img class="hero-img" src="proofs.jpg" alt="اثباتات">
+</a>
+<br>
+<span class="badge">✦ حلول سريعة وموثوقة لكل مشاكل حساباتك ✦</span>
+<br><br>
+<button class="btn-blue">تسجيل دخول الموقع</button>
+<br><br>
+<button class="btn-dark">إثباتات الشغل</button>
 </div>
-<div id="games" class="grid">
-<div class="card" onclick="openGame('pubg')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800&q=80')"><span>شحن بالاكونت او بالـ ID</span></div><h3>PUBG Mobile</h3><p>شحن شدات ببجي UC بالأكونت أو بالـ ID</p><div class="price"><small>تبدأ من</small><b>55 جنيه</b></div><button>← اختر الباقة</button></div>
-<div class="card" onclick="openGame('ff')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=800&q=80')"><span>شحن بالاكونت او بالـ ID</span></div><h3>Free Fire</h3><p>شحن جواهر وعضويات ودروبات فري فاير</p><div class="price"><small>تبدأ من</small><b>35 جنيه</b></div><button>← اختر الباقة</button></div>
-<div class="card" onclick="openGame('pes')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=600')"><span>شحن امن 100%</span></div><h3>eFootball PES</h3><p>شحن كوينز بيس من 100 حتى 30,000</p><div class="price"><small>تبدأ من</small><b>70 جنيه</b></div><button>← اختر الباقة</button></div>
-<div class="card" onclick="openGame('roblox')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600')"><span>روبوكس مضمون</span></div><h3>Roblox</h3><p>شحن روبوكس من 80 حتى 32,500</p><div class="price"><small>تبدأ من</small><b>70 جنيه</b></div><button>← اختر الباقة</button></div>
-<div class="card" onclick="openGame('tiktok')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611162617213-7d7a1e2a1f1a?w=600')"><span>شحن عملات تيك توك</span></div><h3>TikTok Coins</h3><p>شحن عملات تيك توك</p><div class="price"><small>تبدأ من</small><b>270 جنيه</b></div><button>← اختر الباقة</button></div>
-<div class="card" onclick="openGame('social')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=600')"><span>لايكات ومشاهدات</span></div><h3>ترويج السوشيال ميديا</h3><p>ترويج وزيادة لايكات ومشاهدات</p><div class="price"><small>تبدأ من</small><b>60 جنيه</b></div><button>← اختر الباقة</button></div>
+
+<div class="grid">
+<div class="card"><h3>فيسبوك</h3><p>حل مشاكل الحساب والصفحات والإعلانات</p></div>
+<div class="card"><h3>واتساب</h3><p>حل مشاكل الحظر وفك القفل</p></div>
+<div class="card"><h3>انستجرام</h3><p>استرجاع الحسابات وحل القيود</p></div>
+<div class="card"><h3>تيك توك</h3><p>حل مشاكل الحساب والبث</p></div>
 </div>
-<div class="bigcard"><span class="badge">🛡️ وساطة جميع الألعاب</span><h3>بتشتري أو بتبيع حساب لعبة؟ خلّي Alamy Store وسيطك الآمن</h3><p>نضمن حق البائع والمشتري في جميع عمليات بيع وشراء وتبديل حسابات الألعاب.</p><button class="green" onclick="goWA('عايز وساطة')">💬 اطلب وساطة عبر واتساب</button></div>
-<div class="bigcard" style="border-color:#3b82f6"><h3>حل جميع أعمال ومشاكل حسابات فيس بوك</h3><button class="green" onclick="openGame('fb')">💬 فك أعمال فيس بوك</button></div>
-<div class="bigcard" style="border-color:#facc15"><h3>حل أعمال واسترجاع حسابات جوجل و Google Play</h3><button class="yellow" onclick="goWA('عايز فك اعمال جوجل')">💬 فك أعمال جوجل عبر واتساب</button></div>
-<div class="bigcard" style="border-color:#10b981"><span class="badge">🏆 القناة الرسمية لإثباتات الشحن</span><h3>قناة Alamy Store على الواتساب</h3><p>انضم الآن لقناتنا الرسمية لمشاهدة إثباتات الشحن اليومية.</p><button class="green" onclick="goWA('')">✦ دخول قناة الواتساب ✦</button></div>
+
+<div class="section">
+<h2>📘 خدمات فيسبوك بالتفصيل</h2>
+
+<div class="fb-tab">
+<h3>التطبيق والمسنجر</h3>
+<ul>
+<li>تعطل تطبيق فيسبوك أو خروجه المفاجئ أو بطء التصفح</li>
+<li>عدم تحميل الصور أو الفيديوهات أو الـ Reels</li>
+<li>عدم وصول الإشعارات أو اختفاء بعض القوائم والأزرار</li>
+<li>مشاكل المراسلة في ماسنجر وضبط الخصوصية وحظر الحسابات</li>
+</ul>
 </div>
-<div id="gamePage" class="page">
-<div class="sticky-nav">
-<button class="back-btn" onclick="showHome()">→ العودة</button>
-<button class="home-btn" onclick="showHome()">🏠 الرئيسية</button>
-<button class="exit-btn" onclick="showHome()">✕</button>
+
+<div class="fb-tab">
+<h3>الصفحات والإعلانات</h3>
+<ul>
+<li>مشاكل إدارة الصفحات أو صلاحيات الأدمن</li>
+<li>تعذر النشر أو التعليق أو الإعجاب أو القيود المؤقتة على التفاعل</li>
+<li>مشاكل حسابات الإعلانات أو رفض الإعلانات أو تعليق الدفع</li>
+</ul>
 </div>
-<div id="gameContent"></div>
-<div class="cartbox"><h3>🛒 الأصناف المختارة</h3><div id="cartList"><p>لم تقم باختيار أي باقة بعد - اضغط على + في أي باقة لإضافتها هنا — يمكنك اختيار أكثر من صنف وتكرار نفس الباقة حتى 20 مرة.</p></div><p id="total" style="color:#fff;font-weight:bold;font-size:16px"></p>
-<input id="playerId" placeholder="اكتب ID اللاعب / رقم الهاتف (11 رقم) / اسم الأكونت">
-<button class="btn-blue" onclick="checkout()">تأكيد الطلب عبر واتساب 💬</button>
-<button class="btn-dark" onclick="showHome()">→ العودة لجميع الألعاب</button>
+
+<div class="fb-tab">
+<h3>الحساب والأمان</h3>
+<ul>
+<li>نسيان كلمة المرور أو فقدان رقم الهاتف أو البريد المرتبط بالحساب</li>
+<li>تعطل المصادقة الثنائية (2FA) أو عدم وصول كود التحقق</li>
+<li>قفل الحساب أو إيقافه مؤقتاً أو طلب تأكيد الهوية</li>
+<li>اختراق الحساب أو تغير بياناته دون إذنك</li>
+<li>ظهور رسالة "حدث خطأ ما" أو تعذر تسجيل الدخول</li>
+</ul>
 </div>
-<div class="steps"><h3>✅ خطوات إتمام الشحن</h3><div id="stepsText"></div></div>
 </div>
-<div class="bottom"><span id="bottomText">اختر باقة أو أكثر للمتابعة</span><button onclick="document.getElementById('gamePage').scrollIntoView()">عرض السلة ←</button></div>
-<footer><b style="color:#fff;font-size:16px">Alamy Store</b><br>شحن ووساطة جميع أنواع الألعاب<br><br>Alamy Store - المنصورة - 01065837523</footer>
-<script>
-let cart={}, currentGame='', method='بالأكونت', fbTab='الحساب والأمان';
-const games={
-roblox:{title:'Roblox',sub:'شحن عملات روبلوكس (Robux) رسمي ومضمون بداية من 80 عملة حتى 32,500 عملة.',img:'https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800',badge:'روبوكس مضمون',cats:[{name:'1. اختر الباقات',count:'12 باقات متاحة',list:[[80,70,''],[400,245,''],[600,670,''],[800,470,'الأكثر طلبا'],[1200,690,''],[1600,890,'أفضل قيمة'],[3150,1650,''],[4000,2300,''],[4500,2600,''],[10000,5200,''],[22500,10300,''],[32500,15500,'']]}]},
-pes:{title:'eFootball PES Mobile',sub:'شحن كوينز eFootball PES Mobile من 100 حتى 30,000 كوينز بأفضل أسعار في مصر.',img:'https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800',badge:'شحن آمن 100%',cats:[{name:'1. اختر الباقات',count:'12 باقات متاحة',list:[[100,70,''],[300,170,''],[500,250,'الأكثر طلبا'],[800,410,''],[1000,445,'أفضل قيمة'],[2000,880,''],[3000,1350,''],[5000,2100,''],[10000,3950,''],[15000,5950,''],[20000,8000,''],[30000,11900,'']]}]},
-ff:{title:'Free Fire',sub:'شحن جواهر فري فاير، العضويات الأسبوعية والشهرية والدروبات — متوفر بالأكونت وبالـ ID بأسعار مختلفة.',img:'https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=800',badge:'شحن بالأكونت أو بالـ ID',showTabs:true,
-catsAccount:[
-{name:'أسعار الجواهر (بالأكونت)',count:'6 باقات',list:[[310,130,''],[520,210,'الأكثر طلبا'],[1060,380,'أفضل قيمة'],[2180,750,''],[5600,1750,''],[11200,3500,'']]},
-{name:'أسعار العضويات (بالأكونت)',count:'3 باقات',list:[['عضوية شهرية',380,'الأكثر طلبا'],['عضوية أسبوعية',85,''],['عضوية أسبوعية مخففة',40,'']]},
-{name:'أسعار العروض والدروبات (بالأكونت)',count:'6 عروض',list:[['دروب $1',50,''],['دروب $2',90,''],['دروب 16.99ج',35,''],['دروب 49.99ج',45,''],['دروب 99.99ج',85,'الأكثر طلبا'],['عرض مستوى كامل Level Up Pass',210,'عرض خاص']]}
-],
-catsID:[
-{name:'أسعار الجواهر (بالـ ID)',count:'9 باقات',list:[[100,60,''],[210,115,''],[310,165,''],[520,275,'الأكثر طلبا'],[1045,520,'أفضل قيمة'],[2420,1150,''],[4840,2250,''],[7260,3400,''],[14520,6700,'']]},
-{name:'أسعار العضويات (بالـ ID)',count:'2 باقات',list:[['عضوية أسبوعية',125,''],['عضوية شهرية',560,'الأكثر طلبا']]},
-{name:'أسعار العروض والدروبات (بالـ ID)',count:'6 عروض',list:[['دروب $1',50,''],['دروب $2',90,''],['دروب 16.99ج',35,''],['دروب 49.99ج',45,''],['دروب 99.99ج',85,'الأكثر طلبا'],['عرض مستوى كامل Level Up Pass',210,'عرض خاص']]}
-]},
-pubg:{title:'PUBG Mobile',sub:'شحن شدات ببجي موبايل UC، باقات البرايم وعروض الازدهار — متوفر بالأكونت وبالـ ID بأسعار مختلفة.',img:'https://images.unsplash.com/photo-1511512578047-dfb367046420?w=800',badge:'شحن بالأكونت أو بالـ ID',showTabs:true,
-catsAccount:[{name:'أسعار الشدات UC (بالأكونت)',count:'8 باقات',list:[[325,230,''],[660,465,'الأكثر طلبا'],[985,720,''],[1800,1240,'أفضل قيمة'],[3850,2440,''],[8100,4800,''],[16200,9500,''],[24300,14200,'']]}],
-catsID:[
-{name:'أسعار الشدات UC (بالـ ID)',count:'9 باقات',list:[[60,55,''],[325,255,''],[385,305,''],[660,495,'الأكثر طلبا'],[1800,1280,'أفضل قيمة'],[3850,2500,''],[8100,4950,''],[16200,9900,''],[24300,14750,'']]},
-{name:'باقات البرايم والازدهار (بالـ ID)',count:'5 عروض',list:[['برايم عادي',80,''],['برايم بلاس',475,'أفضل قيمة'],['عرض ازدهار 1$',70,''],['عرض ازدهار 3$',170,'الأكثر طلبا'],['عرض ازدهار 5$',270,'']]}
-]},
-tiktok:{title:'TikTok Coins',sub:'شحن عملات تيك توك TikTok Coins رسمي ومضمون لدعم الليفات بأفضل أسعار.',img:'https://images.unsplash.com/photo-1611162617213-7d7a1e2a1f1a?w=800',badge:'شحن عملات تيك توك',cats:[{name:'1. اختر الباقات',count:'7 باقات متاحة',list:[[350,270,''],[700,500,'الأكثر طلبا'],[1050,750,''],[1400,1000,''],[2800,1950,'أفضل قيمة'],[3500,2300,''],[7000,4400,'']]}]},
-social:{title:'ترويج السوشيال ميديا',sub:'ترويج وزيادة لايكات ومشاهدات مضمونة لحساباتك ومنشوراتك.',img:'https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=800',badge:'لايكات ومشاهدات',cats:[{name:'1. اختر الباقات',count:'5 باقات',list:[['الباقة الأولى',60,''],['الباقة الثانية',120,''],['الباقة الثالثة',220,'الأكثر طلبا'],['الباقة الرابعة',380,'أفضل قيمة'],['الباقة الخامسة',500,'']]}]},
-fb:{title:'حل جميع أعمال ومشاكل حسابات فيس بوك',sub:'حل جميع أعمال ومشاكل حسابات فيس بوك',img:'https://images.unsplash.com/photo-1611162617213-7d7a1e2a1f1a?w=800',badge:'فك أعمال فيس بوك',isFb:true}
-};
-function getCats(g){if(g.catsAccount){return method=='بالأكونت'?g.catsAccount:g.catsID;}return g.cats;}
-function openGame(k){currentGame=k;cart={};method='بالأكونت';updateCart();document.getElementById('home').style.display='none';document.getElementById('gamePage').classList.add('active');renderGame();window.scrollTo(0,0);}
-function renderGame(){let g=games[currentGame];let html=`<div class="game-banner" style="background-image:url('${g.img}')"><span>${g.badge}</span></div><h2 style="font-size:24px;margin:14px 0 6px">${g.title}</h2><p style="color:#94a3b8;font-size:13px;line-height:1.6">${g.sub}</p>`;
-if(g.isFb){
-html+=`<div class="fb-badge"><span>🛡️ فك أعمال فيس بوك</span><span>حل مضمون وسريع تامة</span></div><h2 style="text-align:center;font-size:22px">حل جميع أعمال ومشاكل حسابات فيس بوك</h2><div class="tabs"><button class="tab ${fbTab=='الحساب والأمان'?'on':''}" onclick="setFb('الحساب والأمان')">الحساب والأمان</button><button class="tab ${fbTab=='الصفحات والإعلانات'?'on':''}" onclick="setFb('الصفحات والإعلانات')">الصفحات والإعلانات</button><button class="tab ${fbTab=='التطبيقات والمسنجر'?'on':''}" onclick="setFb('التطبيقات والمسنجر')">التطبيقات والمسنجر</button></div>`;
-if(fbTab=='الحساب والأمان'){html+=`<div class="item">نسيان كلمة المرور أو فقدان رقم الهاتف أو البريد المرتبط بالحساب <span>متاح حلها</span></div><div class="item">تعطل المصادقة الثنائية (2FA) أو عدم وصول كود التحقق <span>متاح حلها</span></div><div class="item">قفل الحساب أو إيقافه مؤقتا أو طلب تأكيد الهوية <span>متاح حلها</span></div><div class="item">اختراق الحساب أو تغير بياناته دون إذنك <span>متاح حلها</span></div><div class="item">ظهور رسالة "حدث خطأ ما" أو تعذر تسجيل الدخول <span>متاح حلها</span></div>`;}
-if(fbTab=='الصفحات والإعلانات'){html+=`<div class="item">تعطل الصفحة أو فقدان صلاحيات الأدمن <span>متاح حلها</span></div><div class="item">تقييد الحساب الإعلاني أو رفض الإعلانات <span>متاح حلها</span></div><div class="item">مشاكل الربح وتحقيق الدخل في الصفحة <span>متاح حلها</span></div><div class="item">استرجاع صفحة مسروقة أو محذوفة <span>متاح حلها</span></div>`;}
-if(fbTab=='التطبيقات والمسنجر'){html+=`<div class="item">مشكلة تسجيل الدخول في المسنجر <span>متاح حلها</span></div><div class="item">عدم وصول رسائل أو تعطل الإشعارات <span>متاح حلها</span></div><div class="item">حظر أو تقييد الحساب في المسنجر <span>متاح حلها</span></div><div class="item">ربط فيس بوك مع انستجرام وواتساب <span>متاح حلها</span></div>`;}
-html+=`<button class="btn-blue" onclick="goWA('عايز فك اعمال فيس بوك - '+fbTab)">فك أعمال فيس بوك عبر واتساب 💬</button>`;document.getElementById('stepsText').innerHTML='1. ابعت مشكلتك على واتساب<br>2. هنرد عليك بالحل والسعر<br>3. حول وابعتلنا صورة التحويل';}
-else{
-if(g.showTabs){html+=`<h3 style="margin:18px 0 0">1. اختر طريقة الشحن</h3><div class="tabs"><button class="tab ${method=='بالأكونت'?'on':''}" onclick="setMethod('بالأكونت')">👤 الشحن بالأكونت</button><button class="tab ${method=='بالـ ID'?'on':''}" onclick="setMethod('بالـ ID')"># الشحن بالـ ID</button></div><div style="background:#0ea5e9;padding:12px;border-radius:12px;font-size:13px">🛒 يمكنك اختيار أكثر من صنف معا وتكرار نفس الباقة حتى 20 مرة</div>`;}
-let cats=getCats(g);
-cats.forEach((c,ci)=>{html+=`<div class="cat"><b>${c.name}</b><span>${c.count}</span></div><div class="pkg-grid">`;c.list.forEach((pkg,pi)=>{let key=method+'-'+ci+'-'+pi;let label=typeof pkg[0]=='string'?pkg[0]:pkg[0]+' '+(currentGame=='pubg'?'شدة UC':currentGame=='ff'?'جوهرة':currentGame=='pes'?'كوينز':currentGame=='roblox'?'عملة':currentGame=='tiktok'?'عملة':'متابع');let qty=cart[key]?cart[key].qty:0;let sel=qty>0?'sel':'';html+=`<div class="pkg ${sel}" id="pkg${key}"><div class="dot"></div>${pkg[2]?`<span class="tag">${pkg[2]}</span><br>`:''}<b>${label}</b><small>${pkg[1]} جنيه</small><div class="qty"><button onclick="changeQty('${key}','${label}',${pkg[1]},-1)">-</button><b id="qty${key}">${qty} x</b><button class="plus" onclick="changeQty('${key}','${label}',${pkg[1]},1)">+</button></div><button class="addbtn" onclick="changeQty('${key}','${label}',${pkg[1]},1)">+ أضف للطلب</button></div>`});html+=`</div>`});
-document.getElementById('stepsText').innerHTML='1. اختر أولا طريقة الشحن: (بالأكونت) أو (بالـ ID) - الأسعار بتتغير حسب الطريقة.<br>2. دوس + عشان تزود نفس الباقة لحد 20 مرة، ودوس - عشان تنقص.<br>3. أكد الطلب وأرفق صورة التحويل في واتساب لاستلام طلبك.';}
-document.getElementById('gameContent').innerHTML=html;}
-function setMethod(m){method=m;cart={};updateCart();renderGame();}
-function setFb(t){fbTab=t;renderGame();}
-function showHome(){document.getElementById('home').style.display='block';document.getElementById('gamePage').classList.remove('active');window.scrollTo(0,0);}
-function changeQty(key,label,pr,delta){let cur=cart[key]?cart[key].qty:0;let n=cur+delta;if(n<0)n=0;if(n>20){alert('أقصى عدد 20 مرة لنفس الباقة');return;}if(n==0){delete cart[key];}else{cart[key]={key,label,pr,qty:n,game:currentGame,method};}updateCart();let q=document.getElementById('qty'+key);if(q)q.innerText=n+' x';let el=document.getElementById('pkg'+key);if(el){if(n>0)el.classList.add('sel');else el.classList.remove('sel');}}
-function updateCart(){let list=document.getElementById('cartList');let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let count=items.reduce((s,c)=>s+c.qty,0);if(items.length==0){list.innerHTML='<p>لم تقم باختيار أي باقة بعد - اضغط على + في أي باقة لإضافتها هنا — يمكنك اختيار أكثر من صنف وتكرار نفس الباقة حتى 20 مرة.</p>';document.getElementById('total').innerHTML='';document.getElementById('bottomText').innerText='اختر باقة أو أكثر للمتابعة';}else{list.innerHTML=items.map(c=>`<div class="item">${games[c.game].title} (${c.method}) - ${c.label} × ${c.qty} <b>${c.pr*c.qty} جنيه</b></div>`).join('');document.getElementById('total').innerHTML='الإجمالي: '+total+' جنيه';document.getElementById('bottomText').innerText=count+' باقة - '+total+' جنيه';}}
-function goWA(msg){window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg||'عايز اشحن'))}
-function checkout(){let items=Object.values(cart);if(items.length==0){alert('اختر باقة الأول');return;}let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let id=document.getElementById('playerId').value;let txt='عايز اشحن '+games[currentGame].title+'\n'+items.map(c=>c.method+' - '+c.label+' × '+c.qty+' = '+c.pr*c.qty+' جنيه').join('\n')+'\nالإجمالي: '+total+' جنيه\nID / الأكونت: '+id;goWA(txt);}
-</script>
+
+<div class="section">
+<h2>الأسعار</h2>
+<div class="price"><b>حل مشكلة بسيطة</b><br>السعر يحدد بعد الفحص</div>
+<div class="price"><b>استرجاع حساب</b><br>السعر يحدد بعد الفحص</div>
+<div class="price"><b>فك حظر / قفل</b><br>السعر يحدد بعد الفحص</div>
+</div>
+
+<footer>متجر العالمي - Alamy Store<br>جميع الحقوق محفوظة</footer>
+
 </body>
 </html>
