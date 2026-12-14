@@ -87,7 +87,7 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 </div>
 <div class="bigcard"><span class="badge">🛡️ وساطة جميع الألعاب</span><h3>بتشتري أو بتبيع حساب لعبة؟ خلّي Alamy Store وسيطك الآمن</h3><p>نضمن حق البائع والمشتري في جميع عمليات بيع وشراء وتبديل حسابات الألعاب.</p><button class="green" onclick="goWasata()">💬 اطلب وساطة عبر واتساب</button></div>
 <div class="bigcard" style="border-color:#3b82f6"><h3>حل جميع اعطال ومشاكل حسابات فيس بوك</h3><button class="green" onclick="openGame('fb')">💬 فك جميع اعطال الفيسبوك عبر الواتساب</button></div>
-<div class="bigcard" style="border-color:#facc15"><h3>حل اعطال واسترجاع حسابات جوجل و Google Play</h3><button class="yellow" onclick="goWA('عايز فك جميع اعطال جوجل عبر الواتساب')">💬 فك جميع اعطال جوجل عبر الواتساب</button></div>
+<div class="bigcard" style="border-color:#facc15"><h3>حل اعطال واسترجاع حسابات جوجل و Google Play</h3><button class="yellow" onclick="goGoogle()">💬 فك جميع اعطال جوجل عبر الواتساب</button></div>
 <div class="bigcard" style="border-color:#10b981"><span class="badge">🏆 القناة الرسمية لإثباتات الشحن</span><h3>قناة Alamy Store على الواتساب</h3><p>انضم الآن لقناتنا الرسمية لمشاهدة إثباتات الشحن اليومية.</p><button class="green" onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">✦ قناه إثباتات الشحن تنورنا ✦</button></div>
 </div>
 <div id="gamePage" class="page">
@@ -122,6 +122,7 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <script>
 let cart={}, currentGame='', method='بالأكونت', fbTab='الحساب والأمان';
 function goWasata(){let msg='السلام عليكم، أحتاج خدمة وساطة لشراء أو بيع حساب لعبة عبر Alamy Store.\n\n*تفاصيل الطلب و هيتم الرد فوراً:*\n*اسم اللعبة:*\n*نوع المعاملة (شراء / بيع)*\n\n*شكراً لكم🤍🫶*';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
+function goGoogle(){let msg='السلام عليكم، أحتاج خدمة فك أعطال حساب جوجل عبر Alamy Store.\n\nتفاصيل المشكلة:\n- نوع العطل (استعادة دخول / تحقق / ارتباط بلعبة): \n\nشكراً لكم ❤️';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
 const games={
 roblox:{title:'Roblox',sub:'شحن عملات روبلوكس (Robux) رسمي ومضمون بداية من 80 عملة حتى 32,500 عملة.',img:'https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800',badge:'روبوكس مضمون',cats:[{name:'1. اختر الباقات',count:'12 باقات متاحة',list:[[80,70,''],[400,245,''],[600,670,''],[800,470,'الأكثر طلبا'],[1200,690,''],[1600,890,'أفضل قيمة'],[3150,1650,''],[4000,2300,''],[4500,2600,''],[10000,5200,''],[22500,10300,''],[32500,15500,'']]}]},
 pes:{title:'eFootball PES Mobile',sub:'شحن كوينز eFootball PES Mobile من 100 حتى 30,000 كوينز بأفضل أسعار في مصر.',img:'https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800',badge:'شحن آمن 100%',cats:[{name:'1. اختر الباقات',count:'12 باقات متاحة',list:[[100,70,''],[300,170,''],[500,250,'الأكثر طلبا'],[800,410,''],[1000,445,'أفضل قيمة'],[2000,880,''],[3000,1350,''],[5000,2100,''],[10000,3950,''],[15000,5950,''],[20000,8000,''],[30000,11900,'']]}]},
