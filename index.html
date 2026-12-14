@@ -54,6 +54,16 @@ header{display:flex;justify-content:space-between;align-items:center;padding:12p
 input{width:100%;padding:13px;border-radius:12px;border:1px solid #334155;background:#0f172a;color:#fff;margin-top:10px}
 footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1.7}
 .fb-badge{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}.fb-badge span{background:#1e3a8a;color:#bfdbfe;padding:6px 12px;border-radius:20px;font-size:12px}
+.footer2{background:#020617;padding:24px 16px 30px;border-top:1px solid #1e293b;text-align:center}
+.footer2 h3{margin:0;font-size:20px}.footer2 .sub{color:#38bdf8;font-size:13px;margin:4px 0 12px}
+.footer2 p{color:#cbd5e1;font-size:14px;line-height:1.8;margin:0 0 16px}
+.footer2 h4{margin:18px 0 12px;font-size:17px}
+.footer2 .games{display:grid;grid-template-columns:1fr 1fr;gap:10px;color:#94a3b8;font-size:14px;margin-bottom:16px}
+.footer2 .support{color:#cbd5e1;font-size:14px;line-height:2.1}
+.footer2 .phone{display:inline-block;background:#0f172a;border:1px solid #1e3a8a;color:#38bdf8;padding:6px 14px;border-radius:20px;font-weight:bold;direction:ltr;margin:6px 0}
+.footer2 .btn-wa{display:block;background:#14532d;color:#4ade80;padding:14px;border-radius:14px;font-weight:bold;margin:12px 0 8px;text-decoration:none}
+.footer2 .btn-ch{display:block;background:#422006;color:#facc15;padding:14px;border-radius:14px;font-weight:bold;text-decoration:none}
+.footer2 .copy{color:#64748b;font-size:12px;margin-top:20px}
 </style>
 </head>
 <body>
@@ -95,7 +105,20 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <div class="steps"><h3>✅ خطوات إتمام الشحن</h3><div id="stepsText"></div></div>
 </div>
 <div class="bottom"><span id="bottomText">اختر باقة أو أكثر للمتابعة</span><button onclick="document.getElementById('gamePage').scrollIntoView()">عرض السلة ←</button></div>
-<footer><b style="color:#fff;font-size:16px">Alamy Store</b><br>شحن ووساطة جميع أنواع الألعاب<br><br>Alamy Store - المنصورة - 01065837523</footer>
+
+<div class="footer2">
+<h3>Alamy Store</h3>
+<div class="sub">شحن ووساطة جميع أنواع الألعاب</div>
+<p>متجرك الموثوق لشحن جميع الألعاب الإلكترونية وخدمة الوساطة وفك أعطال الحسابات في مصر بأبسط خطوات عبر واتساب.</p>
+<h4>الألعاب المتوفرة</h4>
+<div class="games"><span>Free Fire</span><span>PUBG Mobile</span><span>eFootball PES Mobile</span><span>Roblox</span><span>TikTok Coins</span><span>ترويج السوشيال ميديا</span></div>
+<h4>الدعم والقناة الرسمية</h4>
+<div class="support">🕐 متاح يومياً من 10 صباحاً حتى 2 بعد منتصف الليل<br>✅ تنفيذ فوري خلال 5 - 15 دقيقة<br>📞 رقم فرعي للدعم: <span class="phone">01067485137</span></div>
+<a class="btn-wa" href="https://wa.me/201065837523" target="_blank">💬 تواصل واتساب</a>
+<a class="btn-ch" href="https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l" target="_blank">🏆 ✦ قناة إثباتات الشحن ✦</a>
+<div class="copy">© Alamy Store 2026 — جميع الحقوق محفوظة<br>Alamy Store - المنصورة - 01065837523</div>
+</div>
+
 <script>
 let cart={}, currentGame='', method='بالأكونت', fbTab='الحساب والأمان';
 const games={
