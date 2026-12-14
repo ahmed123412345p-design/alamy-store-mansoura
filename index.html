@@ -46,8 +46,7 @@ header{display:flex;justify-content:space-between;align-items:center;padding:12p
 .alamy-glow{background:linear-gradient(90deg,#38bdf8,#a855f7,#f472b6,#facc15,#38bdf8);background-size:250% 100%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:glowMove 3s linear infinite,glowPulse 2.2s ease-in-out infinite alternate;filter:drop-shadow(0 0 10px rgba(56,189,248,.8))}
 @keyframes glowMove{to{background-position:250% 0}}
 @keyframes glowPulse{from{filter:drop-shadow(0 0 6px rgba(56,189,248,.7))}to{filter:drop-shadow(0 0 16px rgba(168,85,247,.95)) drop-shadow(0 0 22px rgba(56,189,248,.7))}}
-/* البادج نفس الصورة بالظبط */
-.badge{display:inline-flex;align-items:center;gap:8px;background:#0a1e3f;background:linear-gradient(180deg,#0d2a5e,#081a3d);color:#7dd3fc;border:1px solid #38bdf8;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:700;margin-top:14px;line-height:1.5;animation:softGlow 3.2s ease-in-out infinite alternate}
+.badge{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(180deg,#0d2a5e,#081a3d);color:#7dd3fc;border:1px solid #38bdf8;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:700;margin-top:14px;line-height:1.5;animation:softGlow 3.2s ease-in-out infinite alternate}
 .badge .spark{font-size:16px;filter:drop-shadow(0 0 4px #7dd3fc)}
 @keyframes softGlow{from{box-shadow:0 0 4px rgba(56,189,248,.25)}to{box-shadow:0 0 10px rgba(56,189,248,.45),0 0 14px rgba(56,189,248,.2)}}
 .badge2{display:inline-block;background:rgba(30,58,138,.85);color:#bfdbfe;padding:6px 14px;border-radius:20px;font-size:13px;margin-top:14px}
@@ -92,8 +91,8 @@ header{display:flex;justify-content:space-between;align-items:center;padding:12p
 .green{background:#10b981;color:#000}.yellow{background:#facc15;color:#000}
 .item{background:#111a3a;border:1px solid #2a3a63;border-radius:12px;padding:12px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:8px}
 .item span{font-size:11px;background:#0f2a1a;color:#2fe07a;padding:4px 8px;border-radius:10px;white-space:nowrap}
-.bottom{position:fixed;bottom:0;left:0;right:0;background:rgba(7,18,46,.88);border-top:1px solid #2a3a63;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:30}
-.bottom button{background:#0ea5e9;color:#fff;border:0;padding:12px 18px;border-radius:12px;font-weight:bold}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:rgba(7,18,46,.88);border-top:1px solid #2a3a63;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:30;gap:10px}
+.bottom button{background:#0ea5e9;color:#fff;border:0;padding:12px 18px;border-radius:12px;font-weight:bold;white-space:nowrap}
 input{width:100%;padding:13px;border-radius:12px;border:1px solid #334155;background:#0f172a;color:#fff;margin-top:10px}
 footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1.7}
 .fb-badge{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}.fb-badge span{background:#1e3a8a;color:#bfdbfe;padding:6px 12px;border-radius:20px;font-size:12px}
@@ -126,6 +125,33 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 .cover-fb-new .cover-text span{font-size:12px;background:#0ea5e9;padding:6px 10px;border-radius:10px;display:inline-block;margin-top:8px}
 .plate-big{position:relative}
 .plate-big:before{content:'';position:absolute;inset:0;border-radius:20px;padding:2px;background:conic-gradient(from var(--a),#0ea5e9,#a855f7,#22c55e,#facc15,#f472b6,#0ea5e9);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.6;animation:spin 5s linear infinite;pointer-events:none}
+.checkout-head{text-align:center;margin:16px 0 8px}.checkout-head h2{font-size:26px;margin:0}.checkout-head p{color:#94a3b8;font-size:13px;line-height:1.6;margin:8px 0 0}
+.step-card{background:rgba(13,21,51,.92);border:1px solid rgba(56,189,248,.25);border-radius:18px;padding:16px;margin:14px 0;box-shadow:0 0 14px rgba(0,0,0,.3)}
+.step-title{display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:17px;font-weight:900;margin-bottom:12px}
+.step-title .num{background:#0ea5e9;color:#fff;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex:0 0 26px}
+.sum-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:14px}
+.sum-row:last-child{border-bottom:0}
+.sum-row span:first-child{color:#94a3b8}
+.sum-row b{font-size:14px}
+.sum-total{display:flex;justify-content:space-between;align-items:center;padding-top:12px;font-size:16px;font-weight:900}
+.sum-total b{color:#38bdf8;font-size:18px}
+.pay-num{text-align:center;margin:6px 0}.pay-num small{color:#94a3b8;font-size:12px}.pay-num b{display:block;font-size:26px;letter-spacing:1px;direction:ltr;margin:4px 0}
+.copy-btn{background:#0e3a5e;color:#7dd3fc;border:1px solid #155e75;width:100%;padding:12px;border-radius:12px;font-weight:bold;font-size:14px;cursor:pointer}
+.proof-box{background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.25);border-radius:14px;padding:12px;text-align:center;margin-top:12px}
+.proof-box b{font-size:13px}.proof-box p{color:#94a3b8;font-size:12px;line-height:1.6;margin:6px 0 10px}
+.proof-btn{background:#14532d;color:#4ade80;border:1px solid #22c55e;width:100%;padding:12px;border-radius:12px;font-weight:bold;font-size:14px}
+.phone-wrap{position:relative}
+.phone-input{width:100%;padding:14px 44px 14px 14px;border-radius:14px;border:2px solid #facc15;background:#0f172a;color:#fff;font-size:16px;direction:ltr;text-align:left}
+.phone-input:focus{outline:none;border-color:#facc15;box-shadow:0 0 12px rgba(250,204,21,.35)}
+.phone-icon{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:18px}
+.phone-count{display:flex;justify-content:space-between;align-items:center;margin:10px 0 0;font-size:13px}
+.phone-count .c{background:#422006;color:#facc15;padding:4px 10px;border-radius:10px;font-weight:bold}
+.confirm-btn{background:#22c55e;color:#000;width:100%;padding:15px;border-radius:14px;border:0;font-weight:900;font-size:17px;margin-top:14px;box-shadow:0 0 16px rgba(34,197,94,.4)}
+.confirm-note{color:#94a3b8;font-size:13px;line-height:1.8;margin-top:12px}
+.confirm-note b{color:#fff}
+.top-actions{display:flex;gap:10px;margin:10px 0}
+.top-actions button{flex:1;padding:12px;border-radius:14px;border:0;font-weight:bold;font-size:13px}
+.btn-edit{background:#1e293b;color:#fff}.btn-wa-top{background:#0f2a1a;color:#2fe07a;border:1px solid #2fe07a}
 </style>
 </head>
 <body>
@@ -169,14 +195,15 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <button class="exit-btn" onclick="showHome()">✕</button>
 </div>
 <div id="gameContent"></div>
-<div class="cartbox"><h3>🛒 الأصناف المختارة</h3><div id="cartList"><p>لم تقم باختيار أي باقة بعد - اضغط على + في أي باقة لإضافتها هنا — يمكنك اختيار أكثر من صنف وتكرار نفس الباقة حتى 20 مرة.</p></div><p id="total" style="color:#fff;font-weight:bold;font-size:16px"></p>
-<input id="playerId" placeholder="اكتب ID اللاعب / رقم الهاتف (11 رقم) / اسم الأكونت">
-<button class="btn-blue" onclick="checkout()">تأكيد الطلب عبر واتساب 💬</button>
-<button class="btn-dark" onclick="showHome()">→ العودة لجميع الألعاب</button>
-</div>
+<div id="cartSection"></div>
 <div class="steps"><h3>✅ خطوات إتمام الشحن</h3><div id="stepsText"></div></div>
 </div>
-<div class="bottom"><span id="bottomText">اختر باقة أو أكثر للمتابعة</span><button onclick="document.getElementById('gamePage').scrollIntoView()">عرض السلة ←</button></div>
+<div id="checkoutPage" class="page">
+<div class="top-actions"><button class="btn-edit" onclick="backToGame()">→ تعديل الباقات</button><button class="btn-wa-top" onclick="goWasata()">إتمام الطلب عبر واتساب</button></div>
+<div class="checkout-head"><h2>إتمام الطلب والدفع</h2><p>اتبع الخطوات البسيطة بالأسفل لإرسال طلبك لصاحب المتجر في دقائق.</p></div>
+<div id="checkoutContent"></div>
+</div>
+<div class="bottom"><span id="bottomText">اختر باقة أو أكثر للمتابعة</span><button id="bottomBtn" onclick="goCheckout()">متابعة للدفع ←</button></div>
 
 <div class="footer2">
 <h3><span class="alamy-glow">Alamy Store</span></h3>
@@ -192,7 +219,7 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 </div>
 
 <script>
-let cart={}, currentGame='', method='بالأكونت', fbTab='الحساب والأمان';
+let cart={}, currentGame='', method='بالأكونت', fbTab='الحساب والأمان', playerPhone='', playerId='';
 function goWasata(){let msg='السلام عليكم، أحتاج خدمة وساطة لشراء أو بيع حساب لعبة عبر Alamy Store.\n\n*تفاصيل الطلب و هيتم الرد فوراً:*\n*اسم اللعبة:*\n*نوع المعاملة (شراء / بيع)*\n\n*شكراً لكم🤍🫶*';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
 function goGoogle(){let msg='السلام عليكم، أحتاج خدمة فك أعطال حساب جوجل عبر Alamy Store.\n\nتفاصيل المشكلة:\n- نوع العطل (استعادة دخول / تحقق / ارتباط بلعبة): \n\nشكراً لكم ❤️';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
 function goFb(){let msg='السلام عليكم، أحتاج خدمة فك أعطال حساب فيس بوك عبر Alamy Store.\n\nتفاصيل المشكلة:\n- نوع العطل (تأكيد هوية / تعطيل / ارتباط بلعبة): \n\nشكراً لكم ❤️';window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg));}
@@ -224,7 +251,7 @@ fb:{title:'حل جميع اعطال ومشاكل حسابات فيس بوك',sub
 google:{title:'حل أعطال واسترجاع حسابات جوجل و Google Play',sub:'حل أعطال واسترجاع حسابات جوجل و Google Play',img:'https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=800',badge:'فك أعطال جوجل',isGoogle:true}
 };
 function getCats(g){if(g.catsAccount){return method=='بالأكونت'?g.catsAccount:g.catsID;}return g.cats;}
-function openGame(k){currentGame=k;cart={};method='بالأكونت';updateCart();document.getElementById('home').style.display='none';document.getElementById('gamePage').classList.add('active');renderGame();window.scrollTo(0,0);}
+function openGame(k){currentGame=k;cart={};method='بالأكونت';updateCart();document.getElementById('home').style.display='none';document.getElementById('gamePage').classList.add('active');document.getElementById('checkoutPage').classList.remove('active');renderGame();window.scrollTo(0,0);}
 function fbBox(p){return `<div class="fb-box" onclick="goFbProblem('${p.replace(/'/g,'')}')"><b>${p}</b><small>✅ متاح حلها</small><button>اطلب حل المشكلة 💬</button></div>`;}
 function googleBox(p){return `<div class="fb-box" onclick="goGoogleProblem('${p.replace(/'/g,'')}')"><b>${p}</b><small>✅ متاح الحل</small><button>اطلب حل المشكلة 💬</button></div>`;}
 function renderGame(){let g=games[currentGame];let html=`<div class="game-banner" style="background-image:url('${g.img}')"><span>${g.badge}</span></div><h2 style="font-size:24px;margin:14px 0 6px">${g.title}</h2><p style="color:#94a3b8;font-size:13px;line-height:1.6">${g.sub}</p>`;
@@ -246,14 +273,25 @@ if(g.showTabs){html+=`<h3 style="margin:18px 0 0">1. اختر طريقة الش�
 let cats=getCats(g);
 cats.forEach((c,ci)=>{html+=`<div class="cat"><b>${c.name}</b><span>${c.count}</span></div><div class="pkg-grid">`;c.list.forEach((pkg,pi)=>{let key=method+'-'+ci+'-'+pi;let label=typeof pkg[0]=='string'?pkg[0]:pkg[0]+' '+(currentGame=='pubg'?'شدة UC':currentGame=='ff'?'جوهرة':currentGame=='pes'?'كوينز':currentGame=='roblox'?'عملة':currentGame=='tiktok'?'عملة':'متابع');let qty=cart[key]?cart[key].qty:0;let sel=qty>0?'sel':'';html+=`<div class="pkg ${sel}" id="pkg${key}"><div class="dot"></div>${pkg[2]?`<span class="tag">${pkg[2]}</span><br>`:''}<b>${label}</b><small>${pkg[1]} جنيه</small><div class="qty"><button onclick="changeQty('${key}','${label}',${pkg[1]},-1)">-</button><b id="qty${key}">${qty} x</b><button class="plus" onclick="changeQty('${key}','${label}',${pkg[1]},1)">+</button></div><button class="addbtn" onclick="changeQty('${key}','${label}',${pkg[1]},1)">+ أضف للطلب</button></div>`});html+=`</div>`});
 document.getElementById('stepsText').innerHTML='1. اختر أولا طريقة الشحن: (بالأكونت) أو (بالـ ID) - الأسعار بتتغير حسب الطريقة.<br>2. دوس + عشان تزود نفس الباقة لحد 20 مرة، ودوس - عشان تنقص.<br>3. أكد الطلب وأرفق صورة التحويل في واتساب لاستلام طلبك.';}
-document.getElementById('gameContent').innerHTML=html;}
+document.getElementById('gameContent').innerHTML=html;renderCart();}
 function setMethod(m){method=m;cart={};updateCart();renderGame();}
 function setFb(t){fbTab=t;renderGame();}
-function showHome(){document.getElementById('home').style.display='block';document.getElementById('gamePage').classList.remove('active');window.scrollTo(0,0);}
-function changeQty(key,label,pr,delta){let cur=cart[key]?cart[key].qty:0;let n=cur+delta;if(n<0)n=0;if(n>20){alert('أقصى عدد 20 مرة لنفس الباقة');return;}if(n==0){delete cart[key];}else{cart[key]={key,label,pr,qty:n,game:currentGame,method};}updateCart();let q=document.getElementById('qty'+key);if(q)q.innerText=n+' x';let el=document.getElementById('pkg'+key);if(el){if(n>0)el.classList.add('sel');else el.classList.remove('sel');}}
-function updateCart(){let list=document.getElementById('cartList');let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let count=items.reduce((s,c)=>s+c.qty,0);if(items.length==0){list.innerHTML='<p>لم تقم باختيار أي باقة بعد - اضغط على + في أي باقة لإضافتها هنا — يمكنك اختيار أكثر من صنف وتكرار نفس الباقة حتى 20 مرة.</p>';document.getElementById('total').innerHTML='';document.getElementById('bottomText').innerText='اختر باقة أو أكثر للمتابعة';}else{list.innerHTML=items.map(c=>`<div class="item">${games[c.game].title} (${c.method}) - ${c.label} × ${c.qty} <b>${c.pr*c.qty} جنيه</b></div>`).join('');document.getElementById('total').innerHTML='الإجمالي: '+total+' جنيه';document.getElementById('bottomText').innerText=count+' باقة - '+total+' جنيه';}}
+function showHome(){document.getElementById('home').style.display='block';document.getElementById('gamePage').classList.remove('active');document.getElementById('checkoutPage').classList.remove('active');window.scrollTo(0,0);}
+function backToGame(){document.getElementById('checkoutPage').classList.remove('active');document.getElementById('gamePage').classList.add('active');window.scrollTo(0,0);}
+function changeQty(key,label,pr,delta){let cur=cart[key]?cart[key].qty:0;let n=cur+delta;if(n<0)n=0;if(n>20){alert('أقصى عدد 20 مرة لنفس الباقة');return;}if(n==0){delete cart[key];}else{cart[key]={key,label,pr,qty:n,game:currentGame,method};}updateCart();renderCart();let q=document.getElementById('qty'+key);if(q)q.innerText=n+' x';let el=document.getElementById('pkg'+key);if(el){if(n>0)el.classList.add('sel');else el.classList.remove('sel');}}
+function removeItem(key){delete cart[key];updateCart();renderCart();renderGame();}
+function clearCart(){cart={};updateCart();renderCart();renderGame();}
+function renderCart(){let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let html='';if(items.length==0){html=`<div class="cartbox"><h3>🛒 الأصناف المختارة</h3><p>لم تقم باختيار أي باقة بعد - اضغط على + في أي باقة لإضافتها هنا.</p></div>`;}else{html=`<div class="cartbox"><h3>🛒 الأصناف المختارة</h3><p>تحكم في كمية كل صنف بحرية أو أضف أصنافاً أخرى من الأعلى</p><div style="text-align:left;margin:8px 0"><button onclick="clearCart()" style="background:#3b1220;color:#f87171;border:1px solid #7f1d1d;padding:8px 14px;border-radius:10px;font-weight:bold">🗑 مسح الكل</button></div>`+items.map(c=>`<div class="item"><span style="flex:1;text-align:right;background:transparent;color:#fff;padding:0;font-size:13px">${games[c.game].title} (${c.method}) - ${c.label}<br><small style="color:#38bdf8">سعر الوحدة: ${c.pr} جنيه • الإجمالي: ${c.pr*c.qty} جنيه</small></span><span style="display:flex;gap:6px;align-items:center;background:transparent;padding:0"><button onclick="changeQty('${c.key}','${c.label}',${c.pr},-1)" style="width:32px;height:32px;border-radius:50%;border:0;background:#1e293b;color:#fff;font-size:18px">-</button><b>${c.qty}</b><button onclick="changeQty('${c.key}','${c.label}',${c.pr},1)" style="width:32px;height:32px;border-radius:50%;border:0;background:#0ea5e9;color:#fff;font-size:18px">+</button><button onclick="removeItem('${c.key}')" style="background:#3b1220;color:#f87171;border:0;padding:8px;border-radius:10px">🗑</button></span></div>`).join('')+`<p style="color:#fff;font-weight:bold;font-size:16px">الإجمالي: ${total} جنيه</p><input id="playerId" value="${playerId}" placeholder="اكتب ID اللاعب / اسم الأكونت" oninput="playerId=this.value"><button class="btn-blue" onclick="goCheckout()">متابعة للدفع ←</button></div>`;}
+document.getElementById('cartSection').innerHTML=html;}
+function updateCart(){let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let count=items.reduce((s,c)=>s+c.qty,0);if(items.length==0){document.getElementById('bottomText').innerText='اختر باقة أو أكثر للمتابعة';document.getElementById('bottomBtn').innerText='متابعة للدفع ←';}else{document.getElementById('bottomText').innerText=count+' صنف • '+total+' جنيه';document.getElementById('bottomBtn').innerText='متابعة للدفع ←';}}
+function goCheckout(){let items=Object.values(cart);if(items.length==0){alert('اختر باقة الأول');return;}playerId=document.getElementById('playerId')?document.getElementById('playerId').value:playerId;document.getElementById('gamePage').classList.remove('active');document.getElementById('checkoutPage').classList.add('active');renderCheckout();window.scrollTo(0,0);}
+function renderCheckout(){let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let html=`<div class="step-card"><div class="step-title">ملخص الطلب <span class="num">1</span></div>`+items.map(c=>`<div class="sum-row"><span>اللعبة</span><b>${games[c.game].title}</b></div><div class="sum-row"><span>الباقة</span><b>${c.label} (${c.method})</b></div><div class="sum-row"><span>الكمية</span><b>${c.qty}</b></div><div class="sum-row"><span>سعر الوحدة</span><b>${c.pr} جنيه</b></div>`).join('')+`<div class="sum-total"><span>إجمالي المبلغ المطلوب</span><b>${total} جنيه</b></div></div><div class="step-card"><div class="step-title">حوّل المبلغ إلى رقم المتجر <span class="num">2</span></div><div style="text-align:center"><span style="background:#1e293b;color:#94a3b8;padding:6px 12px;border-radius:10px;font-size:12px">💳 فودافون كاش / إنستاباي</span><p style="color:#cbd5e1;font-size:13px;line-height:1.7;margin:12px 0">قم بتحويل <b style="color:#38bdf8">${total} جنيه</b> إلى الرقم التالي واحتفظ بصورة التحويل لإرسالها على واتساب:</p></div><div class="pay-num"><small>رقم التحويل</small><b>01065837523</b></div><button class="copy-btn" onclick="copyNum(this)">📋 نسخ الرقم</button><div class="proof-box"><b>🛡️ عايز تطمن قبل ما تحول الفلوس؟</b><p>شاهد قناة الواتساب الرسمية وإثباتات الشحن اليومية لعملائنا.</p><button class="proof-btn" onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">↗ خش شوف القناة وإثباتات الشحن</button></div></div><div class="step-card" style="border-color:#facc15"><div style="text-align:center"><span style="background:#422006;color:#facc15;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:bold">★ خطوة مهمة • أدخل رقمك هنا ★</span></div><div class="phone-count"><span style="color:#fff;font-weight:bold">رقم الهاتف المحوّل منه <span style="color:#f87171">*</span></span><span class="c" id="phoneCount">0/11</span></div><div class="phone-wrap" style="margin-top:10px"><input id="phoneInput" class="phone-input" type="tel" maxlength="11" inputmode="numeric" placeholder="01xxxxxxxxx" oninput="onPhone(this)"><span class="phone-icon">📞</span></div><p style="color:#cbd5e1;font-size:12px;line-height:1.7;margin:10px 0 0">اكتب رقم الموبايل المكوّن من 11 رقماً الذي حوّلت منه المبلغ (أرقام فقط).</p><div id="phoneErr" style="color:#f87171;font-size:12px;margin-top:6px;display:none">اكتب رقم موبايل صحيح 11 رقم يبدأ بـ 01</div><button class="confirm-btn" onclick="confirmOrder()">تأكيد الطلب - Confirm Order 💬</button><div class="confirm-note"><b>بعد الضغط على تأكيد الطلب:</b><br>↗ سيفتح محادثة واتساب مع صاحب المتجر برسالة جاهزة تحتوي على تفاصيل طلبك.<br>🖼️ أرفق صورة التحويل يدوياً من معرض الصور في هاتفك وأرسلها في نفس المحادثة.</div></div>`;
+document.getElementById('checkoutContent').innerHTML=html;}
+function onPhone(el){el.value=el.value.replace(/[^0-9]/g,'').slice(0,11);playerPhone=el.value;let c=document.getElementById('phoneCount');if(c)c.innerText=el.value.length+'/11';let err=document.getElementById('phoneErr');if(err)err.style.display='none';}
+function copyNum(btn){navigator.clipboard.writeText('01065837523').then(()=>{btn.innerText='✅ تم النسخ!';setTimeout(()=>{btn.innerText='📋 نسخ الرقم'},1500);}).catch(()=>{alert('الرقم: 01065837523')});}
 function goWA(msg){window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg||'عايز اشحن'))}
-function checkout(){let items=Object.values(cart);if(items.length==0){alert('اختر باقة الأول');return;}let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let id=document.getElementById('playerId').value;let txt='عايز اشحن '+games[currentGame].title+'\n'+items.map(c=>c.method+' - '+c.label+' × '+c.qty+' = '+c.pr*c.qty+' جنيه').join('\n')+'\nالإجمالي: '+total+' جنيه\nID / الأكونت: '+id;goWA(txt);}
+function confirmOrder(){let items=Object.values(cart);if(items.length==0){alert('اختر باقة الأول');return;}if(!playerPhone || playerPhone.length!==11 || !playerPhone.startsWith('01')){let err=document.getElementById('phoneErr');if(err)err.style.display='block';alert('اكتب رقم الموبايل المحول منه - 11 رقم يبدأ بـ 01');return;}let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let txt='عايز اشحن '+games[currentGame].title+'\n'+items.map(c=>c.method+' - '+c.label+' × '+c.qty+' = '+c.pr*c.qty+' جنيه').join('\n')+'\nالإجمالي: '+total+' جنيه\nID / الأكونت: '+playerId+'\nرقم الموبايل المحول منه: '+playerPhone+'\n(هبعت صورة التحويل دلوقتي)';goWA(txt);}
+function checkout(){goCheckout();}
 </script>
 </body>
 </html>
