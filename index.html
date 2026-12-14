@@ -4,87 +4,92 @@
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Alamy Store - متجر العالمي</title>
 <style>
-*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#030614;color:#fff;padding-bottom:90px;overflow-x:hidden;position:relative}
-body:before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(600px 300px at 15% 10%,rgba(14,165,233,.35),transparent 60%),radial-gradient(500px 300px at 85% 20%,rgba(168,85,247,.30),transparent 60%),radial-gradient(600px 400px at 50% 60%,rgba(59,130,246,.22),transparent 60%),radial-gradient(400px 300px at 80% 85%,rgba(16,185,129,.18),transparent 60%);animation:lights 6s ease-in-out infinite alternate}
-@keyframes lights{from{opacity:.7;transform:scale(1)}to{opacity:1;transform:scale(1.05)}}
+@property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
+*{box-sizing:border-box}body{margin:0;font-family:Arial;background:#04071a;color:#fff;padding-bottom:90px;overflow-x:hidden}
+body:before{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(500px 250px at 15% 8%,rgba(14,165,233,.12),transparent 60%),radial-gradient(450px 250px at 85% 15%,rgba(168,85,247,.10),transparent 60%),radial-gradient(500px 300px at 50% 80%,rgba(16,185,129,.08),transparent 60%)}
 body>*{position:relative;z-index:1}
-header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:rgba(7,18,46,.85);backdrop-filter:blur(10px);position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(56,189,248,.35);box-shadow:0 0 25px rgba(14,165,233,.25)}
-.logo{font-weight:900;font-size:20px;line-height:1;text-shadow:0 0 15px #38bdf8}.logo span{display:block;font-size:11px;color:#38bdf8}
-.wa{background:#0f2a1a;color:#2fe07a;border:1px solid #2fe07a;padding:8px 16px;border-radius:20px;font-weight:bold;box-shadow:0 0 18px rgba(47,224,122,.5)}
-.hero{padding:16px;text-align:center}.hero-img{width:100%;max-width:390px;border-radius:22px;border:2px solid #38bdf8;box-shadow:0 0 25px #0ea5e9,0 0 50px #0ea5e9,0 0 90px rgba(168,85,247,.45);animation:g 2s infinite alternate;display:block;margin:auto}
-@keyframes g{from{box-shadow:0 0 20px #0ea5e9,0 0 40px rgba(168,85,247,.3)}to{box-shadow:0 0 35px #38bdf8,0 0 70px #0ea5e9,0 0 100px rgba(168,85,247,.5)}}
-.badge{display:inline-block;background:rgba(30,58,138,.85);color:#bfdbfe;padding:6px 14px;border-radius:20px;font-size:13px;margin-top:14px;border:1px solid rgba(56,189,248,.5);box-shadow:0 0 18px rgba(56,189,248,.4)}
-.btn-blue{background:linear-gradient(135deg,#0ea5e9,#2563eb);color:#fff;border:0;width:100%;padding:14px;border-radius:14px;font-weight:bold;font-size:16px;margin-top:14px;box-shadow:0 0 22px rgba(14,165,233,.6)}
-.btn-dark{background:#0f172a;color:#fff;border:1px solid #334155;width:100%;padding:13px;border-radius:14px;font-weight:bold;margin-top:10px;box-shadow:0 0 15px rgba(0,0,0,.4)}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:16px}
-.card{background:rgba(22,32,63,.9);border:1px solid rgba(56,189,248,.45);border-radius:18px;overflow:hidden;padding-bottom:12px;cursor:pointer;box-shadow:0 0 18px rgba(14,165,233,.25),inset 0 0 18px rgba(14,165,233,.08)}
-.card .img{height:170px;background-size:cover;background-position:center;padding:8px;display:flex;align-items:flex-start;box-shadow:inset 0 -40px 40px rgba(0,0,0,.5)}
-.card .img span{background:rgba(0,0,0,.75);font-size:11px;padding:4px 8px;border-radius:10px;border:1px solid rgba(255,255,255,.2)}
-.card h3{margin:10px 12px 4px;font-size:16px;text-shadow:0 0 10px rgba(56,189,248,.5)}.card p{margin:0 12px;color:#94a3b8;font-size:12px;line-height:1.5;height:36px;overflow:hidden}
-.price{display:flex;justify-content:space-between;padding:10px 12px}.price b{color:#38bdf8;text-shadow:0 0 10px #38bdf8}
-.card button{background:linear-gradient(135deg,#0e5a7a,#0ea5e9);color:#fff;border:0;width:calc(100% - 24px);margin:0 12px;padding:11px;border-radius:10px;font-weight:bold;box-shadow:0 0 15px rgba(14,165,233,.45)}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:rgba(7,18,46,.9);position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(56,189,248,.22)}
+.logo{font-weight:900;font-size:20px;line-height:1}.logo span{display:block;font-size:11px;color:#38bdf8}
+.wa{background:#0f2a1a;color:#2fe07a;border:1px solid #2fe07a;padding:8px 16px;border-radius:20px;font-weight:bold}
+.hero{padding:16px;text-align:center}.hero-img{width:100%;max-width:390px;border-radius:22px;border:2px solid rgba(56,189,248,.6);display:block;margin:auto;box-shadow:0 0 18px rgba(14,165,233,.35)}
+.badge{display:inline-block;background:#1e3a8a;color:#bfdbfe;padding:6px 14px;border-radius:20px;font-size:13px;margin-top:14px}
+.btn-blue{background:#0ea5e9;color:#fff;border:0;width:100%;padding:14px;border-radius:14px;font-weight:bold;font-size:16px;margin-top:14px}
+.btn-dark{background:#0f172a;color:#fff;border:1px solid #334155;width:100%;padding:13px;border-radius:14px;font-weight:bold;margin-top:10px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:16px}
+/* بلايت خفيف بيلف حوالين المربع */
+.plate{position:relative;background:#121c3d;border-radius:18px;overflow:hidden;padding:2px}
+.plate:before{content:'';position:absolute;inset:0;border-radius:18px;padding:2px;background:conic-gradient(from var(--a),#0ea5e9,#a855f7,#22c55e,#facc15,#f472b6,#0ea5e9);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.55;animation:spin 4.5s linear infinite;pointer-events:none}
+@keyframes spin{to{--a:360deg}}
+.card{position:relative;background:#16203f;border-radius:16px;overflow:hidden;padding-bottom:12px;cursor:pointer;z-index:1}
+.card .img{height:170px;background-size:cover;background-position:center;padding:8px;display:flex;align-items:flex-start}
+.card .img span{background:rgba(0,0,0,.72);font-size:11px;padding:4px 8px;border-radius:10px}
+.card h3{margin:10px 12px 4px;font-size:16px}.card p{margin:0 12px;color:#94a3b8;font-size:12px;line-height:1.5;height:36px;overflow:hidden}
+.price{display:flex;justify-content:space-between;padding:10px 12px}.price b{color:#38bdf8}
+.card button{background:#0e5a7a;color:#fff;border:0;width:calc(100% - 24px);margin:0 12px;padding:11px;border-radius:10px;font-weight:bold}
 .page{display:none;padding:16px;padding-top:0}.page.active{display:block}
-.sticky-nav{position:sticky;top:60px;z-index:40;background:#050a1e;padding:10px 0;display:flex;gap:10px}
+.sticky-nav{position:sticky;top:60px;z-index:40;background:#04071a;padding:10px 0;display:flex;gap:10px}
 .sticky-nav button{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;font-size:15px}
-.back-btn{background:#1e293b;color:#fff}.home-btn{background:#0ea5e9;color:#fff;box-shadow:0 0 15px rgba(14,165,233,.5)}.exit-btn{background:#dc2626;color:#fff;flex:0 0 50px}
-.game-banner{height:220px;border-radius:16px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:12px;margin-top:10px;border:1px solid rgba(56,189,248,.5);box-shadow:0 0 30px rgba(14,165,233,.4)}
-.game-banner span{position:absolute;top:12px;left:12px;background:#0ea5e9;padding:5px 10px;border-radius:10px;font-size:12px;box-shadow:0 0 12px #0ea5e9}
-.tabs{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}.tab{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;background:#1e293b;color:#fff;min-width:120px}.tab.on{background:#0ea5e9;box-shadow:0 0 18px rgba(14,165,233,.6)}
-.cat{margin:18px 0 10px;display:flex;justify-content:space-between;align-items:center}.cat b{font-size:17px;text-shadow:0 0 10px rgba(56,189,248,.4)}.cat span{color:#38bdf8;font-size:12px}
+.back-btn{background:#1e293b;color:#fff}.home-btn{background:#0ea5e9;color:#fff}.exit-btn{background:#dc2626;color:#fff;flex:0 0 50px}
+.game-banner{height:220px;border-radius:16px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:12px;margin-top:10px}
+.game-banner span{position:absolute;top:12px;left:12px;background:#0ea5e9;padding:5px 10px;border-radius:10px;font-size:12px}
+.tabs{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}.tab{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;background:#1e293b;color:#fff;min-width:120px}.tab.on{background:#0ea5e9}
+.cat{margin:18px 0 10px;display:flex;justify-content:space-between;align-items:center}.cat b{font-size:17px}.cat span{color:#38bdf8;font-size:12px}
 .pkg-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.pkg{background:rgba(22,32,63,.9);border:1px solid rgba(42,58,99,.9);border-radius:16px;padding:14px;text-align:center;position:relative;box-shadow:0 0 12px rgba(0,0,0,.3)}
-.pkg.sel{border-color:#0ea5e9;background:#0c2a4a;box-shadow:0 0 20px rgba(14,165,233,.5)}
-.pkg .tag{font-size:11px;background:#facc15;color:#000;padding:3px 8px;border-radius:10px;display:inline-block;margin-bottom:8px;box-shadow:0 0 12px rgba(250,204,21,.5)}
+.pkg{background:#16203f;border:1px solid #2a3a63;border-radius:16px;padding:14px;text-align:center;position:relative}
+.pkg.sel{border-color:#0ea5e9;background:#0c2a4a}
+.pkg .tag{font-size:11px;background:#facc15;color:#000;padding:3px 8px;border-radius:10px;display:inline-block;margin-bottom:8px}
 .pkg .dot{position:absolute;top:10px;left:10px;width:20px;height:20px;border:2px solid #475569;border-radius:50%}
-.pkg.sel .dot{background:#0ea5e9;border-color:#0ea5e9;box-shadow:0 0 10px #0ea5e9}
+.pkg.sel .dot{background:#0ea5e9;border-color:#0ea5e9}
 .pkg b{font-size:15px;display:block}.pkg small{color:#38bdf8;font-size:15px;font-weight:bold;display:block;margin:6px 0 10px}
 .qty{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px}
 .qty button{width:36px;height:36px;border-radius:50%;border:0;font-size:20px;font-weight:bold;background:#1e293b;color:#fff;padding:0}
-.qty button.plus{background:#0ea5e9;box-shadow:0 0 12px #0ea5e9}
+.qty button.plus{background:#0ea5e9}
 .qty b{font-size:16px;min-width:30px}
 .pkg .addbtn{background:#1e293b;color:#fff;border:0;padding:10px;width:100%;border-radius:10px;font-weight:bold;margin-top:8px}
-.cartbox{background:rgba(17,26,58,.95);border:1px solid rgba(42,58,99,.9);border-radius:16px;padding:16px;margin-top:16px;box-shadow:0 0 20px rgba(14,165,233,.2)}
+.cartbox{background:#111a3a;border:1px solid #2a3a63;border-radius:16px;padding:16px;margin-top:16px}
 .cartbox h3{margin:0 0 8px}.cartbox p{color:#94a3b8;font-size:13px;line-height:1.6}
-.steps{background:rgba(17,26,58,.95);border:1px solid rgba(42,58,99,.9);border-radius:16px;padding:16px;margin-top:12px}
+.steps{background:#111a3a;border:1px solid #2a3a63;border-radius:16px;padding:16px;margin-top:12px}
 .steps div{margin-bottom:10px;font-size:13px;line-height:1.6;color:#cbd5e1}
-.bigcard{margin:16px;background:rgba(13,21,51,.92);border:1px solid #f59e0b;border-radius:20px;padding:16px;text-align:center;overflow:hidden;box-shadow:0 0 22px rgba(245,158,11,.25),inset 0 0 20px rgba(245,158,11,.08)}
+.bigcard{margin:16px;background:#0d1533;border-radius:20px;padding:16px;text-align:center;overflow:hidden;position:relative}
 .bigcard button{width:100%;padding:13px;border:0;border-radius:12px;font-weight:bold;font-size:15px;margin-top:12px}
-.green{background:linear-gradient(135deg,#10b981,#059669);color:#000;box-shadow:0 0 18px rgba(16,185,129,.5)}.yellow{background:linear-gradient(135deg,#facc15,#f59e0b);color:#000;box-shadow:0 0 18px rgba(250,204,21,.5)}
+.green{background:#10b981;color:#000}.yellow{background:#facc15;color:#000}
 .item{background:#111a3a;border:1px solid #2a3a63;border-radius:12px;padding:12px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:8px}
 .item span{font-size:11px;background:#0f2a1a;color:#2fe07a;padding:4px 8px;border-radius:10px;white-space:nowrap}
-.bottom{position:fixed;bottom:0;left:0;right:0;background:rgba(7,18,46,.92);backdrop-filter:blur(10px);border-top:1px solid rgba(56,189,248,.35);padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:30;box-shadow:0 -5px 25px rgba(14,165,233,.25)}
-.bottom button{background:#0ea5e9;color:#fff;border:0;padding:12px 18px;border-radius:12px;font-weight:bold;box-shadow:0 0 15px rgba(14,165,233,.5)}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:#07122e;border-top:1px solid #2a3a63;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:30}
+.bottom button{background:#0ea5e9;color:#fff;border:0;padding:12px 18px;border-radius:12px;font-weight:bold}
 input{width:100%;padding:13px;border-radius:12px;border:1px solid #334155;background:#0f172a;color:#fff;margin-top:10px}
 footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1.7}
-.fb-badge{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}.fb-badge span{background:#1e3a8a;color:#bfdbfe;padding:6px 12px;border-radius:20px;font-size:12px;box-shadow:0 0 12px rgba(59,130,246,.4)}
+.fb-badge{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}.fb-badge span{background:#1e3a8a;color:#bfdbfe;padding:6px 12px;border-radius:20px;font-size:12px}
 .footer2{background:#020617;padding:24px 16px 30px;border-top:1px solid #1e293b;text-align:center}
 .footer2 h3{margin:0;font-size:20px}.footer2 .sub{color:#38bdf8;font-size:13px;margin:4px 0 12px}
 .footer2 p{color:#cbd5e1;font-size:14px;line-height:1.8;margin:0 0 16px}
 .footer2 h4{margin:18px 0 12px;font-size:17px}
 .footer2 .games{display:grid;grid-template-columns:1fr 1fr;gap:10px;color:#94a3b8;font-size:14px;margin-bottom:16px}
 .footer2 .support{color:#cbd5e1;font-size:14px;line-height:2.1}
-.footer2 .phone{display:inline-block;background:#0f172a;border:1px solid #1e3a8a;color:#38bdf8;padding:6px 14px;border-radius:20px;font-weight:bold;direction:ltr;margin:6px 0;box-shadow:0 0 12px rgba(56,189,248,.35)}
-.footer2 .btn-wa{display:block;background:#14532d;color:#4ade80;padding:14px;border-radius:14px;font-weight:bold;margin:12px 0 8px;text-decoration:none;box-shadow:0 0 18px rgba(74,222,128,.4)}
-.footer2 .btn-ch{display:block;background:#422006;color:#facc15;padding:14px;border-radius:14px;font-weight:bold;text-decoration:none;box-shadow:0 0 18px rgba(250,204,21,.35)}
+.footer2 .phone{display:inline-block;background:#0f172a;border:1px solid #1e3a8a;color:#38bdf8;padding:6px 14px;border-radius:20px;font-weight:bold;direction:ltr;margin:6px 0}
+.footer2 .btn-wa{display:block;background:#14532d;color:#4ade80;padding:14px;border-radius:14px;font-weight:bold;margin:12px 0 8px;text-decoration:none}
+.footer2 .btn-ch{display:block;background:#422006;color:#facc15;padding:14px;border-radius:14px;font-weight:bold;text-decoration:none}
 .footer2 .copy{color:#64748b;font-size:12px;margin-top:20px}
 .sec-title{margin:18px 0 10px;font-size:17px;color:#38bdf8}
-.fb-box{background:rgba(22,32,63,.9);border:1px solid rgba(42,58,99,.9);border-radius:16px;padding:14px;text-align:center;cursor:pointer;box-shadow:0 0 14px rgba(14,165,233,.2)}
+.fb-box{background:#16203f;border:1px solid #2a3a63;border-radius:16px;padding:14px;text-align:center;cursor:pointer}
 .fb-box b{font-size:14px;line-height:1.6;display:block;min-height:66px}
 .fb-box small{display:inline-block;background:#0f2a1a;color:#2fe07a;padding:5px 10px;border-radius:10px;font-size:12px;margin:10px 0}
-.fb-box button{background:#0ea5e9;color:#fff;border:0;padding:10px;width:100%;border-radius:10px;font-weight:bold;box-shadow:0 0 12px rgba(14,165,233,.4)}
-.google-intro{background:#111a3a;border:1px solid #facc15;border-radius:16px;padding:14px;font-size:13px;line-height:1.8;color:#cbd5e1;margin:12px 0;box-shadow:0 0 15px rgba(250,204,21,.25)}
+.fb-box button{background:#0ea5e9;color:#fff;border:0;padding:10px;width:100%;border-radius:10px;font-weight:bold}
+.google-intro{background:#111a3a;border:1px solid #facc15;border-radius:16px;padding:14px;font-size:13px;line-height:1.8;color:#cbd5e1;margin:12px 0}
 .cover{height:170px;border-radius:14px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:14px;margin-bottom:12px;overflow:hidden}
-.cover:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85),rgba(0,0,0,.15))}
+.cover:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,.1))}
 .cover .cover-text{position:relative;z-index:2;text-align:right;width:100%}
 .cover .cover-text b{font-size:19px;display:block;line-height:1.4}
 .cover .cover-text span{font-size:12px;background:#0ea5e9;padding:4px 10px;border-radius:10px;display:inline-block;margin-top:6px}
-.cover-google{box-shadow:0 0 25px rgba(250,204,21,.4);border:1px solid #facc15}
-.cover-fb-new{height:170px;border-radius:14px;background:linear-gradient(135deg,#1877F2,#0a3d8f,#061a3a);border:1px solid #3b82f6;box-shadow:0 0 25px rgba(59,130,246,.5);display:flex;align-items:center;padding:14px;margin-bottom:12px;overflow:hidden}
-.cover-fb-new .f-logo{font-size:110px;font-weight:900;line-height:1;color:#fff;text-shadow:0 5px 20px rgba(0,0,0,.35)}
+.cover-google{border:1px solid rgba(250,204,21,.4)}
+.cover-fb-new{height:170px;border-radius:14px;background:linear-gradient(135deg,#1877F2,#0a3d8f,#061a3a);display:flex;align-items:center;padding:14px;margin-bottom:12px;overflow:hidden}
+.cover-fb-new .f-logo{font-size:110px;font-weight:900;line-height:1;color:#fff}
 .cover-fb-new .cover-text{flex:1;text-align:right;color:#fff}
 .cover-fb-new .cover-text b{font-size:19px;display:block;line-height:1.4}
 .cover-fb-new .cover-text span{font-size:12px;background:#0ea5e9;padding:6px 10px;border-radius:10px;display:inline-block;margin-top:8px}
-.plate{border:1px solid rgba(56,189,248,.45);box-shadow:0 0 22px rgba(14,165,233,.35),inset 0 0 22px rgba(56,189,248,.1);background:linear-gradient(180deg,rgba(255,255,255,.06),rgba(255,255,255,0))}
+/* بلايت للكروت الكبيرة - نور خفيف بيلف */
+.plate-big{position:relative}
+.plate-big:before{content:'';position:absolute;inset:0;border-radius:20px;padding:2px;background:conic-gradient(from var(--a),#0ea5e9,#a855f7,#22c55e,#facc15,#f472b6,#0ea5e9);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.5;animation:spin 5s linear infinite;pointer-events:none}
 </style>
 </head>
 <body>
@@ -99,25 +104,25 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <button class="btn-dark" onclick="goWasata()">🛡️ خدمة وساطة الألعاب</button>
 </div>
 <div id="games" class="grid">
-<div class="card plate" onclick="openGame('pubg')"><div class="img" style="background-image:url('pubg-cover.jpg')"><span>شحن بالاكونت او بالـ ID</span></div><h3>PUBG Mobile</h3><p>شحن شدات ببجي UC بالأكونت أو بالـ ID</p><div class="price"><small>تبدأ من</small><b>55 جنيه</b></div><button>← اختر الباقة</button></div>
-<div class="card plate" onclick="openGame('ff')"><div class="img" style="background-image:url('ff-cover.jpg')"><span>شحن بالاكونت او بالـ ID</span></div><h3>Free Fire</h3><p>شحن جواهر وعضويات ودروبات فري فاير</p><div class="price"><small>تبدأ من</small><b>35 جنيه</b></div><button>← اختر الباقة</button></div>
-<div class="card plate" onclick="openGame('pes')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=600')"><span>شحن امن 100%</span></div><h3>eFootball PES</h3><p>شحن كوينز بيس من 100 حتى 30,000</p><div class="price"><small>تبدأ من</small><b>70 جنيه</b></div><button>← اختر الباقة</button></div>
-<div class="card plate" onclick="openGame('roblox')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600')"><span>روبوكس مضمون</span></div><h3>Roblox</h3><p>شحن روبوكس من 80 حتى 32,500</p><div class="price"><small>تبدأ من</small><b>70 جنيه</b></div><button>← اختر الباقة</button></div>
-<div class="card plate" onclick="openGame('tiktok')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611162617213-7d7a1e2a1f1a?w=600')"><span>شحن عملات تيك توك</span></div><h3>TikTok Coins</h3><p>شحن عملات تيك توك</p><div class="price"><small>تبدأ من</small><b>270 جنيه</b></div><button>← اختر الباقة</button></div>
-<div class="card plate" onclick="openGame('social')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=600')"><span>لايكات ومشاهدات</span></div><h3>ترويج السوشيال ميديا</h3><p>ترويج وزيادة لايكات ومشاهدات</p><div class="price"><small>تبدأ من</small><b>60 جنيه</b></div><button>← اختر الباقة</button></div>
+<div class="plate"><div class="card" onclick="openGame('pubg')"><div class="img" style="background-image:url('pubg-cover.jpg')"><span>شحن بالاكونت او بالـ ID</span></div><h3>PUBG Mobile</h3><p>شحن شدات ببجي UC بالأكونت أو بالـ ID</p><div class="price"><small>تبدأ من</small><b>55 جنيه</b></div><button>← اختر الباقة</button></div></div>
+<div class="plate"><div class="card" onclick="openGame('ff')"><div class="img" style="background-image:url('ff-cover.jpg')"><span>شحن بالاكونت او بالـ ID</span></div><h3>Free Fire</h3><p>شحن جواهر وعضويات ودروبات فري فاير</p><div class="price"><small>تبدأ من</small><b>35 جنيه</b></div><button>← اختر الباقة</button></div></div>
+<div class="plate"><div class="card" onclick="openGame('pes')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=600')"><span>شحن امن 100%</span></div><h3>eFootball PES</h3><p>شحن كوينز بيس من 100 حتى 30,000</p><div class="price"><small>تبدأ من</small><b>70 جنيه</b></div><button>← اختر الباقة</button></div></div>
+<div class="plate"><div class="card" onclick="openGame('roblox')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600')"><span>روبوكس مضمون</span></div><h3>Roblox</h3><p>شحن روبوكس من 80 حتى 32,500</p><div class="price"><small>تبدأ من</small><b>70 جنيه</b></div><button>← اختر الباقة</button></div></div>
+<div class="plate"><div class="card" onclick="openGame('tiktok')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611162617213-7d7a1e2a1f1a?w=600')"><span>شحن عملات تيك توك</span></div><h3>TikTok Coins</h3><p>شحن عملات تيك توك</p><div class="price"><small>تبدأ من</small><b>270 جنيه</b></div><button>← اختر الباقة</button></div></div>
+<div class="plate"><div class="card" onclick="openGame('social')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611162616305-c69b3fa7fbe0?w=600')"><span>لايكات ومشاهدات</span></div><h3>ترويج السوشيال ميديا</h3><p>ترويج وزيادة لايكات ومشاهدات</p><div class="price"><small>تبدأ من</small><b>60 جنيه</b></div><button>← اختر الباقة</button></div></div>
 </div>
-<div class="bigcard plate"><span class="badge">🛡️ وساطة جميع الألعاب</span><h3>بتشتري أو بتبيع حساب لعبة؟ خلّي Alamy Store وسيطك الآمن</h3><p>نضمن حق البائع والمشتري في جميع عمليات بيع وشراء وتبديل حسابات الألعاب.</p><button class="green" onclick="goWasata()">💬 اطلب وساطة عبر واتساب</button></div>
-<div class="bigcard plate" style="border-color:#3b82f6">
+<div class="bigcard plate-big"><span class="badge">🛡️ وساطة جميع الألعاب</span><h3>بتشتري أو بتبيع حساب لعبة؟ خلّي Alamy Store وسيطك الآمن</h3><p>نضمن حق البائع والمشتري في جميع عمليات بيع وشراء وتبديل حسابات الألعاب.</p><button class="green" onclick="goWasata()">💬 اطلب وساطة عبر واتساب</button></div>
+<div class="bigcard plate-big">
 <div class="cover-fb-new"><div class="f-logo">f</div><div class="cover-text"><b>حل جميع اعطال ومشاكل<br>حسابات فيس بوك</b><span>🛡️ فك جميع الاعطال عبر الواتساب</span></div></div>
 <p style="color:#94a3b8;font-size:13px;line-height:1.6">نسيان كلمة مرور • قفل الحساب • اختراق • مشاكل التطبيق • الصفحات والإعلانات</p>
 <button class="green" onclick="openGame('fb')">💬 فك جميع اعطال الفيسبوك عبر الواتساب</button>
 </div>
-<div class="bigcard plate" style="border-color:#facc15">
+<div class="bigcard plate-big">
 <div class="cover cover-google" style="background-image:url('https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=800')"><div class="cover-text"><b>حل اعطال واسترجاع<br>حسابات جوجل و Google Play</b><span>🔑 فك أعطال جوجل - حل سريع</span></div></div>
 <p style="color:#94a3b8;font-size:13px;line-height:1.6">Gmail • Drive • Photos • Chrome • Google Play • استرجاع الحساب</p>
 <button class="yellow" onclick="openGame('google')">💬 فك جميع اعطال جوجل عبر الواتساب</button>
 </div>
-<div class="bigcard plate" style="border-color:#10b981"><span class="badge">🏆 القناة الرسمية لإثباتات الشحن</span><h3>قناة Alamy Store على الواتساب</h3><p>انضم الآن لقناتنا الرسمية لمشاهدة إثباتات الشحن اليومية.</p><button class="green" onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">✦ قناه إثباتات الشحن تنورنا ✦</button></div>
+<div class="bigcard plate-big"><span class="badge">🏆 القناة الرسمية لإثباتات الشحن</span><h3>قناة Alamy Store على الواتساب</h3><p>انضم الآن لقناتنا الرسمية لمشاهدة إثباتات الشحن اليومية.</p><button class="green" onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">✦ قناه إثباتات الشحن تنورنا ✦</button></div>
 </div>
 <div id="gamePage" class="page">
 <div class="sticky-nav">
