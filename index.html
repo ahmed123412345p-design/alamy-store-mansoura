@@ -63,9 +63,13 @@ header{display:flex;justify-content:space-between;align-items:center;padding:12p
 .price{display:flex;justify-content:space-between;padding:10px 12px}.price b{color:#38bdf8}
 .card button{background:#0e5a7a;color:#fff;border:0;width:calc(100% - 24px);margin:0 12px;padding:11px;border-radius:10px;font-weight:bold}
 .page{display:none;padding:16px;padding-top:0}.page.active{display:block}
-.sticky-nav{position:sticky;top:60px;z-index:40;background:rgba(4,7,26,.8);padding:10px 0;display:flex;gap:10px}
-.sticky-nav button{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;font-size:15px}
-.back-btn{background:#1e293b;color:#fff}.home-btn{background:#0ea5e9;color:#fff}.exit-btn{background:#dc2626;color:#fff;flex:0 0 50px}
+/* المربعين بس - كل واحد لون + نور خفيف كلاسيك - الـ X اتشال خالص */
+.sticky-nav{position:sticky;top:60px;z-index:40;background:rgba(4,7,26,.85);padding:10px 0;display:flex;gap:12px}
+.sticky-nav button{flex:1;padding:15px 8px;border-radius:18px;border:0;font-weight:900;font-size:17px;color:#fff;cursor:pointer}
+.back-btn{background:linear-gradient(180deg,#334155,#1e293b);border:1px solid #64748b;animation:glowGray 3s ease-in-out infinite alternate}
+@keyframes glowGray{from{box-shadow:0 0 6px rgba(148,163,184,.25)}to{box-shadow:0 0 14px rgba(148,163,184,.5),0 0 18px rgba(148,163,184,.2)}}
+.home-btn{background:linear-gradient(180deg,#38bdf8,#0284c7);border:1px solid #7dd3fc;animation:glowBlue 3s ease-in-out infinite alternate}
+@keyframes glowBlue{from{box-shadow:0 0 6px rgba(56,189,248,.3)}to{box-shadow:0 0 16px rgba(56,189,248,.6),0 0 20px rgba(56,189,248,.25)}}
 .game-banner{height:220px;border-radius:16px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:12px;margin-top:10px}
 .game-banner span{position:absolute;top:12px;left:12px;background:#0ea5e9;padding:5px 10px;border-radius:10px;font-size:12px}
 .tabs{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}.tab{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;background:#1e293b;color:#fff;min-width:120px}.tab.on{background:#0ea5e9}
@@ -152,6 +156,13 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 .top-actions{display:flex;gap:10px;margin:10px 0}
 .top-actions button{flex:1;padding:12px;border-radius:14px;border:0;font-weight:bold;font-size:13px}
 .btn-edit{background:#1e293b;color:#fff}.btn-wa-top{background:#0f2a1a;color:#2fe07a;border:1px solid #2fe07a}
+.proof-card{position:relative;margin:16px;border-radius:20px;overflow:hidden;padding:0;border:1px solid rgba(250,204,21,.4)}
+.proof-card .proof-bg{position:absolute;inset:0;background-image:url('chat-cover.jpg');background-size:cover;background-position:center}
+.proof-card .proof-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.82))}
+.proof-card .proof-content{position:relative;z-index:2;padding:22px 16px;text-align:center}
+.proof-card .proof-content h3{margin:8px 0 6px;font-size:20px;text-shadow:0 2px 10px rgba(0,0,0,.8)}
+.proof-card .proof-content p{color:#e2e8f0;font-size:13px;line-height:1.7;text-shadow:0 1px 6px rgba(0,0,0,.9)}
+.proof-card .proof-content button{width:100%;padding:13px;border:0;border-radius:12px;font-weight:bold;font-size:15px;margin-top:12px;background:#10b981;color:#000}
 </style>
 </head>
 <body>
@@ -186,13 +197,12 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <p style="color:#94a3b8;font-size:13px;line-height:1.6">Gmail • Drive • Photos • Chrome • Google Play • استرجاع الحساب</p>
 <button class="yellow" onclick="openGame('google')">💬 فك جميع اعطال جوجل عبر الواتساب</button>
 </div>
-<div class="bigcard plate-big"><span class="badge2">🏆 القناة الرسمية لإثباتات الشحن</span><h3>قناة Alamy Store على الواتساب</h3><p>انضم الآن لقناتنا الرسمية لمشاهدة إثباتات الشحن اليومية.</p><button class="green" onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">✦ قناه إثباتات الشحن تنورنا ✦</button></div>
+<div class="proof-card"><div class="proof-bg"></div><div class="proof-overlay"></div><div class="proof-content"><span class="badge2">🏆 القناة الرسمية لإثباتات الشحن</span><h3>قناة Alamy Store على الواتساب</h3><p>انضم الآن لقناتنا الرسمية لمشاهدة إثباتات الشحن اليومية.</p><button onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">✦ قناه إثباتات الشحن تنورنا ✦</button></div></div>
 </div>
 <div id="gamePage" class="page">
 <div class="sticky-nav">
 <button class="back-btn" onclick="showHome()">→ العودة</button>
 <button class="home-btn" onclick="showHome()">🏠 الرئيسية</button>
-<button class="exit-btn" onclick="showHome()">✕</button>
 </div>
 <div id="gameContent"></div>
 <div id="cartSection"></div>
