@@ -122,15 +122,16 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 .cover .cover-text{position:relative;z-index:2;text-align:right;width:100%}
 .cover .cover-text b{font-size:19px;display:block;line-height:1.4}
 .cover .cover-text span{font-size:12px;background:#0ea5e9;padding:4px 10px;border-radius:10px;display:inline-block;margin-top:6px}
-/* ===== جوجل - خلفية بتنور رايقة بألوان جوجل ===== */
+/* ===== جوجل - خلفية بتنور رايقة ===== */
 .cover-google{border:1px solid rgba(250,204,21,.55);position:relative;animation:googleGlow 3.5s ease-in-out infinite alternate}
 .cover-google:before{content:'';position:absolute;inset:-2px;border-radius:16px;padding:2px;background:conic-gradient(from var(--a),#4285F4,#EA4335,#FBBC05,#34A853,#4285F4);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.85;animation:spin 6s linear infinite;pointer-events:none;z-index:3}
 @keyframes googleGlow{from{box-shadow:0 0 10px rgba(66,133,244,.35),0 0 16px rgba(251,188,5,.18)}to{box-shadow:0 0 22px rgba(66,133,244,.65),0 0 34px rgba(52,168,83,.35),0 0 48px rgba(234,67,53,.28)}}
-/* ===== فيسبوك - خلفية بتنور رايقة أزرق ===== */
-.cover-fb-new{height:220px;border-radius:14px;background:linear-gradient(135deg,#1877F2,#0a3d8f,#061a3a),url('fb-cover.jpg');background-blend-mode:overlay;background-size:cover;background-position:center top;position:relative;display:flex;align-items:flex-end;padding:14px;margin-bottom:12px;overflow:hidden;border:1px solid rgba(96,165,250,.65);animation:fbGlow 3s ease-in-out infinite alternate}
+/* ===== فيسبوك - خلفية ثابتة بالكود + بتنور - مش محتاجة صورة ===== */
+.cover-fb-new{height:220px;border-radius:14px;background:linear-gradient(135deg,#1877F2 0%,#0a5ae8 35%,#0a3d8f 70%,#061a3a 100%);position:relative;display:flex;align-items:center;justify-content:center;padding:14px;margin-bottom:12px;overflow:hidden;border:1px solid rgba(96,165,250,.65);animation:fbGlow 3s ease-in-out infinite alternate}
 .cover-fb-new:before{content:'';position:absolute;inset:-2px;border-radius:16px;padding:2px;background:conic-gradient(from var(--a),#1877F2,#60a5fa,#93c5fd,#1877F2,#1e40af,#60a5fa,#1877F2);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.9;animation:spin 5s linear infinite;pointer-events:none;z-index:3}
 @keyframes fbGlow{from{box-shadow:0 0 10px rgba(24,119,242,.35),0 0 18px rgba(96,165,250,.22)}to{box-shadow:0 0 24px rgba(24,119,242,.8),0 0 40px rgba(96,165,250,.5),0 0 58px rgba(147,197,253,.32)}}
 .cover-fb-new:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),transparent 60%)}
+.cover-fb-new .f-logo{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:140px;font-weight:900;line-height:1;color:rgba(255,255,255,.95);text-shadow:0 0 25px rgba(255,255,255,.6),0 0 45px rgba(96,165,250,.8);z-index:1}
 .cover-fb-new .cover-text{position:relative;z-index:2;width:100%;text-align:center;color:#fff}
 .cover-fb-new .cover-text b{font-size:19px;display:block;line-height:1.4;text-shadow:0 2px 8px #000}
 .cover-fb-new .cover-text span{font-size:12px;background:#0ea5e9;padding:6px 10px;border-radius:10px;display:inline-block;margin-top:8px}
@@ -195,7 +196,7 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 </div>
 <div class="bigcard plate-big"><span class="badge2">🛡️ وساطة جميع الألعاب</span><h3>بتشتري أو بتبيع حساب لعبة؟ خلّي Alamy Store وسيطك الآمن</h3><p>نضمن حق البائع والمشتري في جميع عمليات بيع وشراء وتبديل حسابات الألعاب.</p><button class="green" onclick="goWasata()">💬 اطلب وساطة عبر واتساب</button></div>
 <div class="bigcard plate-big">
-<div class="cover-fb-new"><div class="cover-text"><b>حل جميع اعطال ومشاكل<br>حسابات فيس بوك</b><span>🛡️ فك جميع الاعطال عبر الواتساب</span></div></div>
+<div class="cover-fb-new"><div class="f-logo">f</div><div class="cover-text"><b>حل جميع اعطال ومشاكل<br>حسابات فيس بوك</b><span>🛡️ فك جميع الاعطال عبر الواتساب</span></div></div>
 <p style="color:#94a3b8;font-size:13px;line-height:1.6">نسيان كلمة مرور • قفل الحساب • اختراق • مشاكل التطبيق • الصفحات والإعلانات</p>
 <button class="green" onclick="openGame('fb')">💬 فك جميع اعطال الفيسبوك عبر الواتساب</button>
 </div>
