@@ -6,11 +6,11 @@
 <style>
 @property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
 *{box-sizing:border-box}body{margin:0;font-family:Arial;color:#fff;padding-bottom:90px;overflow-x:hidden;background:#04071a}
-body:before{content:'';position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse at 20% 0%,rgba(255,255,255,.55) 0%,transparent 45%),radial-gradient(ellipse at 80% 15%,rgba(255,255,255,.5) 0%,transparent 45%),radial-gradient(ellipse at 50% 45%,rgba(255,255,255,.35) 0%,transparent 55%),radial-gradient(ellipse at 15% 75%,rgba(255,255,255,.3) 0%,transparent 45%),radial-gradient(ellipse at 85% 85%,rgba(255,255,255,.32) 0%,transparent 45%),linear-gradient(180deg,#0b1533,#04071a);background-size:cover;background-position:center;background-attachment:fixed;opacity:1}
-body:after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 50% 0%,rgba(255,255,255,.35) 0%,transparent 55%),linear-gradient(180deg,rgba(255,255,255,.12),transparent 40%,rgba(255,255,255,.08))}
+body:before{content:'';position:fixed;inset:0;z-index:0;background-image:url('bg.jpg');background-size:cover;background-position:center;background-attachment:fixed;opacity:1}
+body:after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,7,26,.12),rgba(4,7,26,.28))}
 body>*{position:relative;z-index:1}
 .stars{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden}
-.stars i{position:absolute;background:#fff;border-radius:50%;box-shadow:0 0 8px #fff,0 0 14px #fff,0 0 22px rgba(255,255,255,.9);animation:twinkle 2s ease-in-out infinite alternate}
+.stars i{position:absolute;background:#fff;border-radius:50%;box-shadow:0 0 8px #fff,0 0 14px #a5f3fc;animation:twinkle 2s ease-in-out infinite alternate}
 .stars i:nth-child(1){width:4px;height:4px;top:10%;left:15%;animation-delay:.1s}
 .stars i:nth-child(2){width:3px;height:3px;top:18%;left:80%;animation-delay:.5s}
 .stars i:nth-child(3){width:5px;height:5px;top:32%;left:10%;animation-delay:1s}
@@ -25,8 +25,8 @@ body>*{position:relative;z-index:1}
 .stars i:nth-child(12){width:3px;height:3px;top:85%;left:35%;animation-delay:.4s}
 .stars i:nth-child(13){width:5px;height:5px;top:15%;left:62%;animation-delay:1.2s}
 .stars i:nth-child(14){width:3px;height:3px;top:52%;left:30%;animation-delay:.7s}
-@keyframes twinkle{from{opacity:.55;transform:scale(.8)}to{opacity:1;transform:scale(1.4)}}
-.shoot{position:fixed;width:150px;height:2.5px;background:linear-gradient(90deg,#fff,#fff,transparent);border-radius:2px;z-index:1;pointer-events:none;opacity:0;transform:rotate(-35deg);box-shadow:0 0 14px #fff,0 0 22px #fff}
+@keyframes twinkle{from{opacity:.45;transform:scale(.8)}to{opacity:1;transform:scale(1.4)}}
+.shoot{position:fixed;width:150px;height:2.5px;background:linear-gradient(90deg,#fff,#a5f3fc,transparent);border-radius:2px;z-index:1;pointer-events:none;opacity:0;transform:rotate(-35deg);box-shadow:0 0 14px #fff,0 0 22px #a5f3fc}
 .shoot.s1{top:12%;left:70%;animation:shoot 6s linear infinite}
 .shoot.s2{top:28%;left:55%;animation:shoot 8s linear infinite;animation-delay:2.5s;width:130px}
 .shoot.s3{top:8%;left:20%;animation:shoot 10s linear infinite;animation-delay:4.5s;width:110px}
@@ -137,12 +137,13 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 .google-word span:nth-child(5){color:#34A853;text-shadow:0 0 8px #34A853,0 0 18px #34A853,0 0 32px #34A853;animation-delay:.6s}
 .google-word span:nth-child(6){color:#EA4335;text-shadow:0 0 8px #EA4335,0 0 18px #EA4335,0 0 32px #EA4335;animation-delay:.75s}
 @keyframes letterGlow{from{filter:brightness(1);transform:scale(1)}to{filter:brightness(1.35);transform:scale(1.06)}}
-/* ===== فيسبوك - الصورة دي هي الخلفية ===== */
-.cover-fb-new{height:260px;border-radius:14px;background-image:url('fb-cover.jpg');background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:0;margin-bottom:12px;overflow:hidden;border:1px solid rgba(96,165,250,.65);animation:fbGlow 3s ease-in-out infinite alternate}
+/* ===== فيسبوك - خلفية ثابتة بالكود + بتنور ===== */
+.cover-fb-new{height:220px;border-radius:14px;background:linear-gradient(135deg,#1877F2 0%,#0a5ae8 35%,#0a3d8f 70%,#061a3a 100%);position:relative;display:flex;align-items:center;justify-content:center;padding:14px;margin-bottom:12px;overflow:hidden;border:1px solid rgba(96,165,250,.65);animation:fbGlow 3s ease-in-out infinite alternate}
 .cover-fb-new:before{content:'';position:absolute;inset:-2px;border-radius:16px;padding:2px;background:conic-gradient(from var(--a),#1877F2,#60a5fa,#93c5fd,#1877F2,#1e40af,#60a5fa,#1877F2);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.9;animation:spin 5s linear infinite;pointer-events:none;z-index:3}
 @keyframes fbGlow{from{box-shadow:0 0 10px rgba(24,119,242,.35),0 0 18px rgba(96,165,250,.22)}to{box-shadow:0 0 24px rgba(24,119,242,.8),0 0 40px rgba(96,165,250,.5),0 0 58px rgba(147,197,253,.32)}}
-.cover-fb-new:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),transparent 55%)}
-.cover-fb-new .cover-text{position:relative;z-index:2;width:100%;text-align:center;color:#fff;padding:14px}
+.cover-fb-new:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),transparent 60%)}
+.cover-fb-new .f-logo{position:absolute;left:14px;top:50%;transform:translateY(-50%);font-size:140px;font-weight:900;line-height:1;color:rgba(255,255,255,.95);text-shadow:0 0 25px rgba(255,255,255,.6),0 0 45px rgba(96,165,250,.8);z-index:1}
+.cover-fb-new .cover-text{position:relative;z-index:2;width:100%;text-align:center;color:#fff}
 .cover-fb-new .cover-text b{font-size:19px;display:block;line-height:1.4;text-shadow:0 2px 8px #000}
 .cover-fb-new .cover-text span{font-size:12px;background:#0ea5e9;padding:6px 10px;border-radius:10px;display:inline-block;margin-top:8px}
 .plate-big{position:relative}
@@ -206,7 +207,7 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 </div>
 <div class="bigcard plate-big"><span class="badge2">🛡️ وساطة جميع الألعاب</span><h3>بتشتري أو بتبيع حساب لعبة؟ خلّي Alamy Store وسيطك الآمن</h3><p>نضمن حق البائع والمشتري في جميع عمليات بيع وشراء وتبديل حسابات الألعاب.</p><button class="green" onclick="goWasata()">💬 اطلب وساطة عبر واتساب</button></div>
 <div class="bigcard plate-big">
-<div class="cover-fb-new"><div class="cover-text"><b>حل جميع اعطال ومشاكل<br>حسابات فيس بوك</b><span>🛡️ فك جميع الاعطال عبر الواتساب</span></div></div>
+<div class="cover-fb-new"><div class="f-logo">f</div><div class="cover-text"><b>حل جميع اعطال ومشاكل<br>حسابات فيس بوك</b><span>🛡️ فك جميع الاعطال عبر الواتساب</span></div></div>
 <p style="color:#94a3b8;font-size:13px;line-height:1.6">نسيان كلمة مرور • قفل الحساب • اختراق • مشاكل التطبيق • الصفحات والإعلانات</p>
 <button class="green" onclick="openGame('fb')">💬 فك جميع اعطال الفيسبوك عبر الواتساب</button>
 </div>
