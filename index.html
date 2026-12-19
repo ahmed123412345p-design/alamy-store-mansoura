@@ -57,21 +57,22 @@ header{display:flex;justify-content:space-between;align-items:center;padding:12p
 .plate:before{content:'';position:absolute;inset:0;border-radius:18px;padding:2px;background:conic-gradient(from var(--a),#0ea5e9,#a855f7,#22c55e,#facc15,#f472b6,#0ea5e9);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.65;animation:spin 4.5s linear infinite;pointer-events:none}
 @keyframes spin{to{--a:360deg}}
 .card{position:relative;background:rgba(22,32,63,.92);border-radius:16px;overflow:hidden;padding-bottom:12px;cursor:pointer;z-index:1}
-.card .img{height:170px;background-size:cover;background-position:center;padding:8px;display:flex;align-items:flex-start}
-.card .img span{background:rgba(0,0,0,.72);font-size:11px;padding:4px 8px;border-radius:10px}
-.card h3{margin:10px 12px 4px;font-size:16px}.card p{margin:0 12px;color:#94a3b8;font-size:12px;line-height:1.5;height:36px;overflow:hidden}
+.card .img{height:190px;background-size:cover;background-position:center;padding:8px;display:flex;align-items:flex-start;position:relative}
+.card .img:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(22,32,63,.95) 0%,rgba(22,32,63,.15) 55%,rgba(0,0,0,.15) 100%)}
+.card .img span{position:relative;z-index:2;background:rgba(0,0,0,.72);font-size:11px;padding:4px 8px;border-radius:10px}
+.card h3{margin:10px 12px 4px;font-size:16px;position:relative;z-index:2}.card p{margin:0 12px;color:#94a3b8;font-size:12px;line-height:1.5;height:36px;overflow:hidden}
 .price{display:flex;justify-content:space-between;padding:10px 12px}.price b{color:#38bdf8}
 .card button{background:#0e5a7a;color:#fff;border:0;width:calc(100% - 24px);margin:0 12px;padding:11px;border-radius:10px;font-weight:bold}
 .page{display:none;padding:16px;padding-top:0}.page.active{display:block}
-/* المربعين بس - كل واحد لون + نور خفيف كلاسيك - الـ X اتشال خالص */
 .sticky-nav{position:sticky;top:60px;z-index:40;background:rgba(4,7,26,.85);padding:10px 0;display:flex;gap:12px}
 .sticky-nav button{flex:1;padding:15px 8px;border-radius:18px;border:0;font-weight:900;font-size:17px;color:#fff;cursor:pointer}
 .back-btn{background:linear-gradient(180deg,#334155,#1e293b);border:1px solid #64748b;animation:glowGray 3s ease-in-out infinite alternate}
 @keyframes glowGray{from{box-shadow:0 0 6px rgba(148,163,184,.25)}to{box-shadow:0 0 14px rgba(148,163,184,.5),0 0 18px rgba(148,163,184,.2)}}
 .home-btn{background:linear-gradient(180deg,#38bdf8,#0284c7);border:1px solid #7dd3fc;animation:glowBlue 3s ease-in-out infinite alternate}
 @keyframes glowBlue{from{box-shadow:0 0 6px rgba(56,189,248,.3)}to{box-shadow:0 0 16px rgba(56,189,248,.6),0 0 20px rgba(56,189,248,.25)}}
-.game-banner{height:220px;border-radius:16px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:12px;margin-top:10px}
-.game-banner span{position:absolute;top:12px;left:12px;background:#0ea5e9;padding:5px 10px;border-radius:10px;font-size:12px}
+.game-banner{height:240px;border-radius:16px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:12px;margin-top:10px;overflow:hidden}
+.game-banner:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.78),transparent 55%)}
+.game-banner span{position:absolute;top:12px;left:12px;background:#0ea5e9;padding:5px 10px;border-radius:10px;font-size:12px;z-index:2}
 .tabs{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}.tab{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;background:#1e293b;color:#fff;min-width:120px}.tab.on{background:#0ea5e9}
 .cat{margin:18px 0 10px;display:flex;justify-content:space-between;align-items:center}.cat b{font-size:17px}.cat span{color:#38bdf8;font-size:12px}
 .pkg-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -179,8 +180,8 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <button class="btn-dark" onclick="goWasata()">🛡️ خدمة وساطة الألعاب</button>
 </div>
 <div id="games" class="grid">
-<div class="plate"><div class="card" onclick="openGame('pubg')"><div class="img" style="background-image:url('pubg-cover.jpg')"><span>شحن بالاكونت او بالـ ID</span></div><h3>PUBG Mobile</h3><p>شحن شدات ببجي UC بالأكونت أو بالـ ID</p><div class="price"><small>تبدأ من</small><b>55 جنيه</b></div><button>← اختر الباقة</button></div></div>
-<div class="plate"><div class="card" onclick="openGame('ff')"><div class="img" style="background-image:url('ff-cover.jpg')"><span>شحن بالاكونت او بالـ ID</span></div><h3>Free Fire</h3><p>شحن جواهر وعضويات ودروبات فري فاير</p><div class="price"><small>تبدأ من</small><b>35 جنيه</b></div><button>← اختر الباقة</button></div></div>
+<div class="plate"><div class="card" onclick="openGame('pubg')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1542751371-adc38448a05e?w=600')"><span>شحن بالاكونت او بالـ ID</span></div><h3>PUBG Mobile</h3><p>شحن شدات ببجي UC بالأكونت أو بالـ ID</p><div class="price"><small>تبدأ من</small><b>55 جنيه</b></div><button>← اختر الباقة</button></div></div>
+<div class="plate"><div class="card" onclick="openGame('ff')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=600')"><span>شحن بالاكونت او بالـ ID</span></div><h3>Free Fire</h3><p>شحن جواهر وعضويات ودروبات فري فاير</p><div class="price"><small>تبدأ من</small><b>35 جنيه</b></div><button>← اختر الباقة</button></div></div>
 <div class="plate"><div class="card" onclick="openGame('pes')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=600')"><span>شحن امن 100%</span></div><h3>eFootball PES</h3><p>شحن كوينز بيس من 100 حتى 30,000</p><div class="price"><small>تبدأ من</small><b>70 جنيه</b></div><button>← اختر الباقة</button></div></div>
 <div class="plate"><div class="card" onclick="openGame('roblox')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=600')"><span>روبوكس مضمون</span></div><h3>Roblox</h3><p>شحن روبوكس من 80 حتى 32,500</p><div class="price"><small>تبدأ من</small><b>70 جنيه</b></div><button>← اختر الباقة</button></div></div>
 <div class="plate"><div class="card" onclick="openGame('tiktok')"><div class="img" style="background-image:url('https://images.unsplash.com/photo-1611162617213-7d7a1e2a1f1a?w=600')"><span>شحن عملات تيك توك</span></div><h3>TikTok Coins</h3><p>شحن عملات تيك توك</p><div class="price"><small>تبدأ من</small><b>270 جنيه</b></div><button>← اختر الباقة</button></div></div>
@@ -238,7 +239,7 @@ function goGoogleProblem(p){let msg='السلام عليكم، أحتاج خدم
 const games={
 roblox:{title:'Roblox',sub:'شحن عملات روبلوكس (Robux) رسمي ومضمون بداية من 80 عملة حتى 32,500 عملة.',img:'https://images.unsplash.com/photo-1587654780291-39c9404d746b?w=800',badge:'روبوكس مضمون',cats:[{name:'1. اختر الباقات',count:'12 باقات متاحة',list:[[80,70,''],[400,245,''],[600,670,''],[800,470,'الأكثر طلبا'],[1200,690,''],[1600,890,'أفضل قيمة'],[3150,1650,''],[4000,2300,''],[4500,2600,''],[10000,5200,''],[22500,10300,''],[32500,15500,'']]}]},
 pes:{title:'eFootball PES Mobile',sub:'شحن كوينز eFootball PES Mobile من 100 حتى 30,000 كوينز بأفضل أسعار في مصر.',img:'https://images.unsplash.com/photo-1508098682722-e99c43a406b2?w=800',badge:'شحن آمن 100%',cats:[{name:'1. اختر الباقات',count:'12 باقات متاحة',list:[[100,70,''],[300,170,''],[500,250,'الأكثر طلبا'],[800,410,''],[1000,445,'أفضل قيمة'],[2000,880,''],[3000,1350,''],[5000,2100,''],[10000,3950,''],[15000,5950,''],[20000,8000,''],[30000,11900,'']]}]},
-ff:{title:'Free Fire',sub:'شحن جواهر فري فاير، العضويات الأسبوعية والشهرية والدروبات — متوفر بالأكونت وبالـ ID بأسعار مختلفة.',img:'ff-cover.jpg',badge:'شحن بالأكونت أو بالـ ID',showTabs:true,
+ff:{title:'Free Fire',sub:'شحن جواهر فري فاير، العضويات الأسبوعية والشهرية والدروبات — متوفر بالأكونت وبالـ ID بأسعار مختلفة.',img:'https://images.unsplash.com/photo-1552820728-8b83bb6b773f?w=800',badge:'شحن بالأكونت أو بالـ ID',showTabs:true,
 catsAccount:[
 {name:'أسعار الجواهر (بالأكونت)',count:'6 باقات',list:[[310,130,''],[520,210,'الأكثر طلبا'],[1060,380,'أفضل قيمة'],[2180,750,''],[5600,1750,''],[11200,3500,'']]},
 {name:'أسعار العضويات (بالأكونت)',count:'3 باقات',list:[['عضوية شهرية',380,'الأكثر طلبا'],['عضوية أسبوعية',85,''],['عضوية أسبوعية مخففة',40,'']]},
@@ -249,7 +250,7 @@ catsID:[
 {name:'أسعار العضويات (بالـ ID)',count:'2 باقات',list:[['عضوية أسبوعية',125,''],['عضوية شهرية',560,'الأكثر طلبا']]},
 {name:'أسعار العروض والدروبات (بالـ ID)',count:'6 عروض',list:[['دروب $1',50,''],['دروب $2',90,''],['دروب 16.99ج',35,''],['دروب 49.99ج',45,''],['دروب 99.99ج',85,'الأكثر طلبا'],['عرض مستوى كامل Level Up Pass',210,'عرض خاص']]}
 ]},
-pubg:{title:'PUBG Mobile',sub:'شحن شدات ببجي موبايل UC، باقات البرايم وعروض الازدهار — متوفر بالأكونت وبالـ ID بأسعار مختلفة.',img:'pubg-cover.jpg',badge:'شحن بالأكونت أو بالـ ID',showTabs:true,
+pubg:{title:'PUBG Mobile',sub:'شحن شدات ببجي موبايل UC، باقات البرايم وعروض الازدهار — متوفر بالأكونت وبالـ ID بأسعار مختلفة.',img:'https://images.unsplash.com/photo-1542751371-adc38448a05e?w=800',badge:'شحن بالأكونت أو بالـ ID',showTabs:true,
 catsAccount:[{name:'أسعار الشدات UC (بالأكونت)',count:'8 باقات',list:[[325,230,''],[660,465,'الأكثر طلبا'],[985,720,''],[1800,1240,'أفضل قيمة'],[3850,2440,''],[8100,4800,''],[16200,9500,''],[24300,14200,'']]}],
 catsID:[
 {name:'أسعار الشدات UC (بالـ ID)',count:'9 باقات',list:[[60,55,''],[325,255,''],[385,305,''],[660,495,'الأكثر طلبا'],[1800,1280,'أفضل قيمة'],[3850,2500,''],[8100,4950,''],[16200,9900,''],[24300,14750,'']]},
