@@ -122,11 +122,22 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 .cover .cover-text{position:relative;z-index:2;text-align:right;width:100%}
 .cover .cover-text b{font-size:19px;display:block;line-height:1.4}
 .cover .cover-text span{font-size:12px;background:#0ea5e9;padding:4px 10px;border-radius:10px;display:inline-block;margin-top:6px}
-/* ===== جوجل - خلفية بتنور رايقة ===== */
-.cover-google{border:1px solid rgba(250,204,21,.55);position:relative;animation:googleGlow 3.5s ease-in-out infinite alternate}
+/* ===== جوجل - كلمة Google نفسها بتنور من جوه + نور بيلف حواليها ===== */
+.cover-google{border:1px solid rgba(250,204,21,.55);position:relative;animation:googleGlow 3.5s ease-in-out infinite alternate;background:#000 !important}
 .cover-google:before{content:'';position:absolute;inset:-2px;border-radius:16px;padding:2px;background:conic-gradient(from var(--a),#4285F4,#EA4335,#FBBC05,#34A853,#4285F4);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.85;animation:spin 6s linear infinite;pointer-events:none;z-index:3}
 @keyframes googleGlow{from{box-shadow:0 0 10px rgba(66,133,244,.35),0 0 16px rgba(251,188,5,.18)}to{box-shadow:0 0 22px rgba(66,133,244,.65),0 0 34px rgba(52,168,83,.35),0 0 48px rgba(234,67,53,.28)}}
-/* ===== فيسبوك - خلفية ثابتة بالكود + بتنور - مش محتاجة صورة ===== */
+.google-neon{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;z-index:1;direction:ltr}
+.google-neon .ring{position:absolute;width:280px;height:110px;border-radius:50%;background:conic-gradient(from var(--a),transparent 0%,#4285F4 12%,transparent 25%,#EA4335 38%,transparent 50%,#FBBC05 62%,transparent 75%,#34A853 88%,transparent 100%);-webkit-mask:radial-gradient(closest-side,transparent 78%,#000 80%,#000 88%,transparent 90%);mask:radial-gradient(closest-side,transparent 78%,#000 80%,#000 88%,transparent 90%);animation:spin 4s linear infinite;opacity:.9;filter:blur(1px)}
+.google-word{display:flex;direction:ltr;font-size:62px;font-weight:900;letter-spacing:1px;line-height:1;position:relative;z-index:2}
+.google-word span{animation:letterGlow 2s ease-in-out infinite alternate}
+.google-word span:nth-child(1){color:#4285F4;text-shadow:0 0 8px #4285F4,0 0 18px #4285F4,0 0 32px #4285F4;animation-delay:0s}
+.google-word span:nth-child(2){color:#EA4335;text-shadow:0 0 8px #EA4335,0 0 18px #EA4335,0 0 32px #EA4335;animation-delay:.15s}
+.google-word span:nth-child(3){color:#FBBC05;text-shadow:0 0 8px #FBBC05,0 0 18px #FBBC05,0 0 32px #FBBC05;animation-delay:.3s}
+.google-word span:nth-child(4){color:#4285F4;text-shadow:0 0 8px #4285F4,0 0 18px #4285F4,0 0 32px #4285F4;animation-delay:.45s}
+.google-word span:nth-child(5){color:#34A853;text-shadow:0 0 8px #34A853,0 0 18px #34A853,0 0 32px #34A853;animation-delay:.6s}
+.google-word span:nth-child(6){color:#EA4335;text-shadow:0 0 8px #EA4335,0 0 18px #EA4335,0 0 32px #EA4335;animation-delay:.75s}
+@keyframes letterGlow{from{filter:brightness(1);transform:scale(1)}to{filter:brightness(1.35);transform:scale(1.06)}}
+/* ===== فيسبوك - خلفية ثابتة بالكود + بتنور ===== */
 .cover-fb-new{height:220px;border-radius:14px;background:linear-gradient(135deg,#1877F2 0%,#0a5ae8 35%,#0a3d8f 70%,#061a3a 100%);position:relative;display:flex;align-items:center;justify-content:center;padding:14px;margin-bottom:12px;overflow:hidden;border:1px solid rgba(96,165,250,.65);animation:fbGlow 3s ease-in-out infinite alternate}
 .cover-fb-new:before{content:'';position:absolute;inset:-2px;border-radius:16px;padding:2px;background:conic-gradient(from var(--a),#1877F2,#60a5fa,#93c5fd,#1877F2,#1e40af,#60a5fa,#1877F2);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.9;animation:spin 5s linear infinite;pointer-events:none;z-index:3}
 @keyframes fbGlow{from{box-shadow:0 0 10px rgba(24,119,242,.35),0 0 18px rgba(96,165,250,.22)}to{box-shadow:0 0 24px rgba(24,119,242,.8),0 0 40px rgba(96,165,250,.5),0 0 58px rgba(147,197,253,.32)}}
@@ -201,7 +212,7 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <button class="green" onclick="openGame('fb')">💬 فك جميع اعطال الفيسبوك عبر الواتساب</button>
 </div>
 <div class="bigcard plate-big">
-<div class="cover cover-google" style="background-image:url('https://images.unsplash.com/photo-1573804633927-bfcbcd909acd?w=800')"><div class="cover-text"><b>حل اعطال واسترجاع<br>حسابات جوجل و Google Play</b><span>🔑 فك أعطال جوجل - حل سريع</span></div></div>
+<div class="cover cover-google"><div class="google-neon"><div class="ring"></div><div class="google-word"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div></div><div class="cover-text"><b>حل اعطال واسترجاع<br>حسابات جوجل و Google Play</b><span>🔑 فك أعطال جوجل - حل سريع</span></div></div>
 <p style="color:#94a3b8;font-size:13px;line-height:1.6">Gmail • Drive • Photos • Chrome • Google Play • استرجاع الحساب</p>
 <button class="yellow" onclick="openGame('google')">💬 فك جميع اعطال جوجل عبر الواتساب</button>
 </div>
