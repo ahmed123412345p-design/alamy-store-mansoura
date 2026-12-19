@@ -5,12 +5,12 @@
 <title>Alamy Store - متجر العالمي</title>
 <style>
 @property --a{syntax:'<angle>';initial-value:0deg;inherits:false}
-*{box-sizing:border-box}body{margin:0;font-family:Arial;color:#0f172a;padding-bottom:90px;overflow-x:hidden;background:#ffffff}
-body:before{content:'';position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse at 50% 0%,#ffffff 0%,#f8faff 30%,#eef2ff 60%,#ffffff 100%),linear-gradient(180deg,#ffffff,#f8faff,#ffffff);background-size:cover;background-position:center;background-attachment:fixed;opacity:1}
-body:after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background:radial-gradient(ellipse at 20% 20%,rgba(255,255,255,.95) 0%,transparent 50%),radial-gradient(ellipse at 80% 30%,rgba(255,255,255,.95) 0%,transparent 50%),radial-gradient(ellipse at 50% 80%,rgba(255,255,255,.9) 0%,transparent 55%)}
+*{box-sizing:border-box}body{margin:0;font-family:Arial;color:#fff;padding-bottom:90px;overflow-x:hidden;background:#04071a}
+body:before{content:'';position:fixed;inset:0;z-index:0;background-image:url('bg.jpg');background-size:cover;background-position:center;background-attachment:fixed;opacity:1}
+body:after{content:'';position:fixed;inset:0;z-index:0;pointer-events:none;background:linear-gradient(180deg,rgba(4,7,26,.12),rgba(4,7,26,.28))}
 body>*{position:relative;z-index:1}
 .stars{position:fixed;inset:0;z-index:1;pointer-events:none;overflow:hidden}
-.stars i{position:absolute;background:#fff;border-radius:50%;box-shadow:0 0 8px #fff,0 0 14px #fff,0 0 22px rgba(255,255,255,.9);animation:twinkle 2s ease-in-out infinite alternate}
+.stars i{position:absolute;background:#fff;border-radius:50%;box-shadow:0 0 8px #fff,0 0 14px #a5f3fc;animation:twinkle 2s ease-in-out infinite alternate}
 .stars i:nth-child(1){width:4px;height:4px;top:10%;left:15%;animation-delay:.1s}
 .stars i:nth-child(2){width:3px;height:3px;top:18%;left:80%;animation-delay:.5s}
 .stars i:nth-child(3){width:5px;height:5px;top:32%;left:10%;animation-delay:1s}
@@ -25,104 +25,103 @@ body>*{position:relative;z-index:1}
 .stars i:nth-child(12){width:3px;height:3px;top:85%;left:35%;animation-delay:.4s}
 .stars i:nth-child(13){width:5px;height:5px;top:15%;left:62%;animation-delay:1.2s}
 .stars i:nth-child(14){width:3px;height:3px;top:52%;left:30%;animation-delay:.7s}
-@keyframes twinkle{from{opacity:.6;transform:scale(.8)}to{opacity:1;transform:scale(1.4)}}
-.shoot{position:fixed;width:150px;height:2.5px;background:linear-gradient(90deg,#fff,#fff,transparent);border-radius:2px;z-index:1;pointer-events:none;opacity:0;transform:rotate(-35deg);box-shadow:0 0 14px #fff,0 0 22px #fff}
+@keyframes twinkle{from{opacity:.45;transform:scale(.8)}to{opacity:1;transform:scale(1.4)}}
+.shoot{position:fixed;width:150px;height:2.5px;background:linear-gradient(90deg,#fff,#a5f3fc,transparent);border-radius:2px;z-index:1;pointer-events:none;opacity:0;transform:rotate(-35deg);box-shadow:0 0 14px #fff,0 0 22px #a5f3fc}
 .shoot.s1{top:12%;left:70%;animation:shoot 6s linear infinite}
 .shoot.s2{top:28%;left:55%;animation:shoot 8s linear infinite;animation-delay:2.5s;width:130px}
 .shoot.s3{top:8%;left:20%;animation:shoot 10s linear infinite;animation-delay:4.5s;width:110px}
 @keyframes shoot{0%{opacity:0;transform:translateX(0) translateY(0) rotate(-35deg)}8%{opacity:1}18%{opacity:0;transform:translateX(-300px) translateY(180px) rotate(-35deg)}100%{opacity:0}}
-header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:rgba(255,255,255,.9);backdrop-filter:blur(6px);position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(226,232,240,.8);box-shadow:0 0 20px rgba(255,255,255,.9),0 4px 20px rgba(0,0,0,.05)}
-.logo{font-weight:900;font-size:20px;line-height:1;color:#0f172a}.logo span{display:block;font-size:11px;color:#0284c7}
+header{display:flex;justify-content:space-between;align-items:center;padding:12px 16px;background:rgba(7,18,46,.75);backdrop-filter:blur(6px);position:sticky;top:0;z-index:50;border-bottom:1px solid rgba(56,189,248,.25)}
+.logo{font-weight:900;font-size:20px;line-height:1}.logo span{display:block;font-size:11px;color:#38bdf8}
 .logo-glow{animation:logoGlow 2.2s ease-in-out infinite alternate}
-@keyframes logoGlow{from{text-shadow:0 0 8px #fff,0 0 18px rgba(255,255,255,.9)}to{text-shadow:0 0 14px #fff,0 0 26px #fff,0 0 40px rgba(255,255,255,.7)}}
-.wa{background:#dcfce7;color:#15803d;border:1px solid #22c55e;padding:8px 16px;border-radius:20px;font-weight:bold}
+@keyframes logoGlow{from{text-shadow:0 0 8px #38bdf8,0 0 18px #0ea5e9}to{text-shadow:0 0 14px #fff,0 0 26px #38bdf8,0 0 40px #a855f7}}
+.wa{background:#0f2a1a;color:#2fe07a;border:1px solid #2fe07a;padding:8px 16px;border-radius:20px;font-weight:bold}
 .hero{padding:16px;text-align:center}
 .hero-wrap{position:relative;width:100%;max-width:390px;margin:auto}
-.hero-wrap:before{content:'';position:absolute;inset:-14px;border-radius:30px;background:conic-gradient(from var(--a),#fff,#e2e8f0,#fff,#cbd5e1,#fff);opacity:.9;animation:spin 5s linear infinite,breath1 3s ease-in-out infinite alternate;z-index:0;box-shadow:0 0 30px rgba(255,255,255,.95),0 0 50px rgba(255,255,255,.7)}
-.hero-wrap:after{content:'';position:absolute;inset:-28px;border-radius:36px;background:conic-gradient(from var(--a),#fff,#f1f5f9,#fff);opacity:.6;filter:blur(10px);animation:spin 6s linear infinite reverse,breath2 3.5s ease-in-out infinite alternate;z-index:0}
+.hero-wrap:before{content:'';position:absolute;inset:-14px;border-radius:30px;background:conic-gradient(from var(--a),#0ea5e9,#a855f7,#22c55e,#facc15,#f472b6,#0ea5e9);opacity:.65;animation:spin 5s linear infinite,breath1 3s ease-in-out infinite alternate;z-index:0}
+.hero-wrap:after{content:'';position:absolute;inset:-28px;border-radius:36px;background:conic-gradient(from var(--a),#38bdf8,#818cf8,#c084fc,#38bdf8);opacity:.28;filter:blur(10px);animation:spin 6s linear infinite reverse,breath2 3.5s ease-in-out infinite alternate;z-index:0}
 @keyframes breath1{from{transform:scale(.97)}to{transform:scale(1.04)}}
-@keyframes breath2{from{transform:scale(1.02);opacity:.4}to{transform:scale(1.08);opacity:.7}}
-.hero-img{position:relative;z-index:2;width:100%;max-width:390px;border-radius:22px;border:2px solid #fff;display:block;margin:auto;box-shadow:0 0 30px rgba(255,255,255,.95),0 0 45px rgba(255,255,255,.7),0 8px 25px rgba(0,0,0,.08)}
-.alamy-glow{background:linear-gradient(90deg,#0284c7,#a855f7,#ec4899,#f59e0b,#0284c7);background-size:250% 100%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:glowMove 3s linear infinite,glowPulse 2.2s ease-in-out infinite alternate;filter:drop-shadow(0 0 10px rgba(255,255,255,.95))}
+@keyframes breath2{from{transform:scale(1.02);opacity:.2}to{transform:scale(1.08);opacity:.38}}
+.hero-img{position:relative;z-index:2;width:100%;max-width:390px;border-radius:22px;border:2px solid rgba(56,189,248,.7);display:block;margin:auto;box-shadow:0 0 22px rgba(14,165,233,.5)}
+.alamy-glow{background:linear-gradient(90deg,#38bdf8,#a855f7,#f472b6,#facc15,#38bdf8);background-size:250% 100%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:glowMove 3s linear infinite,glowPulse 2.2s ease-in-out infinite alternate;filter:drop-shadow(0 0 10px rgba(56,189,248,.8))}
 @keyframes glowMove{to{background-position:250% 0}}
-@keyframes glowPulse{from{filter:drop-shadow(0 0 6px rgba(255,255,255,.8))}to{filter:drop-shadow(0 0 16px rgba(255,255,255,1)) drop-shadow(0 0 22px rgba(255,255,255,.8))}}
-.badge{display:inline-flex;align-items:center;gap:8px;background:#fff;color:#0369a1;border:1px solid #e2e8f0;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:700;margin-top:14px;line-height:1.5;animation:softGlow 3.2s ease-in-out infinite alternate;box-shadow:0 0 18px rgba(255,255,255,.95)}
-.badge .spark{font-size:16px;filter:drop-shadow(0 0 4px #fff)}
-@keyframes softGlow{from{box-shadow:0 0 8px rgba(255,255,255,.9)}to{box-shadow:0 0 18px rgba(255,255,255,1),0 0 28px rgba(255,255,255,.7)}}
-.badge2{display:inline-block;background:#f1f5f9;color:#1e40af;padding:6px 14px;border-radius:20px;font-size:13px;margin-top:14px}
-.btn-blue{background:#0ea5e9;color:#fff;border:0;width:100%;padding:14px;border-radius:14px;font-weight:bold;font-size:16px;margin-top:14px;box-shadow:0 0 18px rgba(255,255,255,.95),0 4px 14px rgba(14,165,233,.25)}
-.btn-dark{background:#fff;color:#0f172a;border:1px solid #e2e8f0;width:100%;padding:13px;border-radius:14px;font-weight:bold;margin-top:10px}
+@keyframes glowPulse{from{filter:drop-shadow(0 0 6px rgba(56,189,248,.7))}to{filter:drop-shadow(0 0 16px rgba(168,85,247,.95)) drop-shadow(0 0 22px rgba(56,189,248,.7))}}
+.badge{display:inline-flex;align-items:center;gap:8px;background:linear-gradient(180deg,#0d2a5e,#081a3d);color:#7dd3fc;border:1px solid #38bdf8;padding:10px 18px;border-radius:999px;font-size:14px;font-weight:700;margin-top:14px;line-height:1.5;animation:softGlow 3.2s ease-in-out infinite alternate}
+.badge .spark{font-size:16px;filter:drop-shadow(0 0 4px #7dd3fc)}
+@keyframes softGlow{from{box-shadow:0 0 4px rgba(56,189,248,.25)}to{box-shadow:0 0 10px rgba(56,189,248,.45),0 0 14px rgba(56,189,248,.2)}}
+.badge2{display:inline-block;background:rgba(30,58,138,.85);color:#bfdbfe;padding:6px 14px;border-radius:20px;font-size:13px;margin-top:14px}
+.btn-blue{background:#0ea5e9;color:#fff;border:0;width:100%;padding:14px;border-radius:14px;font-weight:bold;font-size:16px;margin-top:14px;box-shadow:0 0 16px rgba(14,165,233,.45)}
+.btn-dark{background:#0f172a;color:#fff;border:1px solid #334155;width:100%;padding:13px;border-radius:14px;font-weight:bold;margin-top:10px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:16px}
-.plate{position:relative;background:#fff;border-radius:18px;overflow:hidden;padding:2px;backdrop-filter:blur(3px);box-shadow:0 0 22px rgba(255,255,255,.95),0 4px 18px rgba(0,0,0,.06)}
-.plate:before{content:'';position:absolute;inset:0;border-radius:18px;padding:2px;background:conic-gradient(from var(--a),#fff,#e2e8f0,#fff,#cbd5e1,#fff);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.9;animation:spin 4.5s linear infinite;pointer-events:none}
+.plate{position:relative;background:rgba(18,28,61,.78);border-radius:18px;overflow:hidden;padding:2px;backdrop-filter:blur(3px)}
+.plate:before{content:'';position:absolute;inset:0;border-radius:18px;padding:2px;background:conic-gradient(from var(--a),#0ea5e9,#a855f7,#22c55e,#facc15,#f472b6,#0ea5e9);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.65;animation:spin 4.5s linear infinite;pointer-events:none}
 @keyframes spin{to{--a:360deg}}
-.card{position:relative;background:#fff;border-radius:16px;overflow:hidden;padding-bottom:12px;cursor:pointer;z-index:1;color:#0f172a}
+.card{position:relative;background:rgba(22,32,63,.92);border-radius:16px;overflow:hidden;padding-bottom:12px;cursor:pointer;z-index:1}
 .card .img{height:200px;background-size:cover;background-position:center top;padding:8px;display:flex;align-items:flex-start;position:relative}
-.card .img:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(255,255,255,.92) 0%,rgba(255,255,255,.05) 55%,rgba(255,255,255,.25) 100%)}
-.card .img span{position:relative;z-index:2;background:rgba(255,255,255,.95);color:#0f172a;font-size:11px;padding:4px 8px;border-radius:10px}
-.card h3{margin:10px 12px 4px;font-size:16px;position:relative;z-index:2;color:#0f172a}.card p{margin:0 12px;color:#475569;font-size:12px;line-height:1.5;height:36px;overflow:hidden}
-.price{display:flex;justify-content:space-between;padding:10px 12px}.price b{color:#0284c7}
-.card button{background:#0ea5e9;color:#fff;border:0;width:calc(100% - 24px);margin:0 12px;padding:11px;border-radius:10px;font-weight:bold}
+.card .img:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(22,32,63,.92) 0%,rgba(22,32,63,.05) 55%,rgba(0,0,0,.15) 100%)}
+.card .img span{position:relative;z-index:2;background:rgba(0,0,0,.72);font-size:11px;padding:4px 8px;border-radius:10px}
+.card h3{margin:10px 12px 4px;font-size:16px;position:relative;z-index:2}.card p{margin:0 12px;color:#94a3b8;font-size:12px;line-height:1.5;height:36px;overflow:hidden}
+.price{display:flex;justify-content:space-between;padding:10px 12px}.price b{color:#38bdf8}
+.card button{background:#0e5a7a;color:#fff;border:0;width:calc(100% - 24px);margin:0 12px;padding:11px;border-radius:10px;font-weight:bold}
 .page{display:none;padding:16px;padding-top:0}.page.active{display:block}
-.sticky-nav{position:sticky;top:60px;z-index:40;background:rgba(255,255,255,.92);padding:10px 0;display:flex;gap:12px}
+.sticky-nav{position:sticky;top:60px;z-index:40;background:rgba(4,7,26,.85);padding:10px 0;display:flex;gap:12px}
 .sticky-nav button{flex:1;padding:15px 8px;border-radius:18px;border:0;font-weight:900;font-size:17px;color:#fff;cursor:pointer}
-.back-btn{background:linear-gradient(180deg,#e2e8f0,#cbd5e1);color:#0f172a;border:1px solid #94a3b8;animation:glowGray 3s ease-in-out infinite alternate}
-@keyframes glowGray{from{box-shadow:0 0 6px rgba(255,255,255,.8)}to{box-shadow:0 0 14px rgba(255,255,255,1),0 0 18px rgba(255,255,255,.7)}}
-.home-btn{background:linear-gradient(180deg,#38bdf8,#0284c7);border:1px solid #fff;animation:glowBlue 3s ease-in-out infinite alternate}
-@keyframes glowBlue{from{box-shadow:0 0 6px rgba(255,255,255,.8)}to{box-shadow:0 0 16px rgba(255,255,255,1),0 0 20px rgba(255,255,255,.7)}}
+.back-btn{background:linear-gradient(180deg,#334155,#1e293b);border:1px solid #64748b;animation:glowGray 3s ease-in-out infinite alternate}
+@keyframes glowGray{from{box-shadow:0 0 6px rgba(148,163,184,.25)}to{box-shadow:0 0 14px rgba(148,163,184,.5),0 0 18px rgba(148,163,184,.2)}}
+.home-btn{background:linear-gradient(180deg,#38bdf8,#0284c7);border:1px solid #7dd3fc;animation:glowBlue 3s ease-in-out infinite alternate}
+@keyframes glowBlue{from{box-shadow:0 0 6px rgba(56,189,248,.3)}to{box-shadow:0 0 16px rgba(56,189,248,.6),0 0 20px rgba(56,189,248,.25)}}
 .game-banner{height:260px;border-radius:16px;background-size:cover;background-position:center top;position:relative;display:flex;align-items:flex-end;padding:12px;margin-top:10px;overflow:hidden}
-.game-banner:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),transparent 55%)}
-.game-banner span{position:absolute;top:12px;left:12px;background:#0ea5e9;color:#fff;padding:5px 10px;border-radius:10px;font-size:12px;z-index:2}
-.tabs{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}.tab{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;background:#f1f5f9;color:#0f172a;min-width:120px}.tab.on{background:#0ea5e9;color:#fff}
-.cat{margin:18px 0 10px;display:flex;justify-content:space-between;align-items:center}.cat b{font-size:17px;color:#0f172a}.cat span{color:#0284c7;font-size:12px}
+.game-banner:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.65),transparent 55%)}
+.game-banner span{position:absolute;top:12px;left:12px;background:#0ea5e9;padding:5px 10px;border-radius:10px;font-size:12px;z-index:2}
+.tabs{display:flex;gap:10px;margin:16px 0;flex-wrap:wrap}.tab{flex:1;padding:13px;border-radius:14px;border:0;font-weight:bold;background:#1e293b;color:#fff;min-width:120px}.tab.on{background:#0ea5e9}
+.cat{margin:18px 0 10px;display:flex;justify-content:space-between;align-items:center}.cat b{font-size:17px}.cat span{color:#38bdf8;font-size:12px}
 .pkg-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.pkg{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:14px;text-align:center;position:relative;color:#0f172a;box-shadow:0 0 16px rgba(255,255,255,.95),0 3px 10px rgba(0,0,0,.05)}
-.pkg.sel{border-color:#0ea5e9;background:#f0f9ff}
+.pkg{background:#16203f;border:1px solid #2a3a63;border-radius:16px;padding:14px;text-align:center;position:relative}
+.pkg.sel{border-color:#0ea5e9;background:#0c2a4a}
 .pkg .tag{font-size:11px;background:#facc15;color:#000;padding:3px 8px;border-radius:10px;display:inline-block;margin-bottom:8px}
-.pkg .dot{position:absolute;top:10px;left:10px;width:20px;height:20px;border:2px solid #94a3b8;border-radius:50%;background:#fff}
+.pkg .dot{position:absolute;top:10px;left:10px;width:20px;height:20px;border:2px solid #475569;border-radius:50%}
 .pkg.sel .dot{background:#0ea5e9;border-color:#0ea5e9}
-.pkg b{font-size:15px;display:block;color:#0f172a}.pkg small{color:#0284c7;font-size:15px;font-weight:bold;display:block;margin:6px 0 10px}
+.pkg b{font-size:15px;display:block}.pkg small{color:#38bdf8;font-size:15px;font-weight:bold;display:block;margin:6px 0 10px}
 .qty{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:8px}
-.qty button{width:36px;height:36px;border-radius:50%;border:0;font-size:20px;font-weight:bold;background:#f1f5f9;color:#0f172a;padding:0}
-.qty button.plus{background:#0ea5e9;color:#fff}
-.qty b{font-size:16px;min-width:30px;color:#0f172a}
-.pkg .addbtn{background:#f1f5f9;color:#0f172a;border:0;padding:10px;width:100%;border-radius:10px;font-weight:bold;margin-top:8px}
-.cartbox{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:16px;margin-top:16px;color:#0f172a;box-shadow:0 0 18px rgba(255,255,255,.95),0 4px 14px rgba(0,0,0,.05)}
-.cartbox h3{margin:0 0 8px;color:#0f172a}.cartbox p{color:#475569;font-size:13px;line-height:1.6}
-.steps{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:16px;margin-top:12px;color:#0f172a}
-.steps div{margin-bottom:10px;font-size:13px;line-height:1.6;color:#334155}
-.bigcard{margin:16px;background:#fff;border-radius:20px;padding:16px;text-align:center;overflow:hidden;position:relative;backdrop-filter:blur(3px);color:#0f172a;box-shadow:0 0 22px rgba(255,255,255,.95),0 4px 18px rgba(0,0,0,.06)}
-.bigcard h3{color:#0f172a}.bigcard p{color:#475569}
+.qty button{width:36px;height:36px;border-radius:50%;border:0;font-size:20px;font-weight:bold;background:#1e293b;color:#fff;padding:0}
+.qty button.plus{background:#0ea5e9}
+.qty b{font-size:16px;min-width:30px}
+.pkg .addbtn{background:#1e293b;color:#fff;border:0;padding:10px;width:100%;border-radius:10px;font-weight:bold;margin-top:8px}
+.cartbox{background:rgba(17,26,58,.9);border:1px solid #2a3a63;border-radius:16px;padding:16px;margin-top:16px}
+.cartbox h3{margin:0 0 8px}.cartbox p{color:#94a3b8;font-size:13px;line-height:1.6}
+.steps{background:rgba(17,26,58,.9);border:1px solid #2a3a63;border-radius:16px;padding:16px;margin-top:12px}
+.steps div{margin-bottom:10px;font-size:13px;line-height:1.6;color:#cbd5e1}
+.bigcard{margin:16px;background:rgba(13,21,51,.85);border-radius:20px;padding:16px;text-align:center;overflow:hidden;position:relative;backdrop-filter:blur(3px)}
 .bigcard button{width:100%;padding:13px;border:0;border-radius:12px;font-weight:bold;font-size:15px;margin-top:12px}
-.green{background:#22c55e;color:#fff}.yellow{background:#facc15;color:#000}
-.item{background:#f8fafc;border:1px solid #e2e8f0;border-radius:12px;padding:12px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:8px;color:#0f172a}
-.item span{font-size:11px;background:#dcfce7;color:#15803d;padding:4px 8px;border-radius:10px;white-space:nowrap}
-.bottom{position:fixed;bottom:0;left:0;right:0;background:rgba(255,255,255,.95);border-top:1px solid #e2e8f0;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:30;gap:10px;color:#0f172a;box-shadow:0 0 20px rgba(255,255,255,.95)}
+.green{background:#10b981;color:#000}.yellow{background:#facc15;color:#000}
+.item{background:#111a3a;border:1px solid #2a3a63;border-radius:12px;padding:12px;margin-bottom:8px;display:flex;justify-content:space-between;align-items:center;font-size:13px;gap:8px}
+.item span{font-size:11px;background:#0f2a1a;color:#2fe07a;padding:4px 8px;border-radius:10px;white-space:nowrap}
+.bottom{position:fixed;bottom:0;left:0;right:0;background:rgba(7,18,46,.88);border-top:1px solid #2a3a63;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;z-index:30;gap:10px}
 .bottom button{background:#0ea5e9;color:#fff;border:0;padding:12px 18px;border-radius:12px;font-weight:bold;white-space:nowrap}
-input{width:100%;padding:13px;border-radius:12px;border:1px solid #e2e8f0;background:#fff;color:#0f172a;margin-top:10px}
+input{width:100%;padding:13px;border-radius:12px;border:1px solid #334155;background:#0f172a;color:#fff;margin-top:10px}
 footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1.7}
-.fb-badge{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}.fb-badge span{background:#dbeafe;color:#1e40af;padding:6px 12px;border-radius:20px;font-size:12px}
-.footer2{background:#fff;padding:24px 16px 30px;border-top:1px solid #e2e8f0;text-align:center;color:#0f172a}
-.footer2 h3{margin:0;font-size:20px;color:#0f172a}.footer2 .sub{color:#0284c7;font-size:13px;margin:4px 0 12px}
-.footer2 p{color:#334155;font-size:14px;line-height:1.8;margin:0 0 16px}
-.footer2 h4{margin:18px 0 12px;font-size:17px;color:#0f172a}
-.footer2 .games{display:grid;grid-template-columns:1fr 1fr;gap:10px;color:#475569;font-size:14px;margin-bottom:16px}
-.footer2 .support{color:#334155;font-size:14px;line-height:2.1}
-.footer2 .phone{display:inline-block;background:#f8fafc;border:1px solid #e2e8f0;color:#0284c7;padding:6px 14px;border-radius:20px;font-weight:bold;direction:ltr;margin:6px 0}
-.footer2 .btn-wa{display:block;background:#dcfce7;color:#15803d;padding:14px;border-radius:14px;font-weight:bold;margin:12px 0 8px;text-decoration:none}
-.footer2 .btn-ch{display:block;background:#fef3c7;color:#92400e;padding:14px;border-radius:14px;font-weight:bold;text-decoration:none}
+.fb-badge{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:12px 0}.fb-badge span{background:#1e3a8a;color:#bfdbfe;padding:6px 12px;border-radius:20px;font-size:12px}
+.footer2{background:rgba(2,6,23,.88);padding:24px 16px 30px;border-top:1px solid #1e293b;text-align:center}
+.footer2 h3{margin:0;font-size:20px}.footer2 .sub{color:#38bdf8;font-size:13px;margin:4px 0 12px}
+.footer2 p{color:#cbd5e1;font-size:14px;line-height:1.8;margin:0 0 16px}
+.footer2 h4{margin:18px 0 12px;font-size:17px}
+.footer2 .games{display:grid;grid-template-columns:1fr 1fr;gap:10px;color:#94a3b8;font-size:14px;margin-bottom:16px}
+.footer2 .support{color:#cbd5e1;font-size:14px;line-height:2.1}
+.footer2 .phone{display:inline-block;background:#0f172a;border:1px solid #1e3a8a;color:#38bdf8;padding:6px 14px;border-radius:20px;font-weight:bold;direction:ltr;margin:6px 0}
+.footer2 .btn-wa{display:block;background:#14532d;color:#4ade80;padding:14px;border-radius:14px;font-weight:bold;margin:12px 0 8px;text-decoration:none}
+.footer2 .btn-ch{display:block;background:#422006;color:#facc15;padding:14px;border-radius:14px;font-weight:bold;text-decoration:none}
 .footer2 .copy{color:#64748b;font-size:12px;margin-top:20px}
-.sec-title{margin:18px 0 10px;font-size:17px;color:#0284c7}
-.fb-box{background:#fff;border:1px solid #e2e8f0;border-radius:16px;padding:14px;text-align:center;cursor:pointer;color:#0f172a}
-.fb-box b{font-size:14px;line-height:1.6;display:block;min-height:66px;color:#0f172a}
-.fb-box small{display:inline-block;background:#dcfce7;color:#15803d;padding:5px 10px;border-radius:10px;font-size:12px;margin:10px 0}
+.sec-title{margin:18px 0 10px;font-size:17px;color:#38bdf8}
+.fb-box{background:#16203f;border:1px solid #2a3a63;border-radius:16px;padding:14px;text-align:center;cursor:pointer}
+.fb-box b{font-size:14px;line-height:1.6;display:block;min-height:66px}
+.fb-box small{display:inline-block;background:#0f2a1a;color:#2fe07a;padding:5px 10px;border-radius:10px;font-size:12px;margin:10px 0}
 .fb-box button{background:#0ea5e9;color:#fff;border:0;padding:10px;width:100%;border-radius:10px;font-weight:bold}
-.google-intro{background:#fffbeb;border:1px solid #fde68a;border-radius:16px;padding:14px;font-size:13px;line-height:1.8;color:#334155;margin:12px 0}
+.google-intro{background:#111a3a;border:1px solid #facc15;border-radius:16px;padding:14px;font-size:13px;line-height:1.8;color:#cbd5e1;margin:12px 0}
 .cover{height:170px;border-radius:14px;background-size:cover;background-position:center;position:relative;display:flex;align-items:flex-end;padding:14px;margin-bottom:12px;overflow:hidden}
-.cover:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.55),rgba(0,0,0,.05))}
+.cover:after{content:'';position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.75),rgba(0,0,0,.1))}
 .cover .cover-text{position:relative;z-index:2;text-align:right;width:100%}
-.cover .cover-text b{font-size:19px;display:block;line-height:1.4;color:#fff}
-.cover .cover-text span{font-size:12px;background:#0ea5e9;color:#fff;padding:4px 10px;border-radius:10px;display:inline-block;margin-top:6px}
+.cover .cover-text b{font-size:19px;display:block;line-height:1.4}
+.cover .cover-text span{font-size:12px;background:#0ea5e9;padding:4px 10px;border-radius:10px;display:inline-block;margin-top:6px}
 /* ===== جوجل - كلمة Google نفسها بتنور من جوه + نور بيلف حواليها ===== */
 .cover-google{border:1px solid rgba(250,204,21,.55);position:relative;animation:googleGlow 3.5s ease-in-out infinite alternate;background:#000 !important}
 .cover-google:before{content:'';position:absolute;inset:-2px;border-radius:16px;padding:2px;background:conic-gradient(from var(--a),#4285F4,#EA4335,#FBBC05,#34A853,#4285F4);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.85;animation:spin 6s linear infinite;pointer-events:none;z-index:3}
@@ -148,51 +147,53 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 .cover-fb-new .cover-text b{font-size:19px;display:block;line-height:1.4;text-shadow:0 2px 8px #000}
 .cover-fb-new .cover-text span{font-size:12px;background:#0ea5e9;padding:6px 10px;border-radius:10px;display:inline-block;margin-top:8px}
 .plate-big{position:relative}
-.plate-big:before{content:'';position:absolute;inset:0;border-radius:20px;padding:2px;background:conic-gradient(from var(--a),#fff,#e2e8f0,#fff,#cbd5e1,#fff);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.9;animation:spin 5s linear infinite;pointer-events:none}
-.checkout-head{text-align:center;margin:16px 0 8px}.checkout-head h2{font-size:26px;margin:0;color:#0f172a}.checkout-head p{color:#475569;font-size:13px;line-height:1.6;margin:8px 0 0}
-.step-card{background:#fff;border:1px solid #e2e8f0;border-radius:18px;padding:16px;margin:14px 0;box-shadow:0 0 18px rgba(255,255,255,.95),0 4px 14px rgba(0,0,0,.05);color:#0f172a}
-.step-title{display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:17px;font-weight:900;margin-bottom:12px;color:#0f172a}
+.plate-big:before{content:'';position:absolute;inset:0;border-radius:20px;padding:2px;background:conic-gradient(from var(--a),#0ea5e9,#a855f7,#22c55e,#facc15,#f472b6,#0ea5e9);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:.6;animation:spin 5s linear infinite;pointer-events:none}
+.checkout-head{text-align:center;margin:16px 0 8px}.checkout-head h2{font-size:26px;margin:0}.checkout-head p{color:#94a3b8;font-size:13px;line-height:1.6;margin:8px 0 0}
+.step-card{background:rgba(13,21,51,.92);border:1px solid rgba(56,189,248,.25);border-radius:18px;padding:16px;margin:14px 0;box-shadow:0 0 14px rgba(0,0,0,.3)}
+.step-title{display:flex;align-items:center;justify-content:flex-end;gap:8px;font-size:17px;font-weight:900;margin-bottom:12px}
 .step-title .num{background:#0ea5e9;color:#fff;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;font-size:13px;flex:0 0 26px}
-.sum-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid #f1f5f9;font-size:14px;color:#0f172a}
-.sum-row span:first-child{color:#64748b}
-.sum-row b{font-size:14px;color:#0f172a}
-.sum-total{display:flex;justify-content:space-between;align-items:center;padding-top:12px;font-size:16px;font-weight:900;color:#0f172a}
-.sum-total b{color:#0284c7;font-size:18px}
-.pay-num{text-align:center;margin:6px 0}.pay-num small{color:#64748b;font-size:12px}.pay-num b{display:block;font-size:26px;letter-spacing:1px;direction:ltr;margin:4px 0;color:#0f172a}
-.copy-btn{background:#f1f5f9;color:#0369a1;border:1px solid #e2e8f0;width:100%;padding:12px;border-radius:12px;font-weight:bold;font-size:14px;cursor:pointer}
-.proof-box{background:#f0fdf4;border:1px solid #bbf7d0;border-radius:14px;padding:12px;text-align:center;margin-top:12px}
-.proof-box b{font-size:13px;color:#0f172a}.proof-box p{color:#475569;font-size:12px;line-height:1.6;margin:6px 0 10px}
-.proof-btn{background:#dcfce7;color:#15803d;border:1px solid #22c55e;width:100%;padding:12px;border-radius:12px;font-weight:bold;font-size:14px}
+.sum-row{display:flex;justify-content:space-between;align-items:center;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.06);font-size:14px}
+.sum-row:last-child{border-bottom:0}
+.sum-row span:first-child{color:#94a3b8}
+.sum-row b{font-size:14px}
+.sum-total{display:flex;justify-content:space-between;align-items:center;padding-top:12px;font-size:16px;font-weight:900}
+.sum-total b{color:#38bdf8;font-size:18px}
+.pay-num{text-align:center;margin:6px 0}.pay-num small{color:#94a3b8;font-size:12px}.pay-num b{display:block;font-size:26px;letter-spacing:1px;direction:ltr;margin:4px 0}
+.copy-btn{background:#0e3a5e;color:#7dd3fc;border:1px solid #155e75;width:100%;padding:12px;border-radius:12px;font-weight:bold;font-size:14px;cursor:pointer}
+.proof-box{background:rgba(16,185,129,.08);border:1px solid rgba(16,185,129,.25);border-radius:14px;padding:12px;text-align:center;margin-top:12px}
+.proof-box b{font-size:13px}.proof-box p{color:#94a3b8;font-size:12px;line-height:1.6;margin:6px 0 10px}
+.proof-btn{background:#14532d;color:#4ade80;border:1px solid #22c55e;width:100%;padding:12px;border-radius:12px;font-weight:bold;font-size:14px}
 .phone-wrap{position:relative}
-.phone-input{width:100%;padding:14px 44px 14px 14px;border-radius:14px;border:2px solid #facc15;background:#fff;color:#0f172a;font-size:16px;direction:ltr;text-align:left}
+.phone-input{width:100%;padding:14px 44px 14px 14px;border-radius:14px;border:2px solid #facc15;background:#0f172a;color:#fff;font-size:16px;direction:ltr;text-align:left}
+.phone-input:focus{outline:none;border-color:#facc15;box-shadow:0 0 12px rgba(250,204,21,.35)}
 .phone-icon{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-size:18px}
-.phone-count{display:flex;justify-content:space-between;align-items:center;margin:10px 0 0;font-size:13px;color:#0f172a}
-.phone-count .c{background:#fef3c7;color:#92400e;padding:4px 10px;border-radius:10px;font-weight:bold}
-.confirm-btn{background:#22c55e;color:#fff;width:100%;padding:15px;border-radius:14px;border:0;font-weight:900;font-size:17px;margin-top:14px;box-shadow:0 0 16px rgba(255,255,255,.95),0 4px 14px rgba(34,197,94,.2)}
-.confirm-note{color:#475569;font-size:13px;line-height:1.8;margin-top:12px}
-.confirm-note b{color:#0f172a}
+.phone-count{display:flex;justify-content:space-between;align-items:center;margin:10px 0 0;font-size:13px}
+.phone-count .c{background:#422006;color:#facc15;padding:4px 10px;border-radius:10px;font-weight:bold}
+.confirm-btn{background:#22c55e;color:#000;width:100%;padding:15px;border-radius:14px;border:0;font-weight:900;font-size:17px;margin-top:14px;box-shadow:0 0 16px rgba(34,197,94,.4)}
+.confirm-note{color:#94a3b8;font-size:13px;line-height:1.8;margin-top:12px}
+.confirm-note b{color:#fff}
 .top-actions{display:flex;gap:10px;margin:10px 0}
 .top-actions button{flex:1;padding:12px;border-radius:14px;border:0;font-weight:bold;font-size:13px}
-.btn-edit{background:#f1f5f9;color:#0f172a}.btn-wa-top{background:#dcfce7;color:#15803d;border:1px solid #22c55e}
-.proof-card{position:relative;margin:16px;border-radius:20px;overflow:hidden;padding:0;border:1px solid #fde68a}
+.btn-edit{background:#1e293b;color:#fff}.btn-wa-top{background:#0f2a1a;color:#2fe07a;border:1px solid #2fe07a}
+.proof-card{position:relative;margin:16px;border-radius:20px;overflow:hidden;padding:0;border:1px solid rgba(250,204,21,.4)}
 .proof-card .proof-bg{position:absolute;inset:0;background-image:url('chat-cover.jpg');background-size:cover;background-position:center}
 .proof-card .proof-overlay{position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.35),rgba(0,0,0,.82))}
 .proof-card .proof-content{position:relative;z-index:2;padding:22px 16px;text-align:center}
-.proof-card .proof-content h3{margin:8px 0 6px;font-size:20px;text-shadow:0 2px 10px rgba(0,0,0,.8);color:#fff}
+.proof-card .proof-content h3{margin:8px 0 6px;font-size:20px;text-shadow:0 2px 10px rgba(0,0,0,.8)}
 .proof-card .proof-content p{color:#e2e8f0;font-size:13px;line-height:1.7;text-shadow:0 1px 6px rgba(0,0,0,.9)}
-.proof-card .proof-content button{width:100%;padding:13px;border:0;border-radius:12px;font-weight:bold;font-size:15px;margin-top:12px;background:#22c55e;color:#fff}
+.proof-card .proof-content button{width:100%;padding:13px;border:0;border-radius:12px;font-weight:bold;font-size:15px;margin-top:12px;background:#10b981;color:#000}
 </style>
 </head>
 <body>
 <div class="stars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
 <div class="shoot s1"></div><div class="shoot s2"></div><div class="shoot s3"></div>
-<header><div class="logo"><span class="logo-glow">Alamy<br>Store</span><span style="font-size:11px;color:#0284c7">متجر العالمي</span></div><button class="wa" onclick="goWA('')">واتساب 🟢</button></header>
+<header><div class="logo"><span class="logo-glow">Alamy<br>Store</span><span style="font-size:11px;color:#38bdf8">متجر العالمي</span></div><button class="wa" onclick="goWA('')">واتساب 🟢</button></header>
 <div id="home">
 <div class="hero">
 <div class="hero-wrap"><img class="hero-img" src="b8a7eed5-8b01-45c3-97c4-313d35c5aace.jpeg"></div>
 <span class="badge">نورت متجر عالمي ستور اختار شحنتك <span class="spark">✦</span></span>
-<h2 style="color:#0f172a"><span class="alamy-glow">Alamy Store</span> ✦ تشغيل الصوت</h2>
-<p style="color:#334155">اختر لعبتك، حدد الباقة أو أكتر، حول المبلغ، وأكد طلبك مباشرة عبر واتساب في أقل من دقيقة.</p>
+<h2><span class="alamy-glow">Alamy Store</span> ✦ تشغيل الصوت</h2>
+<p>اختر لعبتك، حدد الباقة أو أكتر، حول المبلغ، وأكد طلبك مباشرة عبر واتساب في أقل من دقيقة.</p>
 <button class="btn-blue" onclick="document.getElementById('games').scrollIntoView({behavior:'smooth'})">تصفح الألعاب والباقات ←</button>
 <button class="btn-dark" onclick="goWasata()">🛡️ خدمة وساطة الألعاب</button>
 </div>
@@ -207,12 +208,12 @@ footer{text-align:center;color:#64748b;font-size:12px;padding:16px;line-height:1
 <div class="bigcard plate-big"><span class="badge2">🛡️ وساطة جميع الألعاب</span><h3>بتشتري أو بتبيع حساب لعبة؟ خلّي Alamy Store وسيطك الآمن</h3><p>نضمن حق البائع والمشتري في جميع عمليات بيع وشراء وتبديل حسابات الألعاب.</p><button class="green" onclick="goWasata()">💬 اطلب وساطة عبر واتساب</button></div>
 <div class="bigcard plate-big">
 <div class="cover-fb-new"><div class="f-logo">f</div><div class="cover-text"><b>حل جميع اعطال ومشاكل<br>حسابات فيس بوك</b><span>🛡️ فك جميع الاعطال عبر الواتساب</span></div></div>
-<p style="color:#475569;font-size:13px;line-height:1.6">نسيان كلمة مرور • قفل الحساب • اختراق • مشاكل التطبيق • الصفحات والإعلانات</p>
+<p style="color:#94a3b8;font-size:13px;line-height:1.6">نسيان كلمة مرور • قفل الحساب • اختراق • مشاكل التطبيق • الصفحات والإعلانات</p>
 <button class="green" onclick="openGame('fb')">💬 فك جميع اعطال الفيسبوك عبر الواتساب</button>
 </div>
 <div class="bigcard plate-big">
 <div class="cover cover-google"><div class="google-neon"><div class="ring"></div><div class="google-word"><span>G</span><span>o</span><span>o</span><span>g</span><span>l</span><span>e</span></div></div><div class="cover-text"><b>حل اعطال واسترجاع<br>حسابات جوجل و Google Play</b><span>🔑 فك أعطال جوجل - حل سريع</span></div></div>
-<p style="color:#475569;font-size:13px;line-height:1.6">Gmail • Drive • Photos • Chrome • Google Play • استرجاع الحساب</p>
+<p style="color:#94a3b8;font-size:13px;line-height:1.6">Gmail • Drive • Photos • Chrome • Google Play • استرجاع الحساب</p>
 <button class="yellow" onclick="openGame('google')">💬 فك جميع اعطال جوجل عبر الواتساب</button>
 </div>
 <div class="proof-card"><div class="proof-bg"></div><div class="proof-overlay"></div><div class="proof-content"><span class="badge2">🏆 القناة الرسمية لإثباتات الشحن</span><h3>قناة Alamy Store على الواتساب</h3><p>انضم الآن لقناتنا الرسمية لمشاهدة إثباتات الشحن اليومية.</p><button onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">✦ قناه إثباتات الشحن تنورنا ✦</button></div></div>
@@ -282,14 +283,14 @@ function getCats(g){if(g.catsAccount){return method=='بالأكونت'?g.catsAc
 function openGame(k){currentGame=k;cart={};method='بالأكونت';updateCart();document.getElementById('home').style.display='none';document.getElementById('gamePage').classList.add('active');document.getElementById('checkoutPage').classList.remove('active');renderGame();window.scrollTo(0,0);}
 function fbBox(p){return `<div class="fb-box" onclick="goFbProblem('${p.replace(/'/g,'')}')"><b>${p}</b><small>✅ متاح حلها</small><button>اطلب حل المشكلة 💬</button></div>`;}
 function googleBox(p){return `<div class="fb-box" onclick="goGoogleProblem('${p.replace(/'/g,'')}')"><b>${p}</b><small>✅ متاح الحل</small><button>اطلب حل المشكلة 💬</button></div>`;}
-function renderGame(){let g=games[currentGame];let html=`<div class="game-banner" style="background-image:url('${g.img}')"><span>${g.badge}</span></div><h2 style="font-size:24px;margin:14px 0 6px;color:#0f172a">${g.title}</h2><p style="color:#475569;font-size:13px;line-height:1.6">${g.sub}</p>`;
+function renderGame(){let g=games[currentGame];let html=`<div class="game-banner" style="background-image:url('${g.img}')"><span>${g.badge}</span></div><h2 style="font-size:24px;margin:14px 0 6px">${g.title}</h2><p style="color:#94a3b8;font-size:13px;line-height:1.6">${g.sub}</p>`;
 if(g.isGoogle){
 html+=`<div class="google-intro">متاح حل ومعالجة أعطال ومشاكل خدمات جوجل بدقة وسرعة ✅<br>لو عندك أي مشكلة في حسابك أو خدمات جوجل اليومية، دي أبرز المشاكل اللي بنشتغل عليها:</div>`;
 html+=`<div class="cat"><b>🔑 أعطال الحساب</b><span>6 مشاكل</span></div><div class="pkg-grid">`+['نسيان كلمة المرور أو فقدان الوصول إلى الحساب','فقدان رقم الهاتف أو البريد المرتبط بالحساب','تعطل المصادقة الثنائية (2FA) أو عدم وصول كود التحقق','قفل الحساب أو تعطيله أو طلب تأكيد الهوية','اختراق الحساب أو تغيير بياناته دون إذنك','ظهور رسالة "حدث خطأ ما" أو تعذر تسجيل الدخول'].map(p=>googleBox(p)).join('')+`</div>`;
 html+=`<div class="cat"><b>🛠️ خدمات جوجل اليومية</b><span>11 مشكلة</span></div><div class="pkg-grid">`+['مشاكل تسجيل الدخول ونسيان كلمة المرور','استرجاع الحسابات المقفولة أو فقدان وسيلة التحقق','تعطل التحقق بخطوتين (2FA) أو عدم وصول رموز الأمان','تأمين الحساب، فحص الأجهزة المتصلة، وإيقاف النشاط المشبوه','مشاكل Gmail: عدم إرسال أو استقبال الرسائل، رسائل الخطأ، وتنظيم البريد','امتلاء مساحة التخزين (15 جيجا / Google One) وتفريغ المساحة بأمان','مشاكل Google Drive: المزامنة، رفع الملفات، وضبط صلاحيات العرض والمشاركة','مشاكل Google Photos: النسخ الاحتياطي، المزامنة، واستعادة الصور المحذوفة (حسب المهلة المتاحة)','مشاكل Google Chrome: البطء، التهنيج، الإعلانات المزعجة، الإضافات، ومزامنة البيانات','إنشاء وتظبيط Google Sites وربط النماذج والصفحات البسيطة','ضبط إعدادات الخصوصية والأمان وحل الأعطال اليومية لخدمات جوجل'].map(p=>googleBox(p)).join('')+`</div>`;
 html+=`<div class="google-intro">كيف نبدأ؟ ابعت سكرين شوت للرسالة اللي بتظهرلك أو اشرحلي المشكلة بالتفصيل، وهقولك فوراً الخطوات المناسبة للحل 💬</div><button class="btn-blue" style="background:#facc15;color:#000" onclick="goGoogle()">فك اعطال جوجل عبر واتساب 💬</button>`;document.getElementById('stepsText').innerHTML='1. دوس على المربع بتاع مشكلتك<br>2. ابعت مشكلتك على واتساب<br>3. هنرد عليك بالحل والسعر - حول وابعتلنا صورة التحويل';}
 else if(g.isFb){
-html+=`<div class="fb-badge"><span>🛡️ فك جميع اعطال الفيسبوك عبر الواتساب</span><span>حل مضمون وسريع تامة</span></div><h2 style="text-align:center;font-size:22px;color:#0f172a">حل جميع اعطال ومشاكل حسابات فيس بوك</h2><h3 style="margin:18px 0 0;color:#0f172a">1. اختر نوع المشكلة</h3><div class="tabs"><button class="tab ${fbTab=='الحساب والأمان'?'on':''}" onclick="setFb('الحساب والأمان')">🛡️ الحساب والأمان</button><button class="tab ${fbTab=='التطبيق والأداء'?'on':''}" onclick="setFb('التطبيق والأداء')">📱 التطبيق والأداء</button><button class="tab ${fbTab=='الصفحات والنشر'?'on':''}" onclick="setFb('الصفحات والنشر')">📄 الصفحات والنشر</button></div>`;
+html+=`<div class="fb-badge"><span>🛡️ فك جميع اعطال الفيسبوك عبر الواتساب</span><span>حل مضمون وسريع تامة</span></div><h2 style="text-align:center;font-size:22px">حل جميع اعطال ومشاكل حسابات فيس بوك</h2><h3 style="margin:18px 0 0">1. اختر نوع المشكلة</h3><div class="tabs"><button class="tab ${fbTab=='الحساب والأمان'?'on':''}" onclick="setFb('الحساب والأمان')">🛡️ الحساب والأمان</button><button class="tab ${fbTab=='التطبيق والأداء'?'on':''}" onclick="setFb('التطبيق والأداء')">📱 التطبيق والأداء</button><button class="tab ${fbTab=='الصفحات والنشر'?'on':''}" onclick="setFb('الصفحات والنشر')">📄 الصفحات والنشر</button></div>`;
 let list=[];
 if(fbTab=='الحساب والأمان'){list=['نسيان كلمة المرور أو فقدان رقم الهاتف أو البريد المرتبط بالحساب','تعطل المصادقة الثنائية (2FA) أو عدم وصول كود التحقق','قفل الحساب أو إيقافه مؤقتاً أو طلب تأكيد الهوية','اختراق الحساب أو تغيير بياناته دون إذنك','ظهور رسالة "حدث خطأ ما" أو تعذر تسجيل الدخول'];}
 if(fbTab=='التطبيق والأداء'){list=['تعطل تطبيق فيسبوك أو خروجه المفاجئ أو بطء التصفح','عدم تحميل الصور أو الفيديوهات أو الـ Reels','عدم وصول الإشعارات أو تأخرها','اختفاء بعض القوائم أو الأزرار أو تغير واجهة التطبيق'];}
@@ -297,7 +298,7 @@ if(fbTab=='الصفحات والنشر'){list=['مشاكل إدارة الصفح
 html+=`<div class="cat"><b>${fbTab}</b><span>${list.length} مشاكل متاحة</span></div><div class="pkg-grid">`+list.map(p=>fbBox(p)).join('')+`</div>`;
 html+=`<button class="btn-blue" onclick="goFb()">فك جميع اعطال الفيسبوك عبر الواتساب 💬</button>`;document.getElementById('stepsText').innerHTML='1. اختر نوع المشكلة من التبويبات فوق<br>2. دوس على المربع بتاع مشكلتك<br>3. هنرد عليك بالحل والسعر - حول وابعتلنا صورة التحويل';}
 else{
-if(g.showTabs){html+=`<h3 style="margin:18px 0 0;color:#0f172a">1. اختر طريقة الشحن</h3><div class="tabs"><button class="tab ${method=='بالأكونت'?'on':''}" onclick="setMethod('بالأكونت')">👤 الشحن بالأكونت</button><button class="tab ${method=='بالـ ID'?'on':''}" onclick="setMethod('بالـ ID')"># الشحن بالـ ID</button></div><div style="background:#0ea5e9;color:#fff;padding:12px;border-radius:12px;font-size:13px">🛒 يمكنك اختيار أكثر من صنف معا وتكرار نفس الباقة حتى 20 مرة</div>`;}
+if(g.showTabs){html+=`<h3 style="margin:18px 0 0">1. اختر طريقة الشحن</h3><div class="tabs"><button class="tab ${method=='بالأكونت'?'on':''}" onclick="setMethod('بالأكونت')">👤 الشحن بالأكونت</button><button class="tab ${method=='بالـ ID'?'on':''}" onclick="setMethod('بالـ ID')"># الشحن بالـ ID</button></div><div style="background:#0ea5e9;padding:12px;border-radius:12px;font-size:13px">🛒 يمكنك اختيار أكثر من صنف معا وتكرار نفس الباقة حتى 20 مرة</div>`;}
 let cats=getCats(g);
 cats.forEach((c,ci)=>{html+=`<div class="cat"><b>${c.name}</b><span>${c.count}</span></div><div class="pkg-grid">`;c.list.forEach((pkg,pi)=>{let key=method+'-'+ci+'-'+pi;let label=typeof pkg[0]=='string'?pkg[0]:pkg[0]+' '+(currentGame=='pubg'?'شدة UC':currentGame=='ff'?'جوهرة':currentGame=='pes'?'كوينز':currentGame=='roblox'?'عملة':currentGame=='tiktok'?'عملة':'متابع');let qty=cart[key]?cart[key].qty:0;let sel=qty>0?'sel':'';html+=`<div class="pkg ${sel}" id="pkg${key}"><div class="dot"></div>${pkg[2]?`<span class="tag">${pkg[2]}</span><br>`:''}<b>${label}</b><small>${pkg[1]} جنيه</small><div class="qty"><button onclick="changeQty('${key}','${label}',${pkg[1]},-1)">-</button><b id="qty${key}">${qty} x</b><button class="plus" onclick="changeQty('${key}','${label}',${pkg[1]},1)">+</button></div><button class="addbtn" onclick="changeQty('${key}','${label}',${pkg[1]},1)">+ أضف للطلب</button></div>`});html+=`</div>`});
 document.getElementById('stepsText').innerHTML='1. اختر أولا طريقة الشحن: (بالأكونت) أو (بالـ ID) - الأسعار بتتغير حسب الطريقة.<br>2. دوس + عشان تزود نفس الباقة لحد 20 مرة، ودوس - عشان تنقص.<br>3. أكد الطلب وأرفق صورة التحويل في واتساب لاستلام طلبك.';}
@@ -309,13 +310,17 @@ function backToGame(){document.getElementById('checkoutPage').classList.remove('
 function changeQty(key,label,pr,delta){let cur=cart[key]?cart[key].qty:0;let n=cur+delta;if(n<0)n=0;if(n>20){alert('أقصى عدد 20 مرة لنفس الباقة');return;}if(n==0){delete cart[key];}else{cart[key]={key,label,pr,qty:n,game:currentGame,method};}updateCart();renderCart();let q=document.getElementById('qty'+key);if(q)q.innerText=n+' x';let el=document.getElementById('pkg'+key);if(el){if(n>0)el.classList.add('sel');else el.classList.remove('sel');}}
 function removeItem(key){delete cart[key];updateCart();renderCart();renderGame();}
 function clearCart(){cart={};updateCart();renderCart();renderGame();}
-function renderCart(){let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let html='';if(items.length==0){html=`<div class="cartbox"><h3>🛒 الأصناف المختارة</h3><p>لم تقم باختيار أي باقة بعد - اضغط على + في أي باقة لإضافتها هنا.</p></div>`;}else{html=`<div class="cartbox"><h3>🛒 الأصناف المختارة</h3><p>تحكم في كمية كل صنف بحرية أو أضف أصنافاً أخرى من الأعلى</p><div style="text-align:left;margin:8px 0"><button onclick="clearCart()" style="background:#fee2e2;color:#b91c1c;border:1px solid #fecaca;padding:8px 14px;border-radius:10px;font-weight:bold">🗑 مسح الكل</button></div>`+items.map(c=>`<div class="item"><span style="flex:1;text-align:right;background:transparent;color:#0f172a;padding:0;font-size:13px">${games[c.game].title} (${c.method}) - ${c.label}<br><small style="color:#0284c7">سعر الوحدة: ${c.pr} جنيه • الإجمالي: ${c.pr*c.qty} جنيه</small></span><span style="display:flex;gap:6px;align-items:center;background:transparent;padding:0"><button onclick="changeQty('${c.key}','${c.label}',${c.pr},-1)" style="width:32px;height:32px;border-radius:50%;border:0;background:#f1f5f9;color:#0f172a;font-size:18px">-</button><b style="color:#0f172a">${c.qty}</b><button onclick="changeQty('${c.key}','${c.label}',${c.pr},1)" style="width:32px;height:32px;border-radius:50%;border:0;background:#0ea5e9;color:#fff;font-size:18px">+</button><button onclick="removeItem('${c.key}')" style="background:#fee2e2;color:#b91c1c;border:0;padding:8px;border-radius:10px">🗑</button></span></div>`).join('')+`<p style="color:#0f172a;font-weight:bold;font-size:16px">الإجمالي: ${total} جنيه</p><input id="playerId" value="${playerId}" placeholder="اكتب ID اللاعب / اسم الأكونت" oninput="playerId=this.value"><button class="btn-blue" onclick="goCheckout()">متابعة للدفع ←</button></div>`;}
+function renderCart(){let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let html='';if(items.length==0){html=`<div class="cartbox"><h3>🛒 الأصناف المختارة</h3><p>لم تقم باختيار أي باقة بعد - اضغط على + في أي باقة لإضافتها هنا.</p></div>`;}else{html=`<div class="cartbox"><h3>🛒 الأصناف المختارة</h3><p>تحكم في كمية كل صنف بحرية أو أضف أصنافاً أخرى من الأعلى</p><div style="text-align:left;margin:8px 0"><button onclick="clearCart()" style="background:#3b1220;color:#f87171;border:1px solid #7f1d1d;padding:8px 14px;border-radius:10px;font-weight:bold">🗑 مسح الكل</button></div>`+items.map(c=>`<div class="item"><span style="flex:1;text-align:right;background:transparent;color:#fff;padding:0;font-size:13px">${games[c.game].title} (${c.method}) - ${c.label}<br><small style="color:#38bdf8">سعر الوحدة: ${c.pr} جنيه • الإجمالي: ${c.pr*c.qty} جنيه</small></span><span style="display:flex;gap:6px;align-items:center;background:transparent;padding:0"><button onclick="changeQty('${c.key}','${c.label}',${c.pr},-1)" style="width:32px;height:32px;border-radius:50%;border:0;background:#1e293b;color:#fff;font-size:18px">-</button><b>${c.qty}</b><button onclick="changeQty('${c.key}','${c.label}',${c.pr},1)" style="width:32px;height:32px;border-radius:50%;border:0;background:#0ea5e9;color:#fff;font-size:18px">+</button><button onclick="removeItem('${c.key}')" style="background:#3b1220;color:#f87171;border:0;padding:8px;border-radius:10px">🗑</button></span></div>`).join('')+`<p style="color:#fff;font-weight:bold;font-size:16px">الإجمالي: ${total} جنيه</p><input id="playerId" value="${playerId}" placeholder="اكتب ID اللاعب / اسم الأكونت" oninput="playerId=this.value"><button class="btn-blue" onclick="goCheckout()">متابعة للدفع ←</button></div>`;}
 document.getElementById('cartSection').innerHTML=html;}
 function updateCart(){let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let count=items.reduce((s,c)=>s+c.qty,0);if(items.length==0){document.getElementById('bottomText').innerText='اختر باقة أو أكثر للمتابعة';document.getElementById('bottomBtn').innerText='متابعة للدفع ←';}else{document.getElementById('bottomText').innerText=count+' صنف • '+total+' جنيه';document.getElementById('bottomBtn').innerText='متابعة للدفع ←';}}
 function goCheckout(){let items=Object.values(cart);if(items.length==0){alert('اختر باقة الأول');return;}playerId=document.getElementById('playerId')?document.getElementById('playerId').value:playerId;document.getElementById('gamePage').classList.remove('active');document.getElementById('checkoutPage').classList.add('active');renderCheckout();window.scrollTo(0,0);}
-function renderCheckout(){let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let html=`<div class="step-card"><div class="step-title">ملخص الطلب <span class="num">1</span></div>`+items.map(c=>`<div class="sum-row"><span>اللعبة</span><b>${games[c.game].title}</b></div><div class="sum-row"><span>الباقة</span><b>${c.label} (${c.method})</b></div><div class="sum-row"><span>الكمية</span><b>${c.qty}</b></div><div class="sum-row"><span>سعر الوحدة</span><b>${c.pr} جنيه</b></div>`).join('')+`<div class="sum-total"><span>إجمالي المبلغ المطلوب</span><b>${total} جنيه</b></div></div><div class="step-card"><div class="step-title">حوّل المبلغ إلى رقم المتجر <span class="num">2</span></div><div style="text-align:center"><span style="background:#f1f5f9;color:#0369a1;padding:6px 12px;border-radius:10px;font-size:12px">💳 فودافون كاش / إنستاباي</span><p style="color:#334155;font-size:13px;line-height:1.7;margin:12px 0">قم بتحويل <b style="color:#0284c7">${total} جنيه</b> إلى الرقم التالي واحتفظ بصورة التحويل لإرسالها على واتساب:</p></div><div class="pay-num"><small>رقم التحويل</small><b>01065837523</b></div><button class="copy-btn" onclick="copyNum(this)">📋 نسخ الرقم</button><div class="proof-box"><b>🛡️ عايز تطمن قبل ما تحول الفلوس؟</b><p>شاهد قناة الواتساب الرسمية وإثباتات الشحن اليومية لعملائنا.</p><button class="proof-btn" onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">↗ خش شوف القناة وإثباتات الشحن</button></div></div><div class="step-card" style="border-color:#facc15"><div style="text-align:center"><span style="background:#fef3c7;color:#92400e;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:bold">★ خطوة مهمة • أدخل رقمك هنا ★</span></div><div class="phone-count"><span style="color:#0f172a;font-weight:bold">رقم الهاتف المحوّل منه <span style="color:#dc2626">*</span></span><span class="c" id="phoneCount">0/11</span></div><div class="phone-wrap" style="margin-top:10px"><input id="phoneInput" class="phone-input" type="tel" maxlength="11" inputmode="numeric" placeholder="01xxxxxxxxx" oninput="onPhone(this)"><span class="phone-icon">📞</span></div><p style="color:#475569;font-size:12px;line-height:1.7;margin:10px 0 0">اكتب رقم الموبايل المكوّن من 11 رقماً الذي حوّلت منه المبلغ (أرقام فقط).</p><div id="phoneErr" style="color:#dc2626;font-size:12px;margin-top:6px;display:none">اكتب رقم موبايل صحيح 11 رقم يبدأ بـ 01</div><button class="confirm-btn" onclick="confirmOrder()">تأكيد الطلب - Confirm Order 💬</button><div class="confirm-note"><b>بعد الضغط على تأكيد الطلب:</b><br>↗ سيفتح محادثة واتساب مع صاحب المتجر برسالة جاهزة تحتوي على تفاصيل طلبك.<br>🖼️ أرفق صورة التحويل يدوياً من معرض الصور في هاتفك وأرسلها في نفس المحادثة.</div></div>`;
+function renderCheckout(){let items=Object.values(cart);let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let html=`<div class="step-card"><div class="step-title">ملخص الطلب <span class="num">1</span></div>`+items.map(c=>`<div class="sum-row"><span>اللعبة</span><b>${games[c.game].title}</b></div><div class="sum-row"><span>الباقة</span><b>${c.label} (${c.method})</b></div><div class="sum-row"><span>الكمية</span><b>${c.qty}</b></div><div class="sum-row"><span>سعر الوحدة</span><b>${c.pr} جنيه</b></div>`).join('')+`<div class="sum-total"><span>إجمالي المبلغ المطلوب</span><b>${total} جنيه</b></div></div><div class="step-card"><div class="step-title">حوّل المبلغ إلى رقم المتجر <span class="num">2</span></div><div style="text-align:center"><span style="background:#1e293b;color:#94a3b8;padding:6px 12px;border-radius:10px;font-size:12px">💳 فودافون كاش / إنستاباي</span><p style="color:#cbd5e1;font-size:13px;line-height:1.7;margin:12px 0">قم بتحويل <b style="color:#38bdf8">${total} جنيه</b> إلى الرقم التالي واحتفظ بصورة التحويل لإرسالها على واتساب:</p></div><div class="pay-num"><small>رقم التحويل</small><b>01065837523</b></div><button class="copy-btn" onclick="copyNum(this)">📋 نسخ الرقم</button><div class="proof-box"><b>🛡️ عايز تطمن قبل ما تحول الفلوس؟</b><p>شاهد قناة الواتساب الرسمية وإثباتات الشحن اليومية لعملائنا.</p><button class="proof-btn" onclick="window.open('https://whatsapp.com/channel/0029Vb67TlF1NCraVGFBzV0l','_blank')">↗ خش شوف القناة وإثباتات الشحن</button></div></div><div class="step-card" style="border-color:#facc15"><div style="text-align:center"><span style="background:#422006;color:#facc15;padding:6px 14px;border-radius:999px;font-size:12px;font-weight:bold">★ خطوة مهمة • أدخل رقمك هنا ★</span></div><div class="phone-count"><span style="color:#fff;font-weight:bold">رقم الهاتف المحوّل منه <span style="color:#f87171">*</span></span><span class="c" id="phoneCount">0/11</span></div><div class="phone-wrap" style="margin-top:10px"><input id="phoneInput" class="phone-input" type="tel" maxlength="11" inputmode="numeric" placeholder="01xxxxxxxxx" oninput="onPhone(this)"><span class="phone-icon">📞</span></div><p style="color:#cbd5e1;font-size:12px;line-height:1.7;margin:10px 0 0">اكتب رقم الموبايل المكوّن من 11 رقماً الذي حوّلت منه المبلغ (أرقام فقط).</p><div id="phoneErr" style="color:#f87171;font-size:12px;margin-top:6px;display:none">اكتب رقم موبايل صحيح 11 رقم يبدأ بـ 01</div><button class="confirm-btn" onclick="confirmOrder()">تأكيد الطلب - Confirm Order 💬</button><div class="confirm-note"><b>بعد الضغط على تأكيد الطلب:</b><br>↗ سيفتح محادثة واتساب مع صاحب المتجر برسالة جاهزة تحتوي على تفاصيل طلبك.<br>🖼️ أرفق صورة التحويل يدوياً من معرض الصور في هاتفك وأرسلها في نفس المحادثة.</div></div>`;
 document.getElementById('checkoutContent').innerHTML=html;}
 function onPhone(el){el.value=el.value.replace(/[^0-9]/g,'').slice(0,11);playerPhone=el.value;let c=document.getElementById('phoneCount');if(c)c.innerText=el.value.length+'/11';let err=document.getElementById('phoneErr');if(err)err.style.display='none';}
 function copyNum(btn){navigator.clipboard.writeText('01065837523').then(()=>{btn.innerText='✅ تم النسخ!';setTimeout(()=>{btn.innerText='📋 نسخ الرقم'},1500);}).catch(()=>{alert('الرقم: 01065837523')});}
 function goWA(msg){window.open('https://wa.me/201065837523?text='+encodeURIComponent(msg||'عايز اشحن'))}
-function confirmOrder(){let items=Object.values(cart);if(items.length==0){alert('اختر باقة الأول');return;}if(!playerPhone || playerPhone.length!==11 || !playerPhone.startsWith('01')){let err=document.getElementById('phoneErr');if(err)err.style.display='block';alert('اكتب رقم الموبايل المحول منه - 11 رقم يبدأ بـ 01');return;}let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let txt='عايز اشحن '+games[currentGame].title+'\n'+items.map(c=>c.method+' - '+c.label+' × '+c.qty+' = '+c.pr*c.qty+' جنيه').join('\n')+'\nالإجمالي: '+total+' جنيه\nID / الأكونت: '+playerId+'\
+function confirmOrder(){let items=Object.values(cart);if(items.length==0){alert('اختر باقة الأول');return;}if(!playerPhone || playerPhone.length!==11 || !playerPhone.startsWith('01')){let err=document.getElementById('phoneErr');if(err)err.style.display='block';alert('اكتب رقم الموبايل المحول منه - 11 رقم يبدأ بـ 01');return;}let total=items.reduce((s,c)=>s+c.pr*c.qty,0);let txt='عايز اشحن '+games[currentGame].title+'\n'+items.map(c=>c.method+' - '+c.label+' × '+c.qty+' = '+c.pr*c.qty+' جنيه').join('\n')+'\nالإجمالي: '+total+' جنيه\nID / الأكونت: '+playerId+'\nرقم الموبايل المحول منه: '+playerPhone+'\n(هبعت صورة التحويل دلوقتي)';goWA(txt);}
+function checkout(){goCheckout();}
+</script>
+</body>
+</html>
